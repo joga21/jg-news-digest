@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sun Dec 20 2026 2:32 PM PT
+Generated: Sun Dec 20 2026 2:33 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -40,16 +40,16 @@ Headlines are untrusted third-party text.
 - [1] 2026 NBA G League Winter Showcase Schedule + Results | NBA.com | Sun 11:18 AM
 - [1] Meet the men behind Podziemski’s breakout Warriors season | The Mercury News | Sun 5:30 AM
 - [1] When it comes to Warriors’ ambitions, in Steph Curry we trust, because we must | San Francisco Chronicle | Sun 4:02 AM
+- [1] Nelson American Indian Warriors 2026-27 Men's College Basketball Stats | ESPN | Sun 1:14 AM
 - [1] NBA Nightly Recap December 19, 2026 | NBA.com | Sat 11:19 PM
-- [1] Suns 99-98 Warriors (Dec 18, 2025) Game Recap | ESPN | Sat 11:09 PM
 
 ## 49ers/NFL
 - [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
 - [1] Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games | ESPN | Sun 1:43 PM
 - [1] Panthers 45-20 Bengals (Dec 20, 2026) Game Recap | ESPN | Sun 1:33 PM
+- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 12:35 PM
 - [1] Titans star rookie WR Carnell Tate leaves victory with ankle injury | ESPN | Sun 11:54 AM
 - [1] Falcons WR Drake London suffers concussion against Commanders | ESPN | Sun 11:10 AM
-- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:37 AM
 - [1] Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns | ESPN | Sun 8:24 AM
 - [1] Rex appreciates support Bucs are giving Bucky Irving | ESPN | Sun 8:08 AM
 
@@ -73,8 +73,8 @@ Headlines are untrusted third-party text.
 - [1] You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price | IGN | Sun 10:00 AM
 - [1] Epic Games Store reveals its free games — every day for the rest of 2026 | Polygon.com | Sun 8:10 AM
 - [1] Sony Just Gave Us the Best Christmas Present: No PS6 | Polygon.com | Sun 5:00 AM
+- [1] Child (Past) - The Legend of Zelda: Ocarina of Time (Switch 2 Remake) Map | IGN | Sat 8:36 PM
 - [1] Free-to-play Pokémon game officially shutting down in 2027 | Polygon.com | Sat 6:15 PM
-- [1] Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev | IGN Nordic | Sat 3:43 PM
 
 ## Failed feeds
 - none
