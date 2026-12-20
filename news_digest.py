@@ -104,6 +104,7 @@ class Item:
     link: str
     published: datetime
     tag: str = ""                      # "" or "reported"
+    feed: int = 0                      # index of the feed within its topic, for round-robin
     sources: set[str] = field(default_factory=set)
 
 
@@ -249,6 +250,22 @@ def cluster(items: list[Item]) -> list[Item]:
     return out
 
 
+def round_robin(ranked: list[Item]) -> list[Item]:
+    """Interleave clusters by source feed so one busy feed (e.g. the Middle East
+    query) can't crowd out another region in the same topic. Order within each
+    feed keeps the coverage-then-recency ranking."""
+    by_feed: dict[int, list[Item]] = {}
+    for it in ranked:
+        by_feed.setdefault(it.feed, []).append(it)
+    queues = [by_feed[k] for k in sorted(by_feed)]
+    out: list[Item] = []
+    while any(queues):
+        for q in queues:
+            if q:
+                out.append(q.pop(0))
+    return out
+
+
 def build(now: datetime | None = None, fetcher=fetch) -> dict:
     now = now or datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=MAX_AGE_HOURS)
@@ -268,6 +285,8 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
             try:
                 raw = fetcher(url)
                 items = parse_feed(topic, spec, raw, cutoff, blocked, exclude)
+                for it in items:
+                    it.feed = specs.index(spec)
                 collected.extend(items)
                 # Upkeep aid (JSON only): entries in the feed vs. kept after filters.
                 result["feed_stats"].append({"topic": topic, "feed": label[:80],
@@ -277,7 +296,7 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
             except Exception as err:
                 result["failed_feeds"].append({"topic": topic, "feed": label, "error": str(err)[:200]})
         top = []
-        for it in cluster(collected):
+        for it in round_robin(cluster(collected)):
             toks = tokens(it.title)
             if any(same_story(toks, prev) for prev in emitted):
                 continue   # same story already listed under an earlier topic

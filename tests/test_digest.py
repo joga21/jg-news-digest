@@ -80,6 +80,13 @@ class FeedExcludeTests(unittest.TestCase):
         self.assertEqual(got, ["FDA approves first pill for condition in adults"])
 
 
+class RoundRobinTests(unittest.TestCase):
+    def test_interleaves_feeds(self):
+        mk = lambda t, f: nd.Item("World", t, "AP", "", NOW, "", {"ap"}, f)
+        ranked = [mk("a1", 0), mk("a2", 0), mk("a3", 0), mk("b1", 1), mk("c1", 2)]
+        self.assertEqual([i.title for i in nd.round_robin(ranked)], ["a1", "b1", "c1", "a2", "a3"])
+
+
 class BuildTests(unittest.TestCase):
     def test_build_clusters_ranks_and_reports_failures(self):
         feeds = {
