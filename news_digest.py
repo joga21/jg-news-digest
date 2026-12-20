@@ -104,8 +104,8 @@ class Item:
     link: str
     published: datetime
     tag: str = ""                      # "" or "reported"
-    feed: int = 0                      # index of the feed within its topic, for round-robin
     sources: set[str] = field(default_factory=set)
+    feed: int = 0                      # index of the feed within its topic, for round-robin
 
 
 def gnews_url(query: str) -> str:
