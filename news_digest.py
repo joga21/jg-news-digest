@@ -175,7 +175,8 @@ def same_story(a: set[str], b: set[str]) -> bool:
     return overlap >= 0.6
 
 
-def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime) -> list[Item]:
+def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime,
+               blocked: set[str] | None = None, exclude: re.Pattern | None = None) -> list[Item]:
     parsed = feedparser.parse(raw)
     fallback = spec.get("source", "unknown")
     # Optional per-feed keyword gate, e.g. a California feed must mention California.
@@ -196,6 +197,12 @@ def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime) -> list[Ite
             continue
         if require and not require.search(title):
             continue
+        if blocked and source.lower().startswith(tuple(blocked)):
+            continue   # low-quality aggregators and regional mirrors
+        if exclude and exclude.search(title):
+            continue
+        if title.lower().startswith(source.lower().split(".")[0] + ":"):
+            continue   # site homepage or section page, e.g. "Polygon: Gaming News..."
         tag = classify(topic, title)
         if tag is None:
             continue
@@ -226,6 +233,9 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
     cutoff = now - timedelta(hours=MAX_AGE_HOURS)
     config = json.loads(FEEDS_FILE.read_text())
     result = {"generated_at": now.isoformat(), "topics": {}, "failed_feeds": []}
+    blocked = {b.lower() for b in config.get("blocked_sources", [])}
+    exclude = (re.compile("|".join(re.escape(w) for w in config["exclude_words"]), re.IGNORECASE)
+               if config.get("exclude_words") else None)
     emitted: list[set[str]] = []   # stories already placed under an earlier topic
 
     for topic, specs in config["topics"].items():
@@ -235,7 +245,7 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
             label = spec.get("q") or spec.get("source") or url
             try:
                 raw = fetcher(url)
-                items = parse_feed(topic, spec, raw, cutoff)
+                items = parse_feed(topic, spec, raw, cutoff, blocked, exclude)
                 collected.extend(items)
             except Exception as err:
                 result["failed_feeds"].append({"topic": topic, "feed": label, "error": str(err)[:200]})

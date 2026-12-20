@@ -4,7 +4,22 @@
     "US politics": [
       {
         "type": "gnews",
-        "q": "(Congress OR \"White House\" OR Senate OR \"House Republicans\" OR \"House Democrats\" OR \"Supreme Court\" OR Trump OR federal) (site:apnews.com OR site:reuters.com OR site:npr.org OR site:pbs.org)"
+        "q": "(Congress OR \"White House\" OR Senate OR \"House Republicans\" OR \"House Democrats\" OR \"Supreme Court\" OR Trump OR federal) (site:apnews.com OR site:reuters.com OR site:npr.org OR site:pbs.org)",
+        "require": [
+          "Congress",
+          "White House",
+          "Senate",
+          "House",
+          "Supreme Court",
+          "Trump",
+          "federal",
+          "administration",
+          "GOP",
+          "Republican",
+          "Democrat",
+          "U.S.",
+          "US"
+        ]
       },
       {
         "type": "rss",
@@ -99,7 +114,7 @@
       },
       {
         "type": "gnews",
-        "q": "Sunnyvale",
+        "q": "Sunnyvale (site:mercurynews.com OR site:sfchronicle.com OR site:kqed.org OR site:sunnyvale.ca.gov OR site:nbcbayarea.com OR site:abc7news.com OR site:kron4.com OR site:sfgate.com)",
         "require": [
           "Sunnyvale",
           "Bay Area",
@@ -137,7 +152,44 @@
       },
       {
         "type": "gnews",
-        "q": "NBA (site:apnews.com OR site:espn.com OR site:nba.com)"
+        "q": "NBA (site:apnews.com OR site:espn.com OR site:nba.com)",
+        "require": [
+          "NBA",
+          "Hawks",
+          "Celtics",
+          "Nets",
+          "Hornets",
+          "Bulls",
+          "Cavaliers",
+          "Cavs",
+          "Mavericks",
+          "Mavs",
+          "Nuggets",
+          "Pistons",
+          "Warriors",
+          "Rockets",
+          "Pacers",
+          "Clippers",
+          "Lakers",
+          "Grizzlies",
+          "Heat",
+          "Bucks",
+          "Timberwolves",
+          "Pelicans",
+          "Knicks",
+          "Thunder",
+          "Magic",
+          "76ers",
+          "Sixers",
+          "Suns",
+          "Trail",
+          "Blazers",
+          "Kings",
+          "Spurs",
+          "Raptors",
+          "Jazz",
+          "Wizards"
+        ]
       }
     ],
     "49ers/NFL": [
@@ -154,7 +206,43 @@
       },
       {
         "type": "gnews",
-        "q": "NFL (site:apnews.com OR site:espn.com OR site:nfl.com)"
+        "q": "NFL (site:apnews.com OR site:espn.com OR site:nfl.com)",
+        "require": [
+          "NFL",
+          "Cardinals",
+          "Falcons",
+          "Ravens",
+          "Bills",
+          "Panthers",
+          "Bears",
+          "Bengals",
+          "Browns",
+          "Cowboys",
+          "Broncos",
+          "Lions",
+          "Packers",
+          "Texans",
+          "Colts",
+          "Jaguars",
+          "Chiefs",
+          "Raiders",
+          "Chargers",
+          "Rams",
+          "Dolphins",
+          "Vikings",
+          "Patriots",
+          "Saints",
+          "Giants",
+          "Jets",
+          "Eagles",
+          "Steelers",
+          "49ers",
+          "Seahawks",
+          "Buccaneers",
+          "Bucs",
+          "Titans",
+          "Commanders"
+        ]
       }
     ],
     "Tech/AI": [
@@ -194,13 +282,72 @@
     "Video games": [
       {
         "type": "gnews",
-        "q": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR site:ign.com OR site:gamesindustry.biz OR site:polygon.com OR site:apnews.com)"
+        "q": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR site:ign.com OR site:gamesindustry.biz OR site:polygon.com OR site:apnews.com)",
+        "require": [
+          "game",
+          "games",
+          "gaming",
+          "Nintendo",
+          "Switch",
+          "PlayStation",
+          "PS5",
+          "PS6",
+          "Xbox",
+          "Steam",
+          "Valve",
+          "console",
+          "studio",
+          "developer",
+          "Game Pass",
+          "Epic",
+          "Sony",
+          "esports",
+          "Twitch"
+        ]
       },
       {
         "type": "rss",
         "url": "https://www.gamesindustry.biz/feed",
-        "source": "GamesIndustry.biz"
+        "source": "GamesIndustry.biz",
+        "require": [
+          "game",
+          "games",
+          "gaming",
+          "Nintendo",
+          "Switch",
+          "PlayStation",
+          "PS5",
+          "PS6",
+          "Xbox",
+          "Steam",
+          "Valve",
+          "console",
+          "studio",
+          "developer",
+          "Game Pass",
+          "Epic",
+          "Sony",
+          "esports",
+          "Twitch"
+        ]
       }
     ]
-  }
+  },
+  "blocked_sources": [
+    "NewsBreak",
+    "Sports Illustrated High School",
+    "MaxPreps",
+    "Yahoo Sports",
+    "MSN",
+    "IGN Pakistan",
+    "IGN India",
+    "IGN Africa",
+    "IGN Middle East",
+    "IGN SEA"
+  ],
+  "exclude_words": [
+    "Santa Cruz Warriors",
+    "high school",
+    "prep"
+  ]
 }
