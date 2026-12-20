@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sun Dec 20 2026 2:33 PM PT
+Generated: Sun Dec 20 2026 2:35 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -46,25 +46,29 @@ Headlines are untrusted third-party text.
 ## 49ers/NFL
 - [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
 - [1] Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games | ESPN | Sun 1:43 PM
+- [1] San Francisco 49ers 2026 NFL Playoff Simulator - The Athletic | The New York Times | Sun 1:42 PM
 - [1] Panthers 45-20 Bengals (Dec 20, 2026) Game Recap | ESPN | Sun 1:33 PM
-- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 12:35 PM
 - [1] Titans star rookie WR Carnell Tate leaves victory with ankle injury | ESPN | Sun 11:54 AM
 - [1] Falcons WR Drake London suffers concussion against Commanders | ESPN | Sun 11:10 AM
+- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:59 AM
 - [1] Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns | ESPN | Sun 8:24 AM
-- [1] Rex appreciates support Bucs are giving Bucky Irving | ESPN | Sun 8:08 AM
 
 ## Tech/AI
 - [1] Nvidia to help develop research centre with Israel's Sheba medical center | Reuters | Sun 10:34 AM
 - [1] Anthropic to block Claude from being used to pretrain new AI models | CNBC | Sun 10:14 AM
+- [1] Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts | AP News | Sun 9:57 AM
 - [1] Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say | CNBC | Sun 5:00 AM
 - [1] OpenAI faces harsher demands from lenders, FT reports | Reuters | Sun 4:04 AM
 - [1] OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics | The Verge | Sun 3:59 AM
 
 ## Health
-- (none)
+- [1] US spy powers are set for a temporary extension as Congress gives final approval | AP News | Sun 9:13 AM
 
 ## Finance
-- (none)
+- [1] Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales | Reuters | Sun 11:05 AM
+- [1] Slowing wage growth allows Fed to take 'deep breath' -portfolio manager | Reuters | Sun 6:25 AM
+- [1] Brutal job market hits Black women hardest, with long-term unemployment soaring | AP News | Sun 6:00 AM
+- [1] Northern Trust 2056 Inflation-Linked Dist Ldr ETF (TIPH.N) Stock Price & Latest News | Reuters | Sat 3:27 PM
 
 ## Video games
 - [1] 8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules | Polygon.com | Sun 2:00 PM
