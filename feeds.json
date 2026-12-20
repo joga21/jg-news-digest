@@ -262,7 +262,12 @@
           "lotto",
           "PBA",
           "horoscope",
-          "recipe"
+          "recipe",
+          "guide",
+          "imperative",
+          "tips",
+          "holiday table",
+          "lifestyle"
         ]
       }
     ],
@@ -738,5 +743,8 @@
     "punt return",
     "yard TD",
     "gains "
-  ]
+  ],
+  "topic_limits": {
+    "World": 12
+  }
 }

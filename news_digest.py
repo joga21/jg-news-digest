@@ -257,6 +257,7 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
     blocked = {b.lower() for b in config.get("blocked_sources", [])}
     exclude = (re.compile("|".join(re.escape(w) for w in config["exclude_words"]), re.IGNORECASE)
                if config.get("exclude_words") else None)
+    limits = config.get("topic_limits", {})   # e.g. World covers three regions, so it gets more slots
     emitted: list[set[str]] = []   # stories already placed under an earlier topic
 
     for topic, specs in config["topics"].items():
@@ -282,7 +283,7 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
                 continue   # same story already listed under an earlier topic
             emitted.append(toks)
             top.append(it)
-            if len(top) == PER_TOPIC_LIMIT:
+            if len(top) == limits.get(topic, PER_TOPIC_LIMIT):
                 break
         result["topics"][topic] = [
             {
