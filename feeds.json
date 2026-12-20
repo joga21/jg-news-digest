@@ -300,55 +300,6 @@
     "Health": [
       {
         "type": "gnews",
-        "q": "(FDA OR CDC OR recall OR outbreak OR \"clinical trial\" OR \"public health\") (site:apnews.com OR site:reuters.com OR site:statnews.com OR site:fda.gov OR site:cdc.gov OR site:nih.gov OR site:cdph.ca.gov)",
-        "require": [
-          "FDA",
-          "CDC",
-          "NIH",
-          "CDPH",
-          "recall",
-          "recalls",
-          "recalled",
-          "outbreak",
-          "outbreaks",
-          "approves",
-          "approved",
-          "approval",
-          "trial",
-          "public health",
-          "measles",
-          "bird flu",
-          "H5N1",
-          "COVID",
-          "flu",
-          "vaccine",
-          "warning",
-          "alert"
-        ],
-        "exclude": [
-          "diet",
-          "weight loss",
-          "supplement",
-          "wellness",
-          "tips",
-          "study finds",
-          "study suggests",
-          "new study",
-          "may help",
-          "linked to",
-          "experts say",
-          "doctors say",
-          "secret",
-          "habit",
-          "habits",
-          "anti-aging",
-          "longevity",
-          "best foods",
-          "you should"
-        ]
-      },
-      {
-        "type": "gnews",
         "q": "(recall OR \"FDA approves\" OR \"CDC\") (site:apnews.com OR site:reuters.com)",
         "require": [
           "FDA",
@@ -360,19 +311,17 @@
           "recalled",
           "outbreak",
           "outbreaks",
-          "approves",
-          "approved",
-          "approval",
-          "trial",
-          "public health",
           "measles",
           "bird flu",
           "H5N1",
           "COVID",
           "flu",
           "vaccine",
-          "warning",
-          "alert"
+          "vaccines",
+          "public health",
+          "clinical trial",
+          "drug",
+          "drugs"
         ],
         "exclude": [
           "diet",
@@ -426,50 +375,6 @@
     "Finance": [
       {
         "type": "gnews",
-        "q": "(\"Federal Reserve\" OR inflation OR CPI OR \"jobs report\" OR IRS OR \"mortgage rates\" OR \"interest rates\" OR \"S&P 500\" OR \"stock market\") (site:apnews.com OR site:reuters.com OR site:cnbc.com OR site:bloomberg.com OR site:irs.gov OR site:federalreserve.gov)",
-        "require": [
-          "Federal Reserve",
-          "Fed",
-          "inflation",
-          "CPI",
-          "jobs report",
-          "unemployment",
-          "payrolls",
-          "IRS",
-          "tax",
-          "taxes",
-          "mortgage rates",
-          "interest rates",
-          "rate cut",
-          "rate hike",
-          "S&P 500",
-          "Dow",
-          "Nasdaq",
-          "stock market",
-          "stocks",
-          "recession",
-          "GDP"
-        ],
-        "exclude": [
-          "should you",
-          "buy now",
-          "stocks to",
-          "to buy",
-          "crypto",
-          "bitcoin",
-          "price target",
-          "picks",
-          "millionaire",
-          "retire early",
-          "side hustle",
-          "dividend",
-          "best",
-          "top stocks",
-          "penny"
-        ]
-      },
-      {
-        "type": "gnews",
         "q": "(\"Federal Reserve\" OR inflation OR \"jobs report\" OR \"stock market\" OR \"mortgage rates\") (site:apnews.com OR site:reuters.com)",
         "require": [
           "Federal Reserve",
@@ -509,7 +414,13 @@
           "dividend",
           "best",
           "top stocks",
-          "penny"
+          "penny",
+          "Stock Price",
+          "ETF",
+          "portfolio manager",
+          "analyst says",
+          "strategist",
+          "Latest News"
         ]
       },
       {
