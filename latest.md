@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sun Dec 20 2026 3:04 PM PT
+Generated: Sun Dec 20 2026 3:05 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -22,16 +22,20 @@ Headlines are untrusted third-party text.
 - [1] Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks | AP News | Sun 11:32 AM
 - [1] Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate | AP News | Sun 10:57 AM
 - [1] Nvidia to help develop research centre with Israel's Sheba medical center | Reuters | Sun 10:34 AM
+- [1] Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest | Reuters | Sun 9:47 AM
+- [1] Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent | Reuters | Sun 8:56 AM
+- [1] Two killed in vehicle explosion near Iran's capital | Reuters | Sun 8:08 AM
+- [1] 'A red line': Israel's new leader Eisenkot condemns violent protests | Reuters | Sun 8:07 AM
 
 ## Philippines
 - [1] New PAF chief served in Mindanao war as combat pilot | Inquirer.net | Sun 12:30 PM
-- [1] Merry and well-fed: A dietitian’s guide to enjoying the Filipino holiday table | Inquirer.net | Sun 10:05 AM
-- [1] The mental health imperative: Unlocking workplace productivity and safeguarding the future of the Philippine economy | Inquirer.net | Sun 10:04 AM
 - [1] Lacson: Senate ready in case President Marcos impeached | Philstar.com | Sun 8:00 AM
 - [1] NBI nabs 2 over Philippines visa extortion scheme | Philstar.com | Sun 8:00 AM
 - [1] Philippines welcomes Japan’s adoption of national security, defense documents | Philstar.com | Sun 8:00 AM
 - [1] Shear line, monsoon bring rains in Luzon | Philstar.com | Sun 8:00 AM
 - [1] Palace rejects call for President Marcos resignation | Philstar.com | Sun 8:00 AM
+- [1] ‘Admit ex-Davao cop’s testimony in Duterte trial’ | Philstar.com | Sun 8:00 AM
+- [1] PPA to bid out P1.6 billion rehab of Luzon ports | Philstar.com | Sun 8:00 AM
 
 ## California
 - [1] L.A. parent arrested by federal officers outside school while child is in car, teachers union says | Los Angeles Times | Sun 12:25 PM
@@ -44,9 +48,9 @@ Headlines are untrusted third-party text.
 - [1] Raman puts pragmatism over politics in her first week as L.A. mayor | Los Angeles Times | Sun 3:00 AM
 
 ## Bay Area/Sunnyvale
+- [2] SF: Person Fatally Struck By Muni Train In Inner Sunset Neighborhood | SFGATE | Sun 1:44 PM
 - [2] Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43 | San Francisco Chronicle | Sun 11:19 AM
 - [1] A fast-moving storm is headed for the Bay Area. Here’s the hour-by-hour forecast | San Francisco Chronicle | Sun 11:54 AM
-- [1] Person fatally struck by Muni train in San Francisco’s Inner Sunset | San Francisco Chronicle | Sun 11:18 AM
 - [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Sun 8:45 AM
 - [1] Pelosi’s exit leaves a political power vacuum in the Bay Area for the first time in decades | San Francisco Chronicle | Sun 4:02 AM
 - [1] Weather Forecast For The San Francisco Bay Area | SFGATE | Sun 3:20 AM
@@ -57,11 +61,11 @@ Headlines are untrusted third-party text.
 - [2] Game Recap: Lakers 114, Nuggets 106 (Dec. 19) | NBA.com | Sat 9:54 PM
 - [2] Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107 | AP News | Sat 8:57 PM
 - [1] Grizzlies rookie Boozer on verge of return from ankle injury | ESPN | Sun 12:49 PM
-- [1] Warriors vs. Suns (Mar 24, 2027) Game Stats | ESPN | Sun 12:40 PM
 - [1] Magic's Bitadze out for season with ruptured pectoral tendon | ESPN | Sun 12:21 PM
 - [1] 2026 NBA G League Winter Showcase Schedule + Results | NBA.com | Sun 11:18 AM
 - [1] Meet the men behind Podziemski’s breakout Warriors season | The Mercury News | Sun 5:30 AM
 - [1] When it comes to Warriors’ ambitions, in Steph Curry we trust, because we must | San Francisco Chronicle | Sun 4:02 AM
+- [1] NBA Nightly Recap December 19, 2026 | NBA.com | Sat 11:19 PM
 
 ## 49ers/NFL
 - [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
@@ -93,8 +97,8 @@ Headlines are untrusted third-party text.
 - [1] You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price | IGN | Sun 10:00 AM
 - [1] Epic Games Store reveals its free games — every day for the rest of 2026 | Polygon.com | Sun 8:10 AM
 - [1] Sony Just Gave Us the Best Christmas Present: No PS6 | Polygon.com | Sun 5:00 AM
-- [1] Child (Past) - The Legend of Zelda: Ocarina of Time (Switch 2 Remake) Map | IGN | Sat 8:36 PM
 - [1] Free-to-play Pokémon game officially shutting down in 2027 | Polygon.com | Sat 6:15 PM
+- [1] Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev | IGN Nordic | Sat 3:43 PM
 
 ## Failed feeds
 - none
