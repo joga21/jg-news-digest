@@ -186,9 +186,12 @@ def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime,
     require = (re.compile(r"(?<!\w)(?:" + "|".join(re.escape(w.strip()) for w in spec["require"]) + r")(?!\w)",
                           re.IGNORECASE) if spec.get("require") else None)
     items: list[Item] = []
+    drops = {"old_or_undated": 0, "require": 0, "blocked": 0, "exclude": 0, "classify": 0}
+    samples: list[str] = []
     for e in parsed.entries:
         when = entry_time(e)
         if not when or when < cutoff:
+            drops["old_or_undated"] += 1
             continue
         title, source = split_source(e.get("title", ""), fallback)
         if spec["type"] == "gnews":
@@ -198,19 +201,26 @@ def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime,
         if not title:
             continue
         if require and not require.search(title):
+            drops["require"] += 1
             continue
         if blocked and source.lower().startswith(tuple(blocked)):
+            drops["blocked"] += 1
             continue   # low-quality aggregators and regional mirrors
-        if exclude and exclude.search(title):
-            continue
-        if spec_exclude and spec_exclude.search(title):
-            continue   # per-feed noise words, e.g. wellness tips in the Health feed
+        if (exclude and exclude.search(title)) or (spec_exclude and spec_exclude.search(title)):
+            drops["exclude"] += 1
+            if len(samples) < 3:
+                samples.append(title[:90])
+            continue   # global and per-feed noise words
         if title.lower().startswith(source.lower().split(".")[0] + ":"):
             continue   # site homepage or section page, e.g. "Polygon: Gaming News..."
         tag = classify(topic, title)
         if tag is None:
+            drops["classify"] += 1
+            if len(samples) < 3:
+                samples.append(title[:90])
             continue
         items.append(Item(topic, title, source, e.get("link", ""), when, tag, {source.lower()}))
+    parse_feed.last_stats = {"drops": drops, "dropped_samples": samples}
     return items
 
 
@@ -254,7 +264,8 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
                 # Upkeep aid (JSON only): entries in the feed vs. kept after filters.
                 result["feed_stats"].append({"topic": topic, "feed": label[:80],
                                              "entries": len(feedparser.parse(raw).entries),
-                                             "kept": len(items)})
+                                             "kept": len(items),
+                                             **getattr(parse_feed, "last_stats", {})})
             except Exception as err:
                 result["failed_feeds"].append({"topic": topic, "feed": label, "error": str(err)[:200]})
         top = []
