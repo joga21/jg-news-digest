@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sun Dec 20 2026 2:30 PM PT
+Generated: Sun Dec 20 2026 2:32 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -24,9 +24,9 @@ Headlines are untrusted third-party text.
 - [1] Raman puts pragmatism over politics in her first week as L.A. mayor | Los Angeles Times | Sun 3:00 AM
 
 ## Bay Area/Sunnyvale
-- [2] SF: Person Fatally Struck By Muni Train In Inner Sunset Neighborhood | SFGATE | Sun 1:44 PM
 - [2] Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43 | San Francisco Chronicle | Sun 11:19 AM
 - [1] A fast-moving storm is headed for the Bay Area. Here’s the hour-by-hour forecast | San Francisco Chronicle | Sun 11:54 AM
+- [1] Person fatally struck by Muni train in San Francisco’s Inner Sunset | San Francisco Chronicle | Sun 11:18 AM
 - [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Sun 8:45 AM
 - [1] Pelosi’s exit leaves a political power vacuum in the Bay Area for the first time in decades | San Francisco Chronicle | Sun 4:02 AM
 - [1] Weather Forecast For The San Francisco Bay Area | SFGATE | Sun 3:20 AM
@@ -35,13 +35,13 @@ Headlines are untrusted third-party text.
 
 ## Warriors/NBA
 - [2] Game Recap: Lakers 114, Nuggets 106 (Dec. 19) | NBA.com | Sat 9:54 PM
-- [2] Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107 | AP News | Sat 8:57 PM
 - [1] Grizzlies rookie Boozer on verge of return from ankle injury | ESPN | Sun 12:49 PM
 - [1] Magic's Bitadze out for season with ruptured pectoral tendon | ESPN | Sun 12:21 PM
 - [1] 2026 NBA G League Winter Showcase Schedule + Results | NBA.com | Sun 11:18 AM
 - [1] Meet the men behind Podziemski’s breakout Warriors season | The Mercury News | Sun 5:30 AM
 - [1] When it comes to Warriors’ ambitions, in Steph Curry we trust, because we must | San Francisco Chronicle | Sun 4:02 AM
 - [1] NBA Nightly Recap December 19, 2026 | NBA.com | Sat 11:19 PM
+- [1] Suns 99-98 Warriors (Dec 18, 2025) Game Recap | ESPN | Sat 11:09 PM
 
 ## 49ers/NFL
 - [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
@@ -49,7 +49,7 @@ Headlines are untrusted third-party text.
 - [1] Panthers 45-20 Bengals (Dec 20, 2026) Game Recap | ESPN | Sun 1:33 PM
 - [1] Titans star rookie WR Carnell Tate leaves victory with ankle injury | ESPN | Sun 11:54 AM
 - [1] Falcons WR Drake London suffers concussion against Commanders | ESPN | Sun 11:10 AM
-- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:59 AM
+- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:37 AM
 - [1] Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns | ESPN | Sun 8:24 AM
 - [1] Rex appreciates support Bucs are giving Bucky Irving | ESPN | Sun 8:08 AM
 

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:30:42.929822+00:00",
+  "generated_at": "2026-12-20T22:32:23.268516+00:00",
   "topics": {
     "US politics": [
       {
@@ -135,14 +135,6 @@
     ],
     "Bay Area/Sunnyvale": [
       {
-        "title": "SF: Person Fatally Struck By Muni Train In Inner Sunset Neighborhood",
-        "source": "SFGATE",
-        "outlets": 2,
-        "published": "2026-12-20T21:44:20+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMVhNZC02QmdWa3J3bU1wQVdoTHJpQ1liaDZuMjdBbGtaLXUzU1Q2ZTlvZldWWVRaQjlBb3NBMm05UTRXcHdTRG8tQ1RfUDFuSWE3LURIUEU3c2h4VURHYk1GVmNlcEk1dXZOVHVfMDc1NktnNktlNWh2bnBvZ1BXVlpjaVRKZzI0bTk5d21aV3J3bE5JV0tLVmpqWTV6SzFrR201MFNmSQ?oc=5"
-      },
-      {
         "title": "Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43",
         "source": "San Francisco Chronicle",
         "outlets": 2,
@@ -157,6 +149,14 @@
         "published": "2026-12-20T19:54:22+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmdfbE9ub3EyTHh5R3pIUlBaeGJzSndtN1N3LXBEOTBWQUJ4Qi12X3UzRFBXMlhhaE9zYzRFZlVNbmtwM0lPU3YyTG1UTlpqSVJ1TUtJenhCSzM4MXM4ZHdNUVNMUmRsRmRlVFZZMlFaeDBNUzJuNXNwMTJaaE4wdnN1TXdIQVJSc3d6Vk9Jb3dpZDBN?oc=5"
+      },
+      {
+        "title": "Person fatally struck by Muni train in San Francisco\u2019s Inner Sunset",
+        "source": "San Francisco Chronicle",
+        "outlets": 1,
+        "published": "2026-12-20T19:18:05+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMnRReUZmM2RfOXAzenJiRG1xd3YtOTJxZHhPcXR3dllFZ1V6S0RDUzMxNjBnTG1MVUxjVGVSVkNlMWlib214LTNYQkdTUTQtVDlBTUE3eGFaTDBSbnZPS2E4dGQ4cF9qLXBFTF9LQWg0djFiS0RyWlBHdHA0WXVCWA?oc=5"
       },
       {
         "title": "Frosty's Christmas Bar - San Jose, CA\ud83c\udf84",
@@ -209,14 +209,6 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VFkwbUo5WVJHSkgtTnVFeWZidXpncXpnc29CWF90RWFsZlJMejIyRDBPcjZFUHA1ME1pc05pLVluMkxxNURqY0dMd1BWbGdwSzV0a29NbUU5THRkUTllRFpYbmJPX2llV3lsQ04waDN1dVNWa3dLX2Rsd2k?oc=5"
       },
       {
-        "title": "Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107",
-        "source": "AP News",
-        "outlets": 2,
-        "published": "2026-12-20T04:57:00+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1NsNEdLbk1WVmdiTDRJeldveENvV1M1WXpjS2d3bkFuY3dZRG1NclhLRlFkeHNlSUdKQy1UV0VvN21GNFhVRDRnTUtqendHVnQyMm0wR1Y3Zm1GX21HV0VpbWZ2bEJPa0pvSW1pRUJ3ZE1CaVVTbk0xN1FxdEJoWFhtS21ZZFNTel9kb29PUno?oc=5"
-      },
-      {
         "title": "Grizzlies rookie Boozer on verge of return from ankle injury",
         "source": "ESPN",
         "outlets": 1,
@@ -263,6 +255,14 @@
         "published": "2026-12-20T07:19:34+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHZRVnctVnhSOUc0SElTQWZTM01RaWhhTGJ2SVBDb2xITGlpRVUxcWVpdkloLWczWUpPMG1aMEtLVGRfRnhKMGF6ZFFGalphMjZCMThieUxaMDVzV2NJRWFXWk9RYU5EZ2JPYnE4ODVYaDJCT2lMMjcwVEt6OTdIR2J5SmpnNGJfUDZ3S3FmY0gtYkdiT19OQ0FFaEdEaGpmT2JvazlwY3M?oc=5"
+      },
+      {
+        "title": "Suns 99-98 Warriors (Dec 18, 2025) Game Recap",
+        "source": "ESPN",
+        "outlets": 1,
+        "published": "2026-12-20T07:09:20+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85eGstU0M3Z01ON091RTREcWRteDlUUTI3QXBMYmpvd2s3M2xSTDByNzRDOUdPVGJwdHZwaTk2WjVFdk53a1pWVzlwU0JtNkhzMGwzc21CMERONlE?oc=5"
       }
     ],
     "49ers/NFL": [
@@ -310,7 +310,7 @@
         "title": "NFL Scores, News & Stats | Latest Super Bowl News",
         "source": "AP News",
         "outlets": 1,
-        "published": "2026-12-20T18:59:36+00:00",
+        "published": "2026-12-20T18:37:39+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5"
       },
@@ -448,109 +448,286 @@
       "topic": "US politics",
       "feed": "(Congress OR \"White House\" OR Senate OR \"House Republicans\" OR \"House Democrats\"",
       "entries": 100,
-      "kept": 31
+      "kept": 31,
+      "drops": {
+        "old_or_undated": 0,
+        "require": 67,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 2
+      },
+      "dropped_samples": [
+        "4 million Americans have no vote in Congress. Who represents them?",
+        "Texas Democrats inherit Trump's deportation machine. Can they rein it in?"
+      ]
     },
     {
       "topic": "US politics",
       "feed": "NPR",
       "entries": 10,
-      "kept": 4
+      "kept": 4,
+      "drops": {
+        "old_or_undated": 2,
+        "require": 3,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 1
+      },
+      "dropped_samples": [
+        "4 million Americans have no vote in Congress. Who represents them?"
+      ]
     },
     {
       "topic": "California",
       "feed": "California (site:apnews.com OR site:calmatters.org OR site:latimes.com OR site:k",
       "entries": 100,
-      "kept": 12
+      "kept": 12,
+      "drops": {
+        "old_or_undated": 0,
+        "require": 88,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": []
     },
     {
       "topic": "California",
       "feed": "CalMatters",
       "entries": 10,
-      "kept": 0
+      "kept": 0,
+      "drops": {
+        "old_or_undated": 10,
+        "require": 0,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": []
     },
     {
       "topic": "Bay Area/Sunnyvale",
       "feed": "(Sunnyvale OR \"Bay Area\" OR \"Santa Clara County\" OR \"San Jose\" OR \"San Francisco",
       "entries": 100,
-      "kept": 13
+      "kept": 12,
+      "drops": {
+        "old_or_undated": 0,
+        "require": 85,
+        "blocked": 0,
+        "exclude": 1,
+        "classify": 2
+      },
+      "dropped_samples": [
+        "Could this experimental design be the future of San Francisco housing?",
+        "As Bay Area cities court the 49ers, Santa Clara faces a dilemma: How far should it go to k",
+        "Patricia Rose Hughey Obituary - Sunnyvale (1927-2026)"
+      ]
     },
     {
       "topic": "Bay Area/Sunnyvale",
       "feed": "Sunnyvale (site:mercurynews.com OR site:sfchronicle.com OR site:kqed.org OR site",
       "entries": 10,
-      "kept": 0
+      "kept": 0,
+      "drops": {
+        "old_or_undated": 3,
+        "require": 5,
+        "blocked": 0,
+        "exclude": 1,
+        "classify": 1
+      },
+      "dropped_samples": [
+        "Patricia Rose Hughey Obituary - Sunnyvale (1927-2026)",
+        "As Bay Area cities court the 49ers, Santa Clara faces a dilemma: How far should it go to k"
+      ]
     },
     {
       "topic": "Warriors/NBA",
       "feed": "\"Golden State Warriors\" OR Warriors (site:espn.com OR site:apnews.com OR site:nb",
       "entries": 100,
-      "kept": 7
+      "kept": 7,
+      "drops": {
+        "old_or_undated": 23,
+        "require": 56,
+        "blocked": 0,
+        "exclude": 5,
+        "classify": 9
+      },
+      "dropped_samples": [
+        "Siena Saints vs. Merrimack Warriors: Game Highlights",
+        "Warriors vs. Bucks (Dec 20, 2026) Odds and Spread",
+        "Laketown Squadron vs. Santa Cruz Warriors"
+      ]
     },
     {
       "topic": "Warriors/NBA",
       "feed": "NBA (site:apnews.com OR site:espn.com OR site:nba.com)",
       "entries": 100,
-      "kept": 19
+      "kept": 19,
+      "drops": {
+        "old_or_undated": 8,
+        "require": 63,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 10
+      },
+      "dropped_samples": [
+        "Source: 76ers' Joel Embiid (ankle) to be reevaluated in 1 week",
+        "Fantasy adds, NBA bets to make for Sunday: Jared McCain to step up for Thunder?",
+        "- Official NBA"
+      ]
     },
     {
       "topic": "49ers/NFL",
       "feed": "49ers (site:espn.com OR site:apnews.com OR site:nfl.com OR site:49ers.com OR sit",
       "entries": 100,
-      "kept": 2
+      "kept": 2,
+      "drops": {
+        "old_or_undated": 10,
+        "require": 86,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 2
+      },
+      "dropped_samples": [
+        "As Bay Area cities court the 49ers, Santa Clara faces a dilemma: How far should it go to k",
+        "Charlotte 49ers vs. East Tennessee State Buccaneers: Game Highlights"
+      ]
     },
     {
       "topic": "49ers/NFL",
       "feed": "NFL (site:apnews.com OR site:espn.com)",
       "entries": 100,
-      "kept": 22
+      "kept": 22,
+      "drops": {
+        "old_or_undated": 9,
+        "require": 57,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 12
+      },
+      "dropped_samples": [
+        "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
+        "Bears expected to bring back C.J. Gardner-Johnson, coach Ben Johnson says",
+        "Lions-Vikings betting preview: Tips, analysis and our top prop plays"
+      ]
     },
     {
       "topic": "Tech/AI",
       "feed": "(AI OR \"artificial intelligence\" OR Apple OR Google OR Microsoft OR Nvidia OR Op",
       "entries": 100,
-      "kept": 8
+      "kept": 8,
+      "drops": {
+        "old_or_undated": 91,
+        "require": 0,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 1
+      },
+      "dropped_samples": [
+        "PODCAST: Luigi Mangione, Rubio moves to deport Somali refugees and AI squeezes young worke"
+      ]
     },
     {
       "topic": "Tech/AI",
       "feed": "Ars Technica",
       "entries": 20,
-      "kept": 0
+      "kept": 0,
+      "drops": {
+        "old_or_undated": 18,
+        "require": 2,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": []
     },
     {
       "topic": "Health",
       "feed": "(FDA OR CDC OR recall OR outbreak OR \"clinical trial\" OR \"public health\") (site:",
       "entries": 100,
-      "kept": 0
+      "kept": 0,
+      "drops": {
+        "old_or_undated": 97,
+        "require": 3,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": []
     },
     {
       "topic": "Health",
       "feed": "FDA recalls",
       "entries": 20,
-      "kept": 0
+      "kept": 0,
+      "drops": {
+        "old_or_undated": 20,
+        "require": 0,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": []
     },
     {
       "topic": "Finance",
       "feed": "(\"Federal Reserve\" OR inflation OR CPI OR \"jobs report\" OR IRS OR \"mortgage rate",
       "entries": 100,
-      "kept": 0
+      "kept": 0,
+      "drops": {
+        "old_or_undated": 97,
+        "require": 3,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": []
     },
     {
       "topic": "Finance",
       "feed": "Federal Reserve",
       "entries": 20,
-      "kept": 0
+      "kept": 0,
+      "drops": {
+        "old_or_undated": 20,
+        "require": 0,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": []
     },
     {
       "topic": "Video games",
       "feed": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR",
       "entries": 100,
-      "kept": 9
+      "kept": 9,
+      "drops": {
+        "old_or_undated": 0,
+        "require": 72,
+        "blocked": 2,
+        "exclude": 3,
+        "classify": 13
+      },
+      "dropped_samples": [
+        "How to watch The Legend of Zelda movie Nintendo Direct and what to expect",
+        "10 N64 Games That Were Once Considered Masterpieces",
+        "Diablo Meets Dead Cells in the Greatest New Action Game of 2027"
+      ]
     },
     {
       "topic": "Video games",
       "feed": "GamesIndustry.biz",
       "entries": 100,
-      "kept": 0
+      "kept": 0,
+      "drops": {
+        "old_or_undated": 100,
+        "require": 0,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": []
     }
   ]
 }
