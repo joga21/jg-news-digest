@@ -186,12 +186,15 @@ def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime,
     require = (re.compile(r"(?<!\w)(?:" + "|".join(re.escape(w.strip()) for w in spec["require"]) + r")(?!\w)",
                           re.IGNORECASE) if spec.get("require") else None)
     items: list[Item] = []
-    drops = {"old_or_undated": 0, "require": 0, "blocked": 0, "exclude": 0, "classify": 0}
+    drops = {"undated": 0, "old": 0, "require": 0, "blocked": 0, "exclude": 0, "classify": 0}
     samples: list[str] = []
     for e in parsed.entries:
         when = entry_time(e)
-        if not when or when < cutoff:
-            drops["old_or_undated"] += 1
+        if not when:
+            drops["undated"] += 1
+            continue
+        if when < cutoff:
+            drops["old"] += 1
             continue
         title, source = split_source(e.get("title", ""), fallback)
         if spec["type"] == "gnews":
@@ -220,7 +223,9 @@ def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime,
                 samples.append(title[:90])
             continue
         items.append(Item(topic, title, source, e.get("link", ""), when, tag, {source.lower()}))
-    parse_feed.last_stats = {"drops": drops, "dropped_samples": samples}
+    newest = max((t for t in (entry_time(e) for e in parsed.entries) if t), default=None)
+    parse_feed.last_stats = {"drops": drops, "dropped_samples": samples,
+                             "newest_entry": newest.isoformat() if newest else None}
     return items
 
 
