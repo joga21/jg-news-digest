@@ -236,7 +236,7 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
     now = now or datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=MAX_AGE_HOURS)
     config = json.loads(FEEDS_FILE.read_text())
-    result = {"generated_at": now.isoformat(), "topics": {}, "failed_feeds": []}
+    result = {"generated_at": now.isoformat(), "topics": {}, "failed_feeds": [], "feed_stats": []}
     blocked = {b.lower() for b in config.get("blocked_sources", [])}
     exclude = (re.compile("|".join(re.escape(w) for w in config["exclude_words"]), re.IGNORECASE)
                if config.get("exclude_words") else None)
@@ -251,6 +251,10 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
                 raw = fetcher(url)
                 items = parse_feed(topic, spec, raw, cutoff, blocked, exclude)
                 collected.extend(items)
+                # Upkeep aid (JSON only): entries in the feed vs. kept after filters.
+                result["feed_stats"].append({"topic": topic, "feed": label[:80],
+                                             "entries": len(feedparser.parse(raw).entries),
+                                             "kept": len(items)})
             except Exception as err:
                 result["failed_feeds"].append({"topic": topic, "feed": label, "error": str(err)[:200]})
         top = []
