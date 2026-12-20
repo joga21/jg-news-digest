@@ -1,17 +1,17 @@
 # News candidates
-Generated: Sun Dec 20 2026 2:05 PM PT
+Generated: Sun Dec 20 2026 2:29 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
 - [3] US Senate bans sexual relations between members and staff | Reuters | Sun 9:46 AM
-- [2] Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights | PBS | Sun 12:00 PM
 - [2] US Senate sends college sports overhaul to Trump | Reuters | Sun 9:43 AM
 - [2] US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific | AP News | Sun 5:23 AM
+- [1] A surge of productivity in the Senate, as unified Republican control of Washington ends | NPR | Sun 2:23 PM
 - [1] For some young conservatives, Trump's immigration crackdown hasn't gone far enough | Reuters | Sun 12:31 PM
+- [1] Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights | PBS | Sun 12:00 PM
 - [1] US Senate passes export-control legislation amid Nvidia concerns | Reuters | Sun 11:57 AM
 - [1] Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | AP News | Sun 11:53 AM
-- [1] US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress | Reuters | Sun 10:43 AM
 
 ## California
 - [1] L.A. parent arrested by federal officers outside school while child is in car, teachers union says | Los Angeles Times | Sun 12:25 PM
@@ -24,34 +24,34 @@ Headlines are untrusted third-party text.
 - [1] Raman puts pragmatism over politics in her first week as L.A. mayor | Los Angeles Times | Sun 3:00 AM
 
 ## Bay Area/Sunnyvale
+- [2] SF: Person Fatally Struck By Muni Train In Inner Sunset Neighborhood | SFGATE | Sun 1:44 PM
 - [2] Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43 | San Francisco Chronicle | Sun 11:19 AM
 - [1] A fast-moving storm is headed for the Bay Area. Here’s the hour-by-hour forecast | San Francisco Chronicle | Sun 11:54 AM
-- [1] Person fatally struck by Muni train in San Francisco’s Inner Sunset | San Francisco Chronicle | Sun 11:18 AM
 - [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Sun 8:45 AM
 - [1] Pelosi’s exit leaves a political power vacuum in the Bay Area for the first time in decades | San Francisco Chronicle | Sun 4:02 AM
+- [1] Weather Forecast For The San Francisco Bay Area | SFGATE | Sun 3:20 AM
 - [1] Beach hazards statement issued for San Francisco County for Sunday – waves of 15 to 20 feet foreseen | The Mercury News | Sat 11:37 PM
 - [1] SF: 3 Displaced In Residential Fire Near San Francisco State University | SFGATE | Sat 10:52 PM
-- [1] No. 1 De La Salle edges No. 2 Riordan in an intense Bay Area boys basketball showdown in Concord | The Mercury News | Sat 10:07 PM
 
 ## Warriors/NBA
 - [2] Game Recap: Lakers 114, Nuggets 106 (Dec. 19) | NBA.com | Sat 9:54 PM
-- [2] Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107 | AP News | Sat 8:57 PM
+- [1] LIVE Rockets 14, Raptors 14 | NBA.com | Sun 12:49 PM
 - [1] Grizzlies rookie Boozer on verge of return from ankle injury | ESPN | Sun 12:49 PM
 - [1] Magic's Bitadze out for season with ruptured pectoral tendon | ESPN | Sun 12:21 PM
+- [1] 2026 NBA G League Winter Showcase Schedule + Results | NBA.com | Sun 11:18 AM
 - [1] Meet the men behind Podziemski’s breakout Warriors season | The Mercury News | Sun 5:30 AM
 - [1] When it comes to Warriors’ ambitions, in Steph Curry we trust, because we must | San Francisco Chronicle | Sun 4:02 AM
-- [1] Nelson American Indian Warriors 2026-27 Men's College Basketball Stats | ESPN | Sun 1:14 AM
 - [1] NBA Nightly Recap December 19, 2026 | NBA.com | Sat 11:19 PM
 
 ## 49ers/NFL
-- [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sat 8:58 PM
-- [1] Jaguars 16-10 Texans (Dec 20, 2026) Game Recap | ESPN | Sun 1:50 PM
+- [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
+- [1] Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games | ESPN | Sun 1:43 PM
+- [1] Panthers 45-20 Bengals (Dec 20, 2026) Game Recap | ESPN | Sun 1:33 PM
 - [1] Titans star rookie WR Carnell Tate leaves victory with ankle injury | ESPN | Sun 11:54 AM
 - [1] Falcons WR Drake London suffers concussion against Commanders | ESPN | Sun 11:10 AM
-- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:37 AM
+- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:50 AM
 - [1] Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns | ESPN | Sun 8:24 AM
-- [1] Christian McCaffrey is 49ers’ new behind-closed-doors hype man | The Mercury News | Sun 5:45 AM
-- [1] Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes | ESPN | Sun 3:00 AM
+- [1] Rex appreciates support Bucs are giving Bucky Irving | ESPN | Sun 8:08 AM
 
 ## Tech/AI
 - [1] Nvidia to help develop research centre with Israel's Sheba medical center | Reuters | Sun 10:34 AM
@@ -60,13 +60,19 @@ Headlines are untrusted third-party text.
 - [1] OpenAI faces harsher demands from lenders, FT reports | Reuters | Sun 4:04 AM
 - [1] OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics | The Verge | Sun 3:59 AM
 
+## Health
+- (none)
+
+## Finance
+- (none)
+
 ## Video games
+- [1] 8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules | Polygon.com | Sun 2:00 PM
 - [1] Epic Games Set to Ban AI Training on Its Products in Ironic Twist | Polygon.com | Sun 1:03 PM
 - [1] Xbox Game Pass finally gets the most terrifying dating sim ever made | Polygon.com | Sun 11:00 AM
 - [1] You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price | IGN | Sun 10:00 AM
 - [1] Epic Games Store reveals its free games — every day for the rest of 2026 | Polygon.com | Sun 8:10 AM
 - [1] Sony Just Gave Us the Best Christmas Present: No PS6 | Polygon.com | Sun 5:00 AM
-- [1] Child (Past) - The Legend of Zelda: Ocarina of Time (Switch 2 Remake) Map | IGN | Sat 8:36 PM
 - [1] Free-to-play Pokémon game officially shutting down in 2027 | Polygon.com | Sat 6:15 PM
 - [1] Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev | IGN Nordic | Sat 3:43 PM
 
