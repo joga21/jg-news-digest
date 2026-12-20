@@ -206,7 +206,7 @@
       },
       {
         "type": "gnews",
-        "q": "NFL (site:apnews.com OR site:espn.com OR site:nfl.com)",
+        "q": "NFL (site:apnews.com OR site:espn.com)",
         "require": [
           "NFL",
           "Cardinals",
@@ -348,6 +348,17 @@
   "exclude_words": [
     "Santa Cruz Warriors",
     "high school",
-    "prep"
+    "prep",
+    "Rainbow Warriors",
+    "pregame",
+    "game details",
+    "obituary",
+    "favorite",
+    "greatest",
+    "masterpiece",
+    "can't-miss play",
+    "punt return",
+    "yard TD",
+    "gains "
   ]
 }
