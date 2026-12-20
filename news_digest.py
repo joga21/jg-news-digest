@@ -56,7 +56,9 @@ DROP_PATTERNS = [
     r"review:", r"hands-on",
     # Non-article pages and filler that Google News and team feeds surface.
     r"live score", r"play-by-play", r"game summary", r"box score", r"highlights",
-    r"best plays", r"trailer", r"gameplay", r"top \d+", r"my top", r"best of",
+    r"best plays", r"trailer", r"gameplay", r"my top", r"best of",
+    # Playoff "what if" pieces are speculation; actual clinches and eliminations pass.
+    r"scenarios?", r"simulator", r"playoff picture", r"path to the playoffs",
     r"ranked", r"ranking", r"archive", r"newsletter", r"explained", r"why ", r"what's next",
 ]
 # Speculation words. These drop the item unless it's an allowed sports insider report

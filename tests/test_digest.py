@@ -40,6 +40,12 @@ class ClassifyTests(unittest.TestCase):
         self.assertEqual(nd.classify("Warriors/NBA", "Warriors beat Suns 118-110 behind Curry's 34"), "")
         self.assertEqual(nd.classify("US politics", "Candidate files to run for governor"), "")
 
+    def test_milestones_and_clinches_kept_scenarios_dropped(self):
+        self.assertEqual(nd.classify("Warriors/NBA", "Klay Thompson moves into top 3 all-time in 3-pointers"), "")
+        self.assertEqual(nd.classify("49ers/NFL", "49ers clinch NFC West with win over Seahawks"), "")
+        self.assertIsNone(nd.classify("49ers/NFL", "49ers playoff scenarios: how they can clinch in Week 16"))
+        self.assertIsNone(nd.classify("49ers/NFL", "San Francisco 49ers 2026 NFL Playoff Simulator - The Athletic"))
+
     def test_insider_deal_reports_tagged(self):
         self.assertEqual(nd.classify("Warriors/NBA", "Warriors agree to trade with Hawks, sources say - per Shams Charania"), "reported")
         self.assertEqual(nd.classify("49ers/NFL", "Schefter: 49ers sign kicker to two-year extension"), "reported")
