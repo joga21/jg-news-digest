@@ -40,6 +40,7 @@ OUT_JSON = ROOT / "latest.json"
 
 MAX_AGE_HOURS = 26          # a little over 24h so a late cron run doesn't lose stories
 PER_TOPIC_LIMIT = 8         # candidates per topic handed to the digest
+MIN_WORDS = 5               # shorter "headlines" are usually section pages, not stories
 FETCH_TIMEOUT_S = 20
 FETCH_RETRIES = 2
 USER_AGENT = "jg-news-digest/1.0 (+https://github.com/joga21/jg-news-digest)"
@@ -53,6 +54,10 @@ DROP_PATTERNS = [
     r"how to watch", r"where to watch", r"live stream", r"what we know",
     r"grades", r"podcast", r"quiz", r"deals? of the day", r"on sale", r"% off",
     r"review:", r"hands-on",
+    # Non-article pages and filler that Google News and team feeds surface.
+    r"live score", r"play-by-play", r"game summary", r"box score", r"highlights",
+    r"best plays", r"trailer", r"gameplay", r"top \d+", r"my top", r"best of",
+    r"ranked", r"ranking", r"archive", r"newsletter", r"explained", r"why ", r"what's next",
 ]
 # Speculation words. These drop the item unless it's an allowed sports insider report
 # AND it has no SOFT_RUMOR words. Softer words like "could" are left to the digest's
@@ -138,6 +143,10 @@ def entry_time(entry) -> datetime | None:
 
 def classify(topic: str, title: str) -> str | None:
     """Return None to drop, "" to keep, or "reported" for a kept insider report."""
+    if len(title.split()) < MIN_WORDS:
+        return None
+    if title.rstrip().endswith("?"):
+        return None   # question headlines are almost always analysis or speculation
     if DROP_RX.search(title):
         return None
     if topic in SPORTS_TOPICS and SOFT_RX.search(title):
@@ -169,6 +178,10 @@ def same_story(a: set[str], b: set[str]) -> bool:
 def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime) -> list[Item]:
     parsed = feedparser.parse(raw)
     fallback = spec.get("source", "unknown")
+    # Optional per-feed keyword gate, e.g. a California feed must mention California.
+    # Whole-word match so "AI" doesn't match "aid" or "air".
+    require = (re.compile(r"(?<!\w)(?:" + "|".join(re.escape(w.strip()) for w in spec["require"]) + r")(?!\w)",
+                          re.IGNORECASE) if spec.get("require") else None)
     items: list[Item] = []
     for e in parsed.entries:
         when = entry_time(e)
@@ -180,6 +193,8 @@ def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime) -> list[Ite
             if isinstance(src, dict) and src.get("title"):
                 source = src["title"]
         if not title:
+            continue
+        if require and not require.search(title):
             continue
         tag = classify(topic, title)
         if tag is None:
@@ -211,6 +226,7 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
     cutoff = now - timedelta(hours=MAX_AGE_HOURS)
     config = json.loads(FEEDS_FILE.read_text())
     result = {"generated_at": now.isoformat(), "topics": {}, "failed_feeds": []}
+    emitted: list[set[str]] = []   # stories already placed under an earlier topic
 
     for topic, specs in config["topics"].items():
         collected: list[Item] = []
@@ -223,7 +239,15 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
                 collected.extend(items)
             except Exception as err:
                 result["failed_feeds"].append({"topic": topic, "feed": label, "error": str(err)[:200]})
-        top = cluster(collected)[:PER_TOPIC_LIMIT]
+        top = []
+        for it in cluster(collected):
+            toks = tokens(it.title)
+            if any(same_story(toks, prev) for prev in emitted):
+                continue   # same story already listed under an earlier topic
+            emitted.append(toks)
+            top.append(it)
+            if len(top) == PER_TOPIC_LIMIT:
+                break
         result["topics"][topic] = [
             {
                 "title": i.title,

@@ -1,33 +1,206 @@
 {
-  "_comment": "Feeds per topic. 'gnews' entries are Google News RSS search queries (the script adds when:1d and the US English locale). 'rss' entries are direct feed URLs. Edit this file to change sources; no code change needed.",
+  "_comment": "Feeds per topic. 'gnews' entries are Google News RSS search queries (the script adds when:1d and the US English locale). 'rss' entries are direct feed URLs. Edit this file to change sources; no code change needed. Optional 'require' is a list of words; an item from that feed is kept only if its headline contains one.",
   "topics": {
     "US politics": [
-      {"type": "gnews", "q": "(Congress OR \"White House\" OR Senate OR \"Supreme Court\" OR president) (site:apnews.com OR site:reuters.com OR site:npr.org OR site:pbs.org)"},
-      {"type": "rss", "url": "https://feeds.npr.org/1014/rss.xml", "source": "NPR"}
+      {
+        "type": "gnews",
+        "q": "(Congress OR \"White House\" OR Senate OR \"House Republicans\" OR \"House Democrats\" OR \"Supreme Court\" OR Trump OR federal) (site:apnews.com OR site:reuters.com OR site:npr.org OR site:pbs.org)"
+      },
+      {
+        "type": "rss",
+        "url": "https://feeds.npr.org/1014/rss.xml",
+        "source": "NPR",
+        "require": [
+          "Congress",
+          "White House",
+          "Senate",
+          "House",
+          "Supreme Court",
+          "Trump",
+          "federal",
+          "administration",
+          "GOP",
+          "Republican",
+          "Democrat",
+          "U.S.",
+          "US"
+        ]
+      }
     ],
     "California": [
-      {"type": "gnews", "q": "California (site:apnews.com OR site:calmatters.org OR site:latimes.com OR site:kqed.org OR site:gov.ca.gov)"},
-      {"type": "rss", "url": "https://calmatters.org/feed/", "source": "CalMatters"}
+      {
+        "type": "gnews",
+        "q": "California (site:apnews.com OR site:calmatters.org OR site:latimes.com OR site:kqed.org OR site:gov.ca.gov)",
+        "require": [
+          "California",
+          "Calif.",
+          "Newsom",
+          "Sacramento",
+          "Los Angeles",
+          "L.A.",
+          "San Diego",
+          "San Francisco",
+          "Bay Area",
+          "Oakland",
+          "San Jose",
+          "Fresno",
+          "CalMatters",
+          "CA"
+        ]
+      },
+      {
+        "type": "rss",
+        "url": "https://calmatters.org/feed/",
+        "source": "CalMatters",
+        "require": [
+          "California",
+          "Calif.",
+          "Newsom",
+          "Sacramento",
+          "Los Angeles",
+          "L.A.",
+          "San Diego",
+          "San Francisco",
+          "Bay Area",
+          "Oakland",
+          "San Jose",
+          "Fresno",
+          "CalMatters",
+          "CA"
+        ]
+      }
     ],
     "Bay Area/Sunnyvale": [
-      {"type": "gnews", "q": "(Sunnyvale OR \"Bay Area\" OR \"Santa Clara County\" OR \"San Jose\" OR \"San Francisco\") (site:mercurynews.com OR site:sfchronicle.com OR site:kqed.org OR site:sfgate.com OR site:apnews.com)"},
-      {"type": "gnews", "q": "Sunnyvale"}
+      {
+        "type": "gnews",
+        "q": "(Sunnyvale OR \"Bay Area\" OR \"Santa Clara County\" OR \"San Jose\" OR \"San Francisco\") (site:mercurynews.com OR site:sfchronicle.com OR site:kqed.org OR site:sfgate.com OR site:apnews.com)",
+        "require": [
+          "Sunnyvale",
+          "Bay Area",
+          "Santa Clara",
+          "San Jose",
+          "San Francisco",
+          "Oakland",
+          "Peninsula",
+          "Silicon Valley",
+          "Mountain View",
+          "Palo Alto",
+          "Cupertino",
+          "Fremont",
+          "Berkeley",
+          "San Mateo",
+          "Alameda",
+          "Contra Costa",
+          "Marin",
+          "BART",
+          "Caltrain",
+          "Muni"
+        ]
+      },
+      {
+        "type": "gnews",
+        "q": "Sunnyvale",
+        "require": [
+          "Sunnyvale",
+          "Bay Area",
+          "Santa Clara",
+          "San Jose",
+          "San Francisco",
+          "Oakland",
+          "Peninsula",
+          "Silicon Valley",
+          "Mountain View",
+          "Palo Alto",
+          "Cupertino",
+          "Fremont",
+          "Berkeley",
+          "San Mateo",
+          "Alameda",
+          "Contra Costa",
+          "Marin",
+          "BART",
+          "Caltrain",
+          "Muni"
+        ]
+      }
     ],
     "Warriors/NBA": [
-      {"type": "gnews", "q": "\"Golden State Warriors\" OR Warriors (site:espn.com OR site:apnews.com OR site:nba.com OR site:nytimes.com OR site:mercurynews.com OR site:sfchronicle.com)"},
-      {"type": "gnews", "q": "NBA (site:apnews.com OR site:espn.com OR site:nba.com)"}
+      {
+        "type": "gnews",
+        "q": "\"Golden State Warriors\" OR Warriors (site:espn.com OR site:apnews.com OR site:nba.com OR site:nytimes.com OR site:mercurynews.com OR site:sfchronicle.com)",
+        "require": [
+          "Warriors",
+          "Golden State",
+          "Curry",
+          "Kerr"
+        ]
+      },
+      {
+        "type": "gnews",
+        "q": "NBA (site:apnews.com OR site:espn.com OR site:nba.com)"
+      }
     ],
     "49ers/NFL": [
-      {"type": "gnews", "q": "49ers (site:espn.com OR site:apnews.com OR site:nfl.com OR site:49ers.com OR site:nytimes.com OR site:mercurynews.com OR site:sfchronicle.com)"},
-      {"type": "gnews", "q": "NFL (site:apnews.com OR site:espn.com OR site:nfl.com)"}
+      {
+        "type": "gnews",
+        "q": "49ers (site:espn.com OR site:apnews.com OR site:nfl.com OR site:49ers.com OR site:nytimes.com OR site:mercurynews.com OR site:sfchronicle.com)",
+        "require": [
+          "49ers",
+          "Niners",
+          "Shanahan",
+          "Purdy",
+          "Levi's"
+        ]
+      },
+      {
+        "type": "gnews",
+        "q": "NFL (site:apnews.com OR site:espn.com OR site:nfl.com)"
+      }
     ],
     "Tech/AI": [
-      {"type": "gnews", "q": "(AI OR \"artificial intelligence\" OR Apple OR Google OR Microsoft OR Nvidia OR OpenAI OR Anthropic) (site:apnews.com OR site:reuters.com OR site:theverge.com OR site:arstechnica.com OR site:cnbc.com)"},
-      {"type": "rss", "url": "https://feeds.arstechnica.com/arstechnica/index", "source": "Ars Technica"}
+      {
+        "type": "gnews",
+        "q": "(AI OR \"artificial intelligence\" OR Apple OR Google OR Microsoft OR Nvidia OR OpenAI OR Anthropic) (site:apnews.com OR site:reuters.com OR site:theverge.com OR site:arstechnica.com OR site:cnbc.com)"
+      },
+      {
+        "type": "rss",
+        "url": "https://feeds.arstechnica.com/arstechnica/index",
+        "source": "Ars Technica",
+        "require": [
+          "AI",
+          "Apple",
+          "Google",
+          "Microsoft",
+          "Nvidia",
+          "OpenAI",
+          "Anthropic",
+          "Meta",
+          "Amazon",
+          "Tesla",
+          "chip",
+          "iPhone",
+          "Android",
+          "Windows",
+          "cyber",
+          "hack",
+          "breach",
+          "outage",
+          "FCC",
+          "FTC",
+          "antitrust"
+        ]
+      }
     ],
     "Video games": [
-      {"type": "gnews", "q": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR site:ign.com OR site:gamesindustry.biz OR site:polygon.com OR site:apnews.com)"},
-      {"type": "rss", "url": "https://www.gamesindustry.biz/feed", "source": "GamesIndustry.biz"}
+      {
+        "type": "gnews",
+        "q": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR site:ign.com OR site:gamesindustry.biz OR site:polygon.com OR site:apnews.com)"
+      },
+      {
+        "type": "rss",
+        "url": "https://www.gamesindustry.biz/feed",
+        "source": "GamesIndustry.biz"
+      }
     ]
   }
 }

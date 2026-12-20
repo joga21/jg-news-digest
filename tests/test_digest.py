@@ -48,6 +48,22 @@ class ClassifyTests(unittest.TestCase):
         self.assertIsNone(nd.classify("49ers/NFL", "49ers agree to deal with receiver, sources say"))
 
 
+class NewRuleTests(unittest.TestCase):
+    def test_junk_and_questions_dropped(self):
+        self.assertIsNone(nd.classify("Video games", "Archive"))
+        self.assertIsNone(nd.classify("Warriors/NBA", "Rockets vs. Raptors (20 Dec, 2026) Live Score"))
+        self.assertIsNone(nd.classify("Warriors/NBA", "Why has Warriors defense struggled, and what's the fix?"))
+
+    def test_require_is_whole_word(self):
+        spec = {"type": "rss", "source": "X", "require": ["AI", "U.S."]}
+        raw = rss([("Food aid shipments arrive in Gaza this week", 1, "X"),
+                   ("New AI model released by lab this week", 1, "X"),
+                   ("U.S. Senate confirms new trade representative", 1, "X")])
+        got = [i.title for i in nd.parse_feed("Tech/AI", spec, raw, NOW - timedelta(hours=26))]
+        self.assertEqual(got, ["New AI model released by lab this week",
+                               "U.S. Senate confirms new trade representative"])
+
+
 class BuildTests(unittest.TestCase):
     def test_build_clusters_ranks_and_reports_failures(self):
         feeds = {
