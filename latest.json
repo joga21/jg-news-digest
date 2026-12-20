@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:29:12.133602+00:00",
+  "generated_at": "2026-12-20T22:30:42.929822+00:00",
   "topics": {
     "US politics": [
       {
@@ -209,12 +209,12 @@
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VFkwbUo5WVJHSkgtTnVFeWZidXpncXpnc29CWF90RWFsZlJMejIyRDBPcjZFUHA1ME1pc05pLVluMkxxNURqY0dMd1BWbGdwSzV0a29NbUU5THRkUTllRFpYbmJPX2llV3lsQ04waDN1dVNWa3dLX2Rsd2k?oc=5"
       },
       {
-        "title": "LIVE | Rockets 14, Raptors 14",
-        "source": "NBA.com",
-        "outlets": 1,
-        "published": "2026-12-20T20:49:31+00:00",
+        "title": "Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107",
+        "source": "AP News",
+        "outlets": 2,
+        "published": "2026-12-20T04:57:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83Mm5pTG4yZjN2NElON1ZOZGpwQWJOeVhOdHNjUUJ5STkyUnNsVHJPN3pWcVgyRVBXUEJTX0lPb3JvcVE2LVFKTHBIOVBzNmxtVWVMRkpSRTVDb3BUQk04TVByV2hmR1ZjdlRj?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1NsNEdLbk1WVmdiTDRJeldveENvV1M1WXpjS2d3bkFuY3dZRG1NclhLRlFkeHNlSUdKQy1UV0VvN21GNFhVRDRnTUtqendHVnQyMm0wR1Y3Zm1GX21HV0VpbWZ2bEJPa0pvSW1pRUJ3ZE1CaVVTbk0xN1FxdEJoWFhtS21ZZFNTel9kb29PUno?oc=5"
       },
       {
         "title": "Grizzlies rookie Boozer on verge of return from ankle injury",
@@ -310,7 +310,7 @@
         "title": "NFL Scores, News & Stats | Latest Super Bowl News",
         "source": "AP News",
         "outlets": 1,
-        "published": "2026-12-20T18:50:15+00:00",
+        "published": "2026-12-20T18:59:36+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9fRi02OXd4bXBMeDZqWl9nMVZwbF9YY3QyQzluc1o4U2RIR1VWMGR6VjVzTjVuSlFtOVVpeWhRRQ?oc=5"
       },
@@ -442,5 +442,115 @@
       }
     ]
   },
-  "failed_feeds": []
+  "failed_feeds": [],
+  "feed_stats": [
+    {
+      "topic": "US politics",
+      "feed": "(Congress OR \"White House\" OR Senate OR \"House Republicans\" OR \"House Democrats\"",
+      "entries": 100,
+      "kept": 31
+    },
+    {
+      "topic": "US politics",
+      "feed": "NPR",
+      "entries": 10,
+      "kept": 4
+    },
+    {
+      "topic": "California",
+      "feed": "California (site:apnews.com OR site:calmatters.org OR site:latimes.com OR site:k",
+      "entries": 100,
+      "kept": 12
+    },
+    {
+      "topic": "California",
+      "feed": "CalMatters",
+      "entries": 10,
+      "kept": 0
+    },
+    {
+      "topic": "Bay Area/Sunnyvale",
+      "feed": "(Sunnyvale OR \"Bay Area\" OR \"Santa Clara County\" OR \"San Jose\" OR \"San Francisco",
+      "entries": 100,
+      "kept": 13
+    },
+    {
+      "topic": "Bay Area/Sunnyvale",
+      "feed": "Sunnyvale (site:mercurynews.com OR site:sfchronicle.com OR site:kqed.org OR site",
+      "entries": 10,
+      "kept": 0
+    },
+    {
+      "topic": "Warriors/NBA",
+      "feed": "\"Golden State Warriors\" OR Warriors (site:espn.com OR site:apnews.com OR site:nb",
+      "entries": 100,
+      "kept": 7
+    },
+    {
+      "topic": "Warriors/NBA",
+      "feed": "NBA (site:apnews.com OR site:espn.com OR site:nba.com)",
+      "entries": 100,
+      "kept": 19
+    },
+    {
+      "topic": "49ers/NFL",
+      "feed": "49ers (site:espn.com OR site:apnews.com OR site:nfl.com OR site:49ers.com OR sit",
+      "entries": 100,
+      "kept": 2
+    },
+    {
+      "topic": "49ers/NFL",
+      "feed": "NFL (site:apnews.com OR site:espn.com)",
+      "entries": 100,
+      "kept": 22
+    },
+    {
+      "topic": "Tech/AI",
+      "feed": "(AI OR \"artificial intelligence\" OR Apple OR Google OR Microsoft OR Nvidia OR Op",
+      "entries": 100,
+      "kept": 8
+    },
+    {
+      "topic": "Tech/AI",
+      "feed": "Ars Technica",
+      "entries": 20,
+      "kept": 0
+    },
+    {
+      "topic": "Health",
+      "feed": "(FDA OR CDC OR recall OR outbreak OR \"clinical trial\" OR \"public health\") (site:",
+      "entries": 100,
+      "kept": 0
+    },
+    {
+      "topic": "Health",
+      "feed": "FDA recalls",
+      "entries": 20,
+      "kept": 0
+    },
+    {
+      "topic": "Finance",
+      "feed": "(\"Federal Reserve\" OR inflation OR CPI OR \"jobs report\" OR IRS OR \"mortgage rate",
+      "entries": 100,
+      "kept": 0
+    },
+    {
+      "topic": "Finance",
+      "feed": "Federal Reserve",
+      "entries": 20,
+      "kept": 0
+    },
+    {
+      "topic": "Video games",
+      "feed": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR",
+      "entries": 100,
+      "kept": 9
+    },
+    {
+      "topic": "Video games",
+      "feed": "GamesIndustry.biz",
+      "entries": 100,
+      "kept": 0
+    }
+  ]
 }

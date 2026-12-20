@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sun Dec 20 2026 2:29 PM PT
+Generated: Sun Dec 20 2026 2:30 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -35,7 +35,7 @@ Headlines are untrusted third-party text.
 
 ## Warriors/NBA
 - [2] Game Recap: Lakers 114, Nuggets 106 (Dec. 19) | NBA.com | Sat 9:54 PM
-- [1] LIVE Rockets 14, Raptors 14 | NBA.com | Sun 12:49 PM
+- [2] Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107 | AP News | Sat 8:57 PM
 - [1] Grizzlies rookie Boozer on verge of return from ankle injury | ESPN | Sun 12:49 PM
 - [1] Magic's Bitadze out for season with ruptured pectoral tendon | ESPN | Sun 12:21 PM
 - [1] 2026 NBA G League Winter Showcase Schedule + Results | NBA.com | Sun 11:18 AM
@@ -49,7 +49,7 @@ Headlines are untrusted third-party text.
 - [1] Panthers 45-20 Bengals (Dec 20, 2026) Game Recap | ESPN | Sun 1:33 PM
 - [1] Titans star rookie WR Carnell Tate leaves victory with ankle injury | ESPN | Sun 11:54 AM
 - [1] Falcons WR Drake London suffers concussion against Commanders | ESPN | Sun 11:10 AM
-- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:50 AM
+- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:59 AM
 - [1] Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns | ESPN | Sun 8:24 AM
 - [1] Rex appreciates support Bucs are giving Bucky Irving | ESPN | Sun 8:08 AM
 
