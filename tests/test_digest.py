@@ -64,6 +64,16 @@ class NewRuleTests(unittest.TestCase):
                                "U.S. Senate confirms new trade representative"])
 
 
+class FeedExcludeTests(unittest.TestCase):
+    def test_per_feed_exclude(self):
+        spec = {"type": "rss", "source": "X", "exclude": ["study finds", "tips"]}
+        raw = rss([("FDA approves first pill for condition in adults", 1, "X"),
+                   ("New study finds coffee linked to longer life today", 1, "X"),
+                   ("Five tips to sleep better this winter season", 1, "X")])
+        got = [i.title for i in nd.parse_feed("Health", spec, raw, NOW - timedelta(hours=26))]
+        self.assertEqual(got, ["FDA approves first pill for condition in adults"])
+
+
 class BuildTests(unittest.TestCase):
     def test_build_clusters_ranks_and_reports_failures(self):
         feeds = {

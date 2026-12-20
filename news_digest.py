@@ -180,6 +180,8 @@ def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime,
     parsed = feedparser.parse(raw)
     fallback = spec.get("source", "unknown")
     # Optional per-feed keyword gate, e.g. a California feed must mention California.
+    spec_exclude = (re.compile("|".join(re.escape(w) for w in spec["exclude"]), re.IGNORECASE)
+                    if spec.get("exclude") else None)
     # Whole-word match so "AI" doesn't match "aid" or "air".
     require = (re.compile(r"(?<!\w)(?:" + "|".join(re.escape(w.strip()) for w in spec["require"]) + r")(?!\w)",
                           re.IGNORECASE) if spec.get("require") else None)
@@ -201,6 +203,8 @@ def parse_feed(topic: str, spec: dict, raw: bytes, cutoff: datetime,
             continue   # low-quality aggregators and regional mirrors
         if exclude and exclude.search(title):
             continue
+        if spec_exclude and spec_exclude.search(title):
+            continue   # per-feed noise words, e.g. wellness tips in the Health feed
         if title.lower().startswith(source.lower().split(".")[0] + ":"):
             continue   # site homepage or section page, e.g. "Polygon: Gaming News..."
         tag = classify(topic, title)

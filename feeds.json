@@ -1,5 +1,5 @@
 {
-  "_comment": "Feeds per topic. 'gnews' entries are Google News RSS search queries (the script adds when:1d and the US English locale). 'rss' entries are direct feed URLs. Edit this file to change sources; no code change needed. Optional 'require' is a list of words; an item from that feed is kept only if its headline contains one.",
+  "_comment": "Feeds per topic. 'gnews' entries are Google News RSS search queries (the script adds when:1d and the US English locale). 'rss' entries are direct feed URLs. Edit this file to change sources; no code change needed. Optional 'require' is a list of words; an item from that feed is kept only if its headline contains one. Optional 'exclude' is a list of words that drop an item from that feed.",
   "topics": {
     "US politics": [
       {
@@ -19,6 +19,15 @@
           "Democrat",
           "U.S.",
           "US"
+        ],
+        "exclude": [
+          "Federal Reserve",
+          "the Fed",
+          "inflation",
+          "CPI",
+          "jobs report",
+          "FDA",
+          "CDC"
         ]
       },
       {
@@ -39,6 +48,15 @@
           "Democrat",
           "U.S.",
           "US"
+        ],
+        "exclude": [
+          "Federal Reserve",
+          "the Fed",
+          "inflation",
+          "CPI",
+          "jobs report",
+          "FDA",
+          "CDC"
         ]
       }
     ],
@@ -276,6 +294,140 @@
           "FCC",
           "FTC",
           "antitrust"
+        ]
+      }
+    ],
+    "Health": [
+      {
+        "type": "gnews",
+        "q": "(FDA OR CDC OR recall OR outbreak OR \"clinical trial\" OR \"public health\") (site:apnews.com OR site:reuters.com OR site:statnews.com OR site:fda.gov OR site:cdc.gov OR site:nih.gov OR site:cdph.ca.gov)",
+        "require": [
+          "FDA",
+          "CDC",
+          "NIH",
+          "CDPH",
+          "recall",
+          "recalls",
+          "recalled",
+          "outbreak",
+          "outbreaks",
+          "approves",
+          "approved",
+          "approval",
+          "trial",
+          "public health",
+          "measles",
+          "bird flu",
+          "H5N1",
+          "COVID",
+          "flu",
+          "vaccine",
+          "warning",
+          "alert"
+        ],
+        "exclude": [
+          "diet",
+          "weight loss",
+          "supplement",
+          "wellness",
+          "tips",
+          "study finds",
+          "study suggests",
+          "new study",
+          "may help",
+          "linked to",
+          "experts say",
+          "doctors say",
+          "secret",
+          "habit",
+          "habits",
+          "anti-aging",
+          "longevity",
+          "best foods",
+          "you should"
+        ]
+      },
+      {
+        "type": "rss",
+        "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/recalls/rss.xml",
+        "source": "FDA recalls",
+        "exclude": [
+          "diet",
+          "weight loss",
+          "supplement",
+          "wellness",
+          "tips",
+          "study finds",
+          "study suggests",
+          "new study",
+          "may help",
+          "linked to",
+          "experts say",
+          "doctors say",
+          "secret",
+          "habit",
+          "habits",
+          "anti-aging",
+          "longevity",
+          "best foods",
+          "you should"
+        ]
+      }
+    ],
+    "Finance": [
+      {
+        "type": "gnews",
+        "q": "(\"Federal Reserve\" OR inflation OR CPI OR \"jobs report\" OR IRS OR \"mortgage rates\" OR \"interest rates\" OR \"S&P 500\" OR \"stock market\") (site:apnews.com OR site:reuters.com OR site:cnbc.com OR site:bloomberg.com OR site:irs.gov OR site:federalreserve.gov)",
+        "require": [
+          "Federal Reserve",
+          "Fed",
+          "inflation",
+          "CPI",
+          "jobs report",
+          "unemployment",
+          "payrolls",
+          "IRS",
+          "tax",
+          "taxes",
+          "mortgage rates",
+          "interest rates",
+          "rate cut",
+          "rate hike",
+          "S&P 500",
+          "Dow",
+          "Nasdaq",
+          "stock market",
+          "stocks",
+          "recession",
+          "GDP"
+        ],
+        "exclude": [
+          "should you",
+          "buy now",
+          "stocks to",
+          "to buy",
+          "crypto",
+          "bitcoin",
+          "price target",
+          "picks",
+          "millionaire",
+          "retire early",
+          "side hustle",
+          "dividend",
+          "best",
+          "top stocks",
+          "penny"
+        ]
+      },
+      {
+        "type": "rss",
+        "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+        "source": "Federal Reserve",
+        "require": [
+          "FOMC",
+          "monetary policy",
+          "rate",
+          "statement"
         ]
       }
     ],
