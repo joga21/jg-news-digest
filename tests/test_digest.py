@@ -1,0 +1,78 @@
+"""Offline tests for filtering, clustering and output. Run: python3 -m unittest discover tests"""
+
+import sys
+import unittest
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import news_digest as nd  # noqa: E402
+
+NOW = datetime(2026, 12, 21, 12, 0, tzinfo=timezone.utc)
+
+
+def rss(items):
+    """items: list of (title, hours_ago, source)."""
+    body = "".join(
+        f"<item><title>{t}</title><link>https://example.com/{i}</link>"
+        f"<pubDate>{format_datetime(NOW - timedelta(hours=h))}</pubDate>"
+        f"<source url='https://x'>{s}</source></item>"
+        for i, (t, h, s) in enumerate(items)
+    )
+    return f"<?xml version='1.0'?><rss version='2.0'><channel><title>t</title>{body}</channel></rss>".encode()
+
+
+class ClassifyTests(unittest.TestCase):
+    def test_drops_opinion_and_previews(self):
+        self.assertIsNone(nd.classify("US politics", "Opinion: The Senate got it wrong"))
+        self.assertIsNone(nd.classify("49ers/NFL", "49ers vs Rams preview, odds and picks"))
+        self.assertIsNone(nd.classify("Warriors/NBA", "How to watch Warriors vs Lakers"))
+
+    def test_drops_rumors(self):
+        self.assertIsNone(nd.classify("Tech/AI", "Apple reportedly plans foldable iPhone"))
+        self.assertIsNone(nd.classify("Video games", "Leaked: Switch 2 price revealed"))
+        self.assertIsNone(nd.classify("Warriors/NBA", "Warriors exploring trade for star, per Shams"))
+        self.assertIsNone(nd.classify("49ers/NFL", "Schefter: 49ers interested in veteran pass rusher"))
+
+    def test_keeps_confirmed(self):
+        self.assertEqual(nd.classify("US politics", "Senate passes spending bill 62-38"), "")
+        self.assertEqual(nd.classify("Warriors/NBA", "Warriors beat Suns 118-110 behind Curry's 34"), "")
+        self.assertEqual(nd.classify("US politics", "Candidate files to run for governor"), "")
+
+    def test_insider_deal_reports_tagged(self):
+        self.assertEqual(nd.classify("Warriors/NBA", "Warriors agree to trade with Hawks, sources say - per Shams Charania"), "reported")
+        self.assertEqual(nd.classify("49ers/NFL", "Schefter: 49ers sign kicker to two-year extension"), "reported")
+
+    def test_non_insider_rumor_dropped(self):
+        self.assertIsNone(nd.classify("49ers/NFL", "49ers agree to deal with receiver, sources say"))
+
+
+class BuildTests(unittest.TestCase):
+    def test_build_clusters_ranks_and_reports_failures(self):
+        feeds = {
+            "politics": rss([
+                ("Senate passes spending bill to avert shutdown - AP News", 3, "AP News"),
+                ("Senate passes spending bill, averting shutdown - Reuters", 4, "Reuters"),
+                ("Old story from last week - AP News", 50, "AP News"),
+                ("Opinion: shutdown politics - NPR", 2, "NPR"),
+            ]),
+        }
+
+        def fake_fetch(url):
+            if "feeds.npr.org" in url:
+                raise RuntimeError("HTTP 500")
+            return feeds["politics"] if "Congress" in url else rss([])
+
+        result = nd.build(now=NOW, fetcher=fake_fetch)
+        pol = result["topics"]["US politics"]
+        self.assertEqual(len(pol), 1, pol)                  # duplicates merged, old + opinion dropped
+        self.assertEqual(pol[0]["outlets"], 2)
+        self.assertTrue(any("NPR" in f["feed"] for f in result["failed_feeds"]))
+        md = nd.to_markdown(result)
+        self.assertIn("[2] Senate passes spending bill", md)
+        self.assertIn("## Failed feeds", md)
+
+
+if __name__ == "__main__":
+    unittest.main()

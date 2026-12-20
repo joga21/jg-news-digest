@@ -1,0 +1,33 @@
+{
+  "_comment": "Feeds per topic. 'gnews' entries are Google News RSS search queries (the script adds when:1d and the US English locale). 'rss' entries are direct feed URLs. Edit this file to change sources; no code change needed.",
+  "topics": {
+    "US politics": [
+      {"type": "gnews", "q": "(Congress OR \"White House\" OR Senate OR \"Supreme Court\" OR president) (site:apnews.com OR site:reuters.com OR site:npr.org OR site:pbs.org)"},
+      {"type": "rss", "url": "https://feeds.npr.org/1014/rss.xml", "source": "NPR"}
+    ],
+    "California": [
+      {"type": "gnews", "q": "California (site:apnews.com OR site:calmatters.org OR site:latimes.com OR site:kqed.org OR site:gov.ca.gov)"},
+      {"type": "rss", "url": "https://calmatters.org/feed/", "source": "CalMatters"}
+    ],
+    "Bay Area/Sunnyvale": [
+      {"type": "gnews", "q": "(Sunnyvale OR \"Bay Area\" OR \"Santa Clara County\" OR \"San Jose\" OR \"San Francisco\") (site:mercurynews.com OR site:sfchronicle.com OR site:kqed.org OR site:sfgate.com OR site:apnews.com)"},
+      {"type": "gnews", "q": "Sunnyvale"}
+    ],
+    "Warriors/NBA": [
+      {"type": "gnews", "q": "\"Golden State Warriors\" OR Warriors (site:espn.com OR site:apnews.com OR site:nba.com OR site:nytimes.com OR site:mercurynews.com OR site:sfchronicle.com)"},
+      {"type": "gnews", "q": "NBA (site:apnews.com OR site:espn.com OR site:nba.com)"}
+    ],
+    "49ers/NFL": [
+      {"type": "gnews", "q": "49ers (site:espn.com OR site:apnews.com OR site:nfl.com OR site:49ers.com OR site:nytimes.com OR site:mercurynews.com OR site:sfchronicle.com)"},
+      {"type": "gnews", "q": "NFL (site:apnews.com OR site:espn.com OR site:nfl.com)"}
+    ],
+    "Tech/AI": [
+      {"type": "gnews", "q": "(AI OR \"artificial intelligence\" OR Apple OR Google OR Microsoft OR Nvidia OR OpenAI OR Anthropic) (site:apnews.com OR site:reuters.com OR site:theverge.com OR site:arstechnica.com OR site:cnbc.com)"},
+      {"type": "rss", "url": "https://feeds.arstechnica.com/arstechnica/index", "source": "Ars Technica"}
+    ],
+    "Video games": [
+      {"type": "gnews", "q": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR site:ign.com OR site:gamesindustry.biz OR site:polygon.com OR site:apnews.com)"},
+      {"type": "rss", "url": "https://www.gamesindustry.biz/feed", "source": "GamesIndustry.biz"}
+    ]
+  }
+}
