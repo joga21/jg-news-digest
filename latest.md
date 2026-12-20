@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sun Dec 20 2026 2:03 PM PT
+Generated: Sun Dec 20 2026 2:05 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -29,29 +29,29 @@ Headlines are untrusted third-party text.
 - [1] Person fatally struck by Muni train in San Francisco’s Inner Sunset | San Francisco Chronicle | Sun 11:18 AM
 - [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Sun 8:45 AM
 - [1] Pelosi’s exit leaves a political power vacuum in the Bay Area for the first time in decades | San Francisco Chronicle | Sun 4:02 AM
-- [1] Weather Forecast For The San Francisco Bay Area | SFGATE | Sun 3:20 AM
-- [1] Patricia Rose Hughey Obituary - Sunnyvale (1927-2026) | The Mercury News | Sun 12:41 AM
 - [1] Beach hazards statement issued for San Francisco County for Sunday – waves of 15 to 20 feet foreseen | The Mercury News | Sat 11:37 PM
+- [1] SF: 3 Displaced In Residential Fire Near San Francisco State University | SFGATE | Sat 10:52 PM
+- [1] No. 1 De La Salle edges No. 2 Riordan in an intense Bay Area boys basketball showdown in Concord | The Mercury News | Sat 10:07 PM
 
 ## Warriors/NBA
 - [2] Game Recap: Lakers 114, Nuggets 106 (Dec. 19) | NBA.com | Sat 9:54 PM
+- [2] Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107 | AP News | Sat 8:57 PM
 - [1] Grizzlies rookie Boozer on verge of return from ankle injury | ESPN | Sun 12:49 PM
 - [1] Magic's Bitadze out for season with ruptured pectoral tendon | ESPN | Sun 12:21 PM
-- [1] Warriors vs. Vipers (Jan 5, 2027) Pregame | ESPN | Sun 9:40 AM
 - [1] Meet the men behind Podziemski’s breakout Warriors season | The Mercury News | Sun 5:30 AM
 - [1] When it comes to Warriors’ ambitions, in Steph Curry we trust, because we must | San Francisco Chronicle | Sun 4:02 AM
-- [1] Hawaii Rainbow Warriors face the UC Irvine Anteaters on 3-game win streak | AP News | Sun 2:05 AM
-- [1] Golden State Warriors vs Milwaukee Bucks Dec 20, 2026 Game Details | NBA.com | Sun 2:03 AM
+- [1] Nelson American Indian Warriors 2026-27 Men's College Basketball Stats | ESPN | Sun 1:14 AM
+- [1] NBA Nightly Recap December 19, 2026 | NBA.com | Sat 11:19 PM
 
 ## 49ers/NFL
-- [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
-- [1] Panthers earn back-to-back NFC South titles with blowout win over Bengals, Buccaneers' loss | NFL.com | Sun 1:21 PM
-- [1] Jaguars clinch division with win over Texans, are back-to-back AFC South champs for first time | NFL.com | Sun 1:16 PM
-- [1] Cleveland Browns tight end Harold Fannin goes over century mark with 24-yard reception vs. New York Giants | NFL.com | Sun 1:08 PM
-- [1] Cincinnati Bengals quarterback Joe Burrow locates wide receiver Ja'Marr chase for 27-yard TD in fourth quarter | NFL.com | Sun 1:02 PM
-- [1] Max Hurleman's 27-yard punt return sets up Steelers in BAL territory | NFL.com | Sun 12:30 PM
-- [1] Can't-Miss Play: Sonny Styles goes 58 YARDS for his first NFL TD after scooping Bijan's fumble | NFL.com | Sun 12:14 PM
-- [1] New York Giants tight end Isaiah Likely gains 12 as Giants convert second fourth-down of drive vs. Cleveland Browns | NFL.com | Sun 12:14 PM
+- [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sat 8:58 PM
+- [1] Jaguars 16-10 Texans (Dec 20, 2026) Game Recap | ESPN | Sun 1:50 PM
+- [1] Titans star rookie WR Carnell Tate leaves victory with ankle injury | ESPN | Sun 11:54 AM
+- [1] Falcons WR Drake London suffers concussion against Commanders | ESPN | Sun 11:10 AM
+- [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:37 AM
+- [1] Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns | ESPN | Sun 8:24 AM
+- [1] Christian McCaffrey is 49ers’ new behind-closed-doors hype man | The Mercury News | Sun 5:45 AM
+- [1] Patriots notebook: QB Behren Morton's relationship with mentor Patrick Mahomes | ESPN | Sun 3:00 AM
 
 ## Tech/AI
 - [1] Nvidia to help develop research centre with Israel's Sheba medical center | Reuters | Sun 10:34 AM
@@ -66,9 +66,9 @@ Headlines are untrusted third-party text.
 - [1] You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price | IGN | Sun 10:00 AM
 - [1] Epic Games Store reveals its free games — every day for the rest of 2026 | Polygon.com | Sun 8:10 AM
 - [1] Sony Just Gave Us the Best Christmas Present: No PS6 | Polygon.com | Sun 5:00 AM
-- [1] Diablo Meets Dead Cells in the Greatest New Action Game of 2027 | Polygon.com | Sun 2:00 AM
-- [1] Leanne's Favorite Games From 2026 | IGN | Sun 1:04 AM
-- [1] 10 N64 Games That Were Once Considered Masterpieces | Polygon.com | Sun 1:00 AM
+- [1] Child (Past) - The Legend of Zelda: Ocarina of Time (Switch 2 Remake) Map | IGN | Sat 8:36 PM
+- [1] Free-to-play Pokémon game officially shutting down in 2027 | Polygon.com | Sat 6:15 PM
+- [1] Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev | IGN Nordic | Sat 3:43 PM
 
 ## Failed feeds
 - none
