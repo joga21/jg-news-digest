@@ -742,7 +742,9 @@
     "can't-miss play",
     "punt return",
     "yard TD",
-    "gains "
+    "gains ",
+    "Stock Price & Latest News",
+    "Stock Price"
   ],
   "topic_limits": {
     "World": 12
