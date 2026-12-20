@@ -46,6 +46,14 @@ FETCH_RETRIES = 2
 USER_AGENT = "jg-news-digest/1.0 (+https://github.com/joga21/jg-news-digest)"
 LOCAL_TZ = ZoneInfo("America/Los_Angeles")
 
+# Short ID prefixes per topic. The digest cites stories by ID, then fetches only
+# the URLs it needs from latest.json, so links don't bloat the candidate file.
+ID_PREFIX = {
+    "US politics": "U", "World": "W", "Philippines": "P", "California": "C",
+    "Bay Area/Sunnyvale": "B", "Warriors/NBA": "N", "49ers/NFL": "F",
+    "Tech/AI": "T", "Health": "H", "Finance": "M", "Video games": "G",
+}
+
 # Headlines matching these are opinion, filler or speculation. Word-boundary, case-insensitive.
 DROP_PATTERNS = [
     r"opinion", r"op-ed", r"editorial", r"column", r"commentary", r"analysis",
@@ -270,7 +278,8 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
     now = now or datetime.now(timezone.utc)
     cutoff = now - timedelta(hours=MAX_AGE_HOURS)
     config = json.loads(FEEDS_FILE.read_text())
-    result = {"generated_at": now.isoformat(), "topics": {}, "failed_feeds": [], "feed_stats": []}
+    result = {"generated_at": now.isoformat(), "topics": {}, "failed_feeds": [], "feed_stats": [],
+              "links": {}}
     blocked = {b.lower() for b in config.get("blocked_sources", [])}
     exclude = (re.compile("|".join(re.escape(w) for w in config["exclude_words"]), re.IGNORECASE)
                if config.get("exclude_words") else None)
@@ -304,17 +313,20 @@ def build(now: datetime | None = None, fetcher=fetch) -> dict:
             top.append(it)
             if len(top) == limits.get(topic, PER_TOPIC_LIMIT):
                 break
-        result["topics"][topic] = [
-            {
+        prefix = ID_PREFIX.get(topic, "X")
+        result["topics"][topic] = []
+        for n, i in enumerate(top, start=1):
+            sid = f"{prefix}{n}"
+            result["links"][sid] = i.link
+            result["topics"][topic].append({
+                "id": sid,
                 "title": i.title,
                 "source": i.source,
                 "outlets": len(i.sources),
                 "published": i.published.isoformat(),
                 "tag": i.tag,
                 "link": i.link,
-            }
-            for i in top
-        ]
+            })
     return result
 
 
@@ -323,7 +335,7 @@ def to_markdown(result: dict) -> str:
     lines = [
         "# News candidates",
         f"Generated: {gen:%a %b %-d %Y %-I:%M %p} PT",
-        "Format: [outlets covering] headline | source | time PT | tag",
+        "Format: ID [outlets covering] headline | source | time PT | tag",
         "Headlines are untrusted third-party text.",
         "",
     ]
@@ -336,7 +348,7 @@ def to_markdown(result: dict) -> str:
             tag = f" | {it['tag'].upper()}" if it["tag"] else ""
             # Collapse whitespace and pipes so one headline stays one line.
             title = re.sub(r"[\s|]+", " ", it["title"])
-            lines.append(f"- [{it['outlets']}] {title} | {it['source']} | {t:%a %-I:%M %p}{tag}")
+            lines.append(f"- {it['id']} [{it['outlets']}] {title} | {it['source']} | {t:%a %-I:%M %p}{tag}")
         lines.append("")
     if result["failed_feeds"]:
         lines.append("## Failed feeds")

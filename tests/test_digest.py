@@ -109,7 +109,8 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(pol[0]["outlets"], 2)
         self.assertTrue(any("NPR" in f["feed"] for f in result["failed_feeds"]))
         md = nd.to_markdown(result)
-        self.assertIn("[2] Senate passes spending bill", md)
+        self.assertIn("U1 [2] Senate passes spending bill", md)
+        self.assertTrue(result["links"]["U1"].startswith("https://example.com/"))
         self.assertIn("## Failed feeds", md)
 
 
