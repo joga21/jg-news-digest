@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sun Dec 20 2026 1:58 PM PT
+Generated: Sun Dec 20 2026 2:00 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -40,8 +40,8 @@ Headlines are untrusted third-party text.
 - [2] - Official NBA | Official NBA | Sun 11:27 AM
 - [2] Game Recap: Lakers 114, Nuggets 106 (Dec. 19) | NBA.com | Sat 9:54 PM
 - [2] In final outing as teenager, Cooper Flagg pours in 48 points in Mavericks win | ESPN | Sat 9:44 PM
+- [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sat 8:58 PM
 - [2] Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107 | AP News | Sat 8:57 PM
-- [2] Hawks 99-91 Magic (Dec 19, 2026) Game Recap | ESPN | Sat 6:48 PM
 
 ## 49ers/NFL
 - [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
@@ -65,13 +65,13 @@ Headlines are untrusted third-party text.
 
 ## Video games
 - [2] My Top Games of 2026 | IGN | Sun 12:21 PM
-- [2] Pokémon | IGN | Sun 2:49 AM
 - [2] Avatar Legends: The Fighting Game - Official Tagah Character Trailer | IGN | Sat 4:31 PM
 - [2] Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev | IGN Pakistan | Sat 3:43 PM
 - [1] Polygon: Gaming and Entertainment News, Culture, Reviews, and More | Polygon.com | Sun 1:20 PM
 - [1] Archive | Polygon.com | Sun 1:20 PM
 - [1] Epic Games Set to Ban AI Training on Its Products in Ironic Twist | Polygon.com | Sun 1:03 PM
 - [1] FYI | Polygon.com | Sun 1:00 PM
+- [1] Gaming Features | Polygon.com | Sun 1:00 PM
 
 ## Failed feeds
 - none
