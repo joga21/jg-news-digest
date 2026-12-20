@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sun Dec 20 2026 2:37 PM PT
+Generated: Sun Dec 20 2026 3:04 PM PT
 Format: [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -7,11 +7,31 @@ Headlines are untrusted third-party text.
 - [3] US Senate bans sexual relations between members and staff | Reuters | Sun 9:46 AM
 - [2] US Senate sends college sports overhaul to Trump | Reuters | Sun 9:43 AM
 - [2] US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific | AP News | Sun 5:23 AM
+- [1] US Senate passes export-control legislation amid Nvidia concerns | Reuters | Sun 2:33 PM
 - [1] A surge of productivity in the Senate, as unified Republican control of Washington ends | NPR | Sun 2:23 PM
 - [1] For some young conservatives, Trump's immigration crackdown hasn't gone far enough | Reuters | Sun 12:31 PM
 - [1] Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights | PBS | Sun 12:00 PM
-- [1] US Senate passes export-control legislation amid Nvidia concerns | Reuters | Sun 11:57 AM
 - [1] Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | AP News | Sun 11:53 AM
+
+## World
+- [1] Israel’s prime minister condemns anti-government protest that turned violent | AP News | Sun 12:57 PM
+- [1] A baby dies of hypothermia in Gaza, and other Mideast news | AP News | Sun 12:47 PM
+- [1] One killed after Hezbollah stages largest anti-government rally yet in Beirut | Reuters | Sun 12:11 PM
+- [1] Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles | AP News | Sun 12:05 PM
+- [1] Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says | Reuters | Sun 11:55 AM
+- [1] Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks | AP News | Sun 11:32 AM
+- [1] Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate | AP News | Sun 10:57 AM
+- [1] Nvidia to help develop research centre with Israel's Sheba medical center | Reuters | Sun 10:34 AM
+
+## Philippines
+- [1] New PAF chief served in Mindanao war as combat pilot | Inquirer.net | Sun 12:30 PM
+- [1] Merry and well-fed: A dietitian’s guide to enjoying the Filipino holiday table | Inquirer.net | Sun 10:05 AM
+- [1] The mental health imperative: Unlocking workplace productivity and safeguarding the future of the Philippine economy | Inquirer.net | Sun 10:04 AM
+- [1] Lacson: Senate ready in case President Marcos impeached | Philstar.com | Sun 8:00 AM
+- [1] NBI nabs 2 over Philippines visa extortion scheme | Philstar.com | Sun 8:00 AM
+- [1] Philippines welcomes Japan’s adoption of national security, defense documents | Philstar.com | Sun 8:00 AM
+- [1] Shear line, monsoon bring rains in Luzon | Philstar.com | Sun 8:00 AM
+- [1] Palace rejects call for President Marcos resignation | Philstar.com | Sun 8:00 AM
 
 ## California
 - [1] L.A. parent arrested by federal officers outside school while child is in car, teachers union says | Los Angeles Times | Sun 12:25 PM
@@ -37,24 +57,23 @@ Headlines are untrusted third-party text.
 - [2] Game Recap: Lakers 114, Nuggets 106 (Dec. 19) | NBA.com | Sat 9:54 PM
 - [2] Flagg scores season-high 48 in final game as a teen, leading the Mavericks over the Bulls 128-107 | AP News | Sat 8:57 PM
 - [1] Grizzlies rookie Boozer on verge of return from ankle injury | ESPN | Sun 12:49 PM
+- [1] Warriors vs. Suns (Mar 24, 2027) Game Stats | ESPN | Sun 12:40 PM
 - [1] Magic's Bitadze out for season with ruptured pectoral tendon | ESPN | Sun 12:21 PM
 - [1] 2026 NBA G League Winter Showcase Schedule + Results | NBA.com | Sun 11:18 AM
 - [1] Meet the men behind Podziemski’s breakout Warriors season | The Mercury News | Sun 5:30 AM
 - [1] When it comes to Warriors’ ambitions, in Steph Curry we trust, because we must | San Francisco Chronicle | Sun 4:02 AM
-- [1] NBA Nightly Recap December 19, 2026 | NBA.com | Sat 11:19 PM
 
 ## 49ers/NFL
 - [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
 - [1] Panthers 45-20 Bengals (Dec 20, 2026) Game Recap | ESPN | Sun 1:44 PM
 - [1] Washington Commanders thrilled with rookie LB Sonny Styles after 13 NFL games | ESPN | Sun 1:43 PM
-- [1] San Francisco 49ers 2026 NFL Playoff Simulator - The Athletic | The New York Times | Sun 1:42 PM
 - [1] Titans star rookie WR Carnell Tate leaves victory with ankle injury | ESPN | Sun 11:54 AM
 - [1] Falcons WR Drake London suffers concussion against Commanders | ESPN | Sun 11:10 AM
 - [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 10:59 AM
 - [1] Steelers downgrade kicker Chris Boswell to out, heightening red zone concerns | ESPN | Sun 8:24 AM
+- [1] Rex appreciates support Bucs are giving Bucky Irving | ESPN | Sun 8:08 AM
 
 ## Tech/AI
-- [1] Nvidia to help develop research centre with Israel's Sheba medical center | Reuters | Sun 10:34 AM
 - [1] Anthropic to block Claude from being used to pretrain new AI models | CNBC | Sun 10:14 AM
 - [1] Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say | CNBC | Sun 5:00 AM
 - [1] OpenAI faces harsher demands from lenders, FT reports | Reuters | Sun 4:04 AM
@@ -74,8 +93,8 @@ Headlines are untrusted third-party text.
 - [1] You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price | IGN | Sun 10:00 AM
 - [1] Epic Games Store reveals its free games — every day for the rest of 2026 | Polygon.com | Sun 8:10 AM
 - [1] Sony Just Gave Us the Best Christmas Present: No PS6 | Polygon.com | Sun 5:00 AM
+- [1] Child (Past) - The Legend of Zelda: Ocarina of Time (Switch 2 Remake) Map | IGN | Sat 8:36 PM
 - [1] Free-to-play Pokémon game officially shutting down in 2027 | Polygon.com | Sat 6:15 PM
-- [1] Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev | IGN Nordic | Sat 3:43 PM
 
 ## Failed feeds
 - none

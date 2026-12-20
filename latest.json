@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:37:01.447889+00:00",
+  "generated_at": "2026-12-20T23:04:05.266142+00:00",
   "topics": {
     "US politics": [
       {
@@ -27,6 +27,14 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5"
       },
       {
+        "title": "US Senate passes export-control legislation amid Nvidia concerns",
+        "source": "Reuters",
+        "outlets": 1,
+        "published": "2026-12-20T22:33:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
+      },
+      {
         "title": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
         "source": "NPR",
         "outlets": 1,
@@ -51,20 +59,144 @@
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcGowTEFDNVlfSzNjT191QV9mZXJhM3lqZFctSUZuMnREOVZEbUFkdElQUzN0UVVyX2lYSjc1WlNjYVk3RHZ0eVdObzdEVXA3cFIyR01hY0pOSUpqa2xNc2ZFQmhzRHNKU3hJaU9lSlNhZWNnYzE2UmNYaldCemd5d1dkTWpHUmpzSDJNMGpyY3FOOVNpemEwSTA1TWd3WjNqUGwzZlRHbXRqVV9kSy1Hb0ZwaUJOX1FSQnpEN3QzNUc0Zw?oc=5"
       },
       {
-        "title": "US Senate passes export-control legislation amid Nvidia concerns",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2026-12-20T19:57:59+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
-      },
-      {
         "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations",
         "source": "AP News",
         "outlets": 1,
         "published": "2026-12-20T19:53:00+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5"
+      }
+    ],
+    "World": [
+      {
+        "title": "Israel\u2019s prime minister condemns anti-government protest that turned violent",
+        "source": "AP News",
+        "outlets": 1,
+        "published": "2026-12-20T20:57:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5"
+      },
+      {
+        "title": "A baby dies of hypothermia in Gaza, and other Mideast news",
+        "source": "AP News",
+        "outlets": 1,
+        "published": "2026-12-20T20:47:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQX1Nqb3VfOUw2YWppSS1mZ0l3aHZLNzdyZjRTRTZmSFV2UG8zTGZ3eHVhaFBNb2p0aVNZVjZqbWpBMXZtRGVObGxKNjkyV0gtUHE1cXR4cGp0TE1uMENjaTVQazh0RUk3emJOcDFRbGZlQmJaSU5ucTJmWVZ3Z3FHN21NNU5mTkxrdkE3Zl8teEM5WUtiWlI4QWJtWUIzdW5RWklJSXNKUE0wek5fLTJPODdMMnhHUzhsU3NiX0V0WmIxNzJv?oc=5"
+      },
+      {
+        "title": "One killed after Hezbollah stages largest anti-government rally yet in Beirut",
+        "source": "Reuters",
+        "outlets": 1,
+        "published": "2026-12-20T20:11:10+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5"
+      },
+      {
+        "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles",
+        "source": "AP News",
+        "outlets": 1,
+        "published": "2026-12-20T20:05:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaFBJc1JqMU52d09EeXJENTFqUURiYkpzb1NVcUMwckYzeDRsa1FKWVplTzZCb3c0Mktack94MENoMG10eC16NGhqaHlnNE9odS1aeWZxMHBFZ0RrUGJSdkdBODkxX3BJdGJ1MHlERk5TRHVqX3A0YXhwU3NnMWxRamI2SXJSaHlmZTF4c3BwRkpWcno5Z0ZSZWlmVUFsaGJwRUhIcUEwRQ?oc=5"
+      },
+      {
+        "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+        "source": "Reuters",
+        "outlets": 1,
+        "published": "2026-12-20T19:55:10+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5"
+      },
+      {
+        "title": "Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks",
+        "source": "AP News",
+        "outlets": 1,
+        "published": "2026-12-20T19:32:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbW5FSHpVZTY2M2hjVWc5elFhanpqeDd2WEtmQncwR1VKSzEtVzlOV1IzTXJxTjNxQ05RSUxYU3FxTzRTa2xoWWFCZ1RyTEluTzBkXzFhZkVJOG43b2VsMDA2YWNEYWtxTXJjZmxlczVrSERoQWhLYlg5ZkM3MnJyVXJIblB1ZWl2UjF5SWpLYVhaLUJFTWc?oc=5"
+      },
+      {
+        "title": "Israeli city celebrates interfaith holiday even as Arab-Jewish tensions escalate",
+        "source": "AP News",
+        "outlets": 1,
+        "published": "2026-12-20T18:57:55+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREpCc0JrZUlxcXlGMnZHaktEUGhkLUpWWjNvWGp1S3hTS3EzalNma0tDeWE5ajZiQVQ1eGNSZ1RwOENCWGVYRUlDTmxXNVIteVdIRjYwTWhUUHI0WlF5U2ZEandxTDVaYU1mWHJNSW5IMkRudzNjTjJpdnZ6OFF3OFFIal9TeGNwdFhGZmVqc01WbEhzTDdZek1vYU9HX0VrSS0ycEFMR1VlLTlUM1NXaTdzY0VCM1pEZnF3Z0J3?oc=5"
+      },
+      {
+        "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+        "source": "Reuters",
+        "outlets": 1,
+        "published": "2026-12-20T18:34:09+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5"
+      }
+    ],
+    "Philippines": [
+      {
+        "title": "New PAF chief served in Mindanao war as combat pilot",
+        "source": "Inquirer.net",
+        "outlets": 1,
+        "published": "2026-12-20T20:30:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVpkaW5ibHkxTnRFZkl3YnA3cEp6NTRyeXROTXQwVzNjUlU5akkwS00zdjY4cVg2X1VXVVZENHVJOVladFpuYlJGbGdkcjdWS3lkZGVtNHJmQU5fQVNfY0pKcUYxRE5RbGRGWVVvXzQ1N25RYlQ2c0ZjVXJHdjRqWHJ4Qm1OZHJJbkE4dWYyM1p2Vm1R0gGaAUFVX3lxTE5ycmxLVmJ1TUlNU0QxOHgtRDhPQmJZS3JsaF9BSDZqUy15eFRMM292SV8zTnBEbWladlZOdHkwT2UwaWZrdC1jMFFCQmJ4MGJ5c21RdG14dTdqVnptVkswNnllVDhybWEzc1c3YTYxeXF4dWJ2N04xZHBlOFphTkQ2WUdqQWdFTmcwbjhETXZUbnQ5X2FISnNBVEE?oc=5"
+      },
+      {
+        "title": "Merry and well-fed: A dietitian\u2019s guide to enjoying the Filipino holiday table",
+        "source": "Inquirer.net",
+        "outlets": 1,
+        "published": "2026-12-20T18:05:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaUM4MDU0Z19DMVNrOTE0SlFSdVpHS0ViSGpKMVhIRllSTGNRSjdMY0c4VkhTekd0RE50RURUbHRHdHU1NFpjWHJNUmhxQzBldzluZUIwN1k1RUF6Mk5KUlVHSTA0V0NfMFFOTHNVQ241S2tuaWp6TGhmOTQwTVJMa0NkMk1oaTJEVXVaS0FfUDJ4OWZYME1BNXZEM01sR1RsU3lXUHpwalJyTzRXM2NaOUFCTdIBuAFBVV95cUxOTzRrZ2RKbXQxZlFYUUdqM205NzJSM09zRWtmNlQ2dV9UaGl3ME9SdEQ2ajltRXJubUJJYVlUS1A4Ti1JWFZaajktckdSZDNJVTczQ1ZoQ2ZHTEpTWkFNRW9lOFRJWU9ZclBpbFdrZmpJN3lGYUlYY0pHa0lRMDA0MzJlVGtiT2tyVXFOdU94dVp5NGVTSk5iSU9EVDh1MVRabFF2WGZNWXVycE9jYVZnUGRzMXQ4b05L?oc=5"
+      },
+      {
+        "title": "The mental health imperative: Unlocking workplace productivity and safeguarding the future of the Philippine economy",
+        "source": "Inquirer.net",
+        "outlets": 1,
+        "published": "2026-12-20T18:04:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT1ZpbWhnOEZDbFlraVJMcnJyalR3YmNCcWdSN2V3VlhzUjA1c09UZHYyVXNtZ0RuQWFuNEtVMDBoRE1WRGI4RjYwUVh1Y2dYS0xxVW9kWmJXbEk2Z0xzZVN3d0RzRE9KdTdQeElTWXZWR05QVjFQdUtBeGZSbWFRTU1rWm5felRoYnFSOFhtRE5lUnNNa2JpWk12TTdGNHFkRkZyUkx0Yk1IVVdSWkFrZ0dzRWdSTEREOHBCWG55TDVENlJpamxTZ1Y1bXdOWTgxeVBRcHJkZkxoMjRZRm93Si1iS3p0N3dnM2fSAe8BQVVfeXFMT1pHQld1QVNkQUxYaXdwWmttcmVsSkl4bHhzX2NGYjBZVXREOTRVcXVKRS1ucHdFT09UNmZWbkVqSmN5SEtiLXVBVWxrbWdnOHJIcnJWYXZEbFJmS2VMR2VRRjdRXzBBUHV6UldCRllSRFB1YlVESVpPYWN3WmxjVXBZVTZLa21Jc2pVS3B2a0RGYmlWU1JYLW5BNnpManhpSDVMbGxGeVNudU51SXJOemotc0dfc1ZHQmdXUnNadTFETmg3bEF6cEtpTWxhSzBfNE5kWUpybm1nN1pMT01jbGdiWmtCTS1hQ0FDVi1uUGc?oc=5"
+      },
+      {
+        "title": "Lacson: Senate ready in case President Marcos impeached",
+        "source": "Philstar.com",
+        "outlets": 1,
+        "published": "2026-12-20T16:00:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWtpdE1LeGlad0o2d3A4cFpTR2s4dzJfRko5aHdzQWZSVWNwX0NmR0w2ZHBra3dRV21QWnlHMVZ3a1c2NGYzNG1ZRDFROUhSQl9vcHZJaGItNkdIQXhJWEZybWJQQWpCN2ktWThHMGRxMFByanF6R19YVlk2LWVhdEE3OTdZY25wWWhBdWV3UWphQ0JCX2ZNM1lrRkg3T1pjb1ZONzJKenI?oc=5"
+      },
+      {
+        "title": "NBI nabs 2 over Philippines visa extortion scheme",
+        "source": "Philstar.com",
+        "outlets": 1,
+        "published": "2026-12-20T16:00:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOC1oZEdUcWhUQmJreFlndzZfeUlweTdCbW5sZlB4SFVmdDBNdG9jSGxIU1gySC1LdURwN1VyNVk5aE1sOEhMUXFhNk54TllEazByRm5RQUNab0l5NUJLaWpuSWFHQTZuNWY3YWRxdVNwMlZIR0hKYlpscHhLWFFVam5SSENoS19EZ3M3Y1VIUTdwdjlfbTlJLW5rVDNvU0NHdmc?oc=5"
+      },
+      {
+        "title": "Philippines welcomes Japan\u2019s adoption of national security, defense documents",
+        "source": "Philstar.com",
+        "outlets": 1,
+        "published": "2026-12-20T16:00:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPem9rS3NoTXdRVzdBZlFiUFowRDM3dkxMUUJOUWc5Tl9xMHQwb2RBWWtCMU1zU2hXaUNrWWdyelFMckg2UjAxc09KQ0FRSnpqbXdVQ1MxRG1LS2RRZ0oyNDNHM2ViTFZrQ0g2MnJ6NzA2SjlxeGE5YmJfdTJqZ2Y1Wmpib2I5c3pIMkJNbF9IWTFQaHYtNVFOYzlRdS1LdGg5V0tIZm9Tay1IV210YWFXc3ZBZlcwX1hzb0w4c1llcTBDRFl4?oc=5"
+      },
+      {
+        "title": "Shear line, monsoon bring rains in Luzon",
+        "source": "Philstar.com",
+        "outlets": 1,
+        "published": "2026-12-20T16:00:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTjA0WVluaGRqcFVhZDAzUm5hWDNwMjF0ZENkZ2YtMnVKdHU1TDN5ZTlTQnpRX0FRLWJ1NnJFUGlvMGZNNjZQWlpnTks1SXZSNVh4bEdnaFRtaTlyV2tnV0p2OUpFREdtTGNmeFdMRU1tNjJDTGR0S001NWVDeGNoZGMtNkFEN3BHRWFnZ3NEelQ5bzhX?oc=5"
+      },
+      {
+        "title": "Palace rejects call for President Marcos resignation",
+        "source": "Philstar.com",
+        "outlets": 1,
+        "published": "2026-12-20T16:00:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVEdQMjNfMVo1bVRIU2w1UWFUY1RvQ2cxLWxkS0tYdXNydUczbXB6OUs4N2s1YnZzODlmeEVqaG9hT0VyQmxDUnhJLWtZcWlYdTN4dnNWekFOTmhIT3l6cWJzU05uUkFZdThrbU4zUG85cjJmenZnREN0MU8yVzVHMVNEMkxCNWNycjEtYzV0cjJjTjZDeU1ZLWNNZ0dodzZjNTBDMw?oc=5"
       }
     ],
     "California": [
@@ -225,6 +357,14 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc0VqQ2gzRVFERE0yX0RKcDhKWEhSOGVTMExwUHUzZXFEUnhpaWUyQ2N1NEw1dUNZM2NWeTZqbmtmOWlJRVpEaDgxSms0d1VXcWR2OS1HaTBjQkNvU0RPZHhYODNuZWZaTE4tdTBGVXNWY2VBT3NMMkc4QXhBM0d2QUJvSU11M3FjQkkxLWdTNklCZHJDSFhTejhB?oc=5"
       },
       {
+        "title": "Warriors vs. Suns (Mar 24, 2027) Game Stats",
+        "source": "ESPN",
+        "outlets": 1,
+        "published": "2026-12-20T20:40:25+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85SFVqMTI0UjIxdzVzLWduZTBQc0FUMkpTV2VRRm5oR2JPZ2M3SFJ0OHpMWEdBeVNYWnFSWUxOcWxvRlZ3M2lMUlNZQkpUVlc1WGpFOTFkSHBlLU1UbUFLMFdzb291a0x0cXc?oc=5"
+      },
+      {
         "title": "Magic's Bitadze out for season with ruptured pectoral tendon",
         "source": "ESPN",
         "outlets": 1,
@@ -255,14 +395,6 @@
         "published": "2026-12-20T12:02:05+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0M3aEdRemhycWZJcmdwNndXTnZsU1NidzBHYnRLTEwtYTdFM3BScWtXTnRmRWlqVm9BNXp3Z3g3Zm1hZ1FjazhzelN6R1RDVHZNMHJXNEY2SFhrcUtPdXpjbzhWdHNyNkhmMFY2M1RBSS1DQzVTUzQ4Z2Q5MDhfSzNhODUxU1g3RzNiVHNvNU1ncVpGZHc?oc=5"
-      },
-      {
-        "title": "NBA Nightly Recap | December 19, 2026",
-        "source": "NBA.com",
-        "outlets": 1,
-        "published": "2026-12-20T07:19:34+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHZRVnctVnhSOUc0SElTQWZTM01RaWhhTGJ2SVBDb2xITGlpRVUxcWVpdkloLWczWUpPMG1aMEtLVGRfRnhKMGF6ZFFGalphMjZCMThieUxaMDVzV2NJRWFXWk9RYU5EZ2JPYnE4ODVYaDJCT2lMMjcwVEt6OTdIR2J5SmpnNGJfUDZ3S3FmY0gtYkdiT19OQ0FFaEdEaGpmT2JvazlwY3M?oc=5"
       }
     ],
     "49ers/NFL": [
@@ -289,14 +421,6 @@
         "published": "2026-12-20T21:43:00+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa2psYm5MRzdNM2F4a0xBZlZyOUtUZ3dPWFF2S0FBT0VMMkx2ZUZvY1luOGRlT3Rmc1RfSUlKTjYwZ3hBRi1HaXBUYmRJcS0xU2xCVHNxd2U1dWRWR0RrUVZvVTRjMnhHMFA3aUxKbDdkbE9scWxIYlNLVEZFSmpSNkRyS0ZOY2hLQ1A1QU1lVmh1UnUtZWUtX3BXWF9RY2M?oc=5"
-      },
-      {
-        "title": "San Francisco 49ers 2026 NFL Playoff Simulator - The Athletic",
-        "source": "The New York Times",
-        "outlets": 1,
-        "published": "2026-12-20T21:42:12+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPX1FCdmlKOWc2eXpaU0I4SmV2NTdpT056Vk44X191VlB5Z2l5dEE4NHdwZmt6bmNTMUdHVUktVkNGc1NMbC1NbEhVS2FxOVJmWElzeVNvWEYxa0luQmM5cDY2dkh3ZmhPMGswdzhEbDRkWUx3Q1ItMmlhRFZJS1FWZzFjR2hyRUNLNC01b3lCM24zSGRBYmUzbjBZak80SlhBNzZIZVdqektvLVVZLWtBV0xKbXBFb3B1RGp3?oc=5"
       },
       {
         "title": "Titans star rookie WR Carnell Tate leaves victory with ankle injury",
@@ -329,17 +453,17 @@
         "published": "2026-12-20T16:24:00+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZGxCRVAzYW5OVlpxcjZ2ZkR2ZFVHbWJOckdnQVd5MkFVeWVOU3NqZmtzS3pmTEhnQ3drOTdLX1luRW9zaVdENW91NlJSTVFwdzl4UEdUTDZMZjRNMnN5ZUV2TDhWNEI0VzJMbTJ5NnJJbDB2Mm9RVVFtc05zUWRSZFBnN3lSSTR0YzRDREZsZnB4TzVKeDltOQ?oc=5"
+      },
+      {
+        "title": "Rex appreciates support Bucs are giving Bucky Irving",
+        "source": "ESPN",
+        "outlets": 1,
+        "published": "2026-12-20T16:08:53+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWltdk9HRnFlZGdQNE9lQkNpbHVkZ1RDcEdJTVVmQk80MGphQXFMSVhmdHhTSHBxdmRfc2toc0ZEb2NSNlR2OTJONmN1NzBtZmlPa0s3WUx3a0RKamc5YS1wNV94Qk9uU3ZvQ1ZSNDYxeEVUMENyR0RCTTVheHJYOEl1V1RLZXh4YUNuZ0ZCZ1V5ekxiTUtEdWpn?oc=5"
       }
     ],
     "Tech/AI": [
-      {
-        "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2026-12-20T18:34:09+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWDhmUkdJelc0RGVrQms5NWJyWk8zYU00WURjcHlpNHM5YTk5SU1Wdm5NUnhIeUx1U3ZtQTh0UGdCWWt1RUVOWVNVSnBreUJVME9lX0FoNXdVdDNJLUhMTFloak93OW5iejlKQ2hEcUdHS0gwYWJycUxad1FGWXhSMENhREZpZUFkektxSXIwV1RjeXkyRGs5MEwtN3ZqTl9sREFKRk5QaWttbGswcWhpMVpsak8wdmFneWs3S3MxYUNFdkk2U0kzbVR4N212Y0VVVlpUWjZSTm0?oc=5"
-      },
       {
         "title": "Anthropic to block Claude from being used to pretrain new AI models",
         "source": "CNBC",
@@ -442,20 +566,20 @@
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE04aXJDMFlnVUJwOGpKTUFoV004MjRqUWVrd2I3Uk1rdDBnNjNwSHBKdXR3N1M1M0dOLUdQbjA0UUdGaHZHYjZYNUlsSkZyZWtxbGRvaWs2bHJvb3AzUVAtNWVxOFFLeXk3cFhETlIxZVBRZw?oc=5"
       },
       {
+        "title": "Child (Past) - The Legend of Zelda: Ocarina of Time (Switch 2 Remake) Map",
+        "source": "IGN",
+        "outlets": 1,
+        "published": "2026-12-20T04:36:04+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelFSbE81c1N3Zm5KWkxlOFhrbklEd215Yjc5bEpqSE1jTEtzU081ZnJiZWRLSmhScFB5VXZhb3o5Z1I5R2NGSHpCSy10aFVWUHVLc2thREhiRWI3VTdJVmZRdmJCR1Z5R1BmNHpvZmhYY3JIdktKSlk1WXJaUmdJMk9ETnlYaGluSUhBeFVTOUNOakZHVDY3cw?oc=5"
+      },
+      {
         "title": "Free-to-play Pok\u00e9mon game officially shutting down in 2027",
         "source": "Polygon.com",
         "outlets": 1,
         "published": "2026-12-20T02:15:00+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56cWd0QjBTQ3ZVV01QWUE1SmlZUm5TdVpfZUppWHlTRFJjSDh5bVB2LXNNakZGVWVscGNUZ2lHREZUNC0zbHBFWmprWmZKOGlzS05PM3NNUTAxUjRyZ3RWNWVkdmhUWEJ4?oc=5"
-      },
-      {
-        "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
-        "source": "IGN Nordic",
-        "outlets": 1,
-        "published": "2026-12-19T23:43:04+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWlhjU3lJTlJzejgzaUNGMW5rQXFOaFYzNUQ0QVRXeVVvNGhnS2Q2RzNhM1ZVblRaMGZ3OVlTdDVFby0wUE1USGpmLU5aQnNZS1dFMzJPMnl5SW0xWlJ6UjYwTkpLV2EyZkJqeUk5Wkw3SmhHcVl0d3Vqd3FMcjVURDAtR25CM3c4bXA0QjFoaVRHX3FDcXN0aDlxZmNhTm1mMWcwY2pvWFNmUQ?oc=5"
       }
     ]
   },
@@ -465,20 +589,21 @@
       "topic": "US politics",
       "feed": "(Congress OR \"White House\" OR Senate OR \"House Republicans\" OR \"House Democrats\"",
       "entries": 100,
-      "kept": 31,
+      "kept": 30,
       "drops": {
         "undated": 0,
         "old": 0,
         "require": 67,
         "blocked": 0,
-        "exclude": 0,
+        "exclude": 1,
         "classify": 2
       },
       "dropped_samples": [
         "4 million Americans have no vote in Congress. Who represents them?",
-        "Texas Democrats inherit Trump's deportation machine. Can they rein it in?"
+        "Texas Democrats inherit Trump's deportation machine. Can they rein it in?",
+        "China records first shipment of gallium to the US since 2023"
       ],
-      "newest_entry": "2026-12-20T21:22:47+00:00"
+      "newest_entry": "2026-12-20T22:33:00+00:00"
     },
     {
       "topic": "US politics",
@@ -487,8 +612,8 @@
       "kept": 4,
       "drops": {
         "undated": 0,
-        "old": 2,
-        "require": 3,
+        "old": 3,
+        "require": 2,
         "blocked": 0,
         "exclude": 0,
         "classify": 1
@@ -497,6 +622,78 @@
         "4 million Americans have no vote in Congress. Who represents them?"
       ],
       "newest_entry": "2026-12-20T22:23:28+00:00"
+    },
+    {
+      "topic": "World",
+      "feed": "(Israel OR Gaza OR Hamas OR Iran OR Hezbollah) (site:apnews.com OR site:reuters.",
+      "entries": 100,
+      "kept": 19,
+      "drops": {
+        "undated": 0,
+        "old": 0,
+        "require": 79,
+        "blocked": 0,
+        "exclude": 1,
+        "classify": 1
+      },
+      "dropped_samples": [
+        "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019",
+        "PODCAST: Israel protests, JD Vance heckled and tequila waste"
+      ],
+      "newest_entry": "2026-12-20T22:33:00+00:00"
+    },
+    {
+      "topic": "World",
+      "feed": "(Russia OR Ukraine OR Putin OR Kremlin) (site:apnews.com OR site:reuters.com)",
+      "entries": 100,
+      "kept": 22,
+      "drops": {
+        "undated": 0,
+        "old": 0,
+        "require": 77,
+        "blocked": 0,
+        "exclude": 1,
+        "classify": 0
+      },
+      "dropped_samples": [
+        "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019"
+      ],
+      "newest_entry": "2026-12-20T22:33:00+00:00"
+    },
+    {
+      "topic": "World",
+      "feed": "(China OR Beijing OR Taiwan OR \"Xi Jinping\") (site:apnews.com OR site:reuters.co",
+      "entries": 100,
+      "kept": 21,
+      "drops": {
+        "undated": 0,
+        "old": 0,
+        "require": 77,
+        "blocked": 0,
+        "exclude": 1,
+        "classify": 1
+      },
+      "dropped_samples": [
+        "What to know about the \u2018Dune: Part Three\u2019 cancellations and China\u2019s political \u2018red lines\u2019",
+        "China"
+      ],
+      "newest_entry": "2026-12-20T22:33:00+00:00"
+    },
+    {
+      "topic": "Philippines",
+      "feed": "Philippines (site:apnews.com OR site:reuters.com OR site:inquirer.net OR site:ra",
+      "entries": 100,
+      "kept": 19,
+      "drops": {
+        "undated": 0,
+        "old": 5,
+        "require": 76,
+        "blocked": 0,
+        "exclude": 0,
+        "classify": 0
+      },
+      "dropped_samples": [],
+      "newest_entry": "2026-12-20T21:30:00+00:00"
     },
     {
       "topic": "California",
@@ -537,8 +734,8 @@
       "kept": 12,
       "drops": {
         "undated": 0,
-        "old": 0,
-        "require": 84,
+        "old": 1,
+        "require": 83,
         "blocked": 0,
         "exclude": 2,
         "classify": 2
@@ -548,16 +745,16 @@
         "As El Ni\u00f1o looms, a 40-year dispute threatens San Jose\u2019s flood preparedness",
         "As Bay Area cities court the 49ers, Santa Clara faces a dilemma: How far should it go to k"
       ],
-      "newest_entry": "2026-12-20T22:18:37+00:00"
+      "newest_entry": "2026-12-20T23:00:41+00:00"
     },
     {
       "topic": "Bay Area/Sunnyvale",
       "feed": "Sunnyvale (site:mercurynews.com OR site:sfchronicle.com OR site:kqed.org OR site",
-      "entries": 8,
+      "entries": 9,
       "kept": 0,
       "drops": {
         "undated": 0,
-        "old": 2,
+        "old": 3,
         "require": 4,
         "blocked": 0,
         "exclude": 1,
@@ -576,10 +773,10 @@
       "kept": 7,
       "drops": {
         "undated": 0,
-        "old": 23,
+        "old": 24,
         "require": 55,
         "blocked": 0,
-        "exclude": 6,
+        "exclude": 5,
         "classify": 9
       },
       "dropped_samples": [
@@ -596,8 +793,8 @@
       "kept": 19,
       "drops": {
         "undated": 0,
-        "old": 8,
-        "require": 63,
+        "old": 7,
+        "require": 64,
         "blocked": 0,
         "exclude": 0,
         "classify": 10
@@ -613,19 +810,21 @@
       "topic": "49ers/NFL",
       "feed": "49ers (site:espn.com OR site:apnews.com OR site:nfl.com OR site:49ers.com OR sit",
       "entries": 100,
-      "kept": 2,
+      "kept": 1,
       "drops": {
         "undated": 0,
         "old": 9,
-        "require": 88,
+        "require": 87,
         "blocked": 0,
         "exclude": 0,
-        "classify": 1
+        "classify": 3
       },
       "dropped_samples": [
-        "As Bay Area cities court the 49ers, Santa Clara faces a dilemma: How far should it go to k"
+        "As Bay Area cities court the 49ers, Santa Clara faces a dilemma: How far should it go to k",
+        "Charlotte 49ers vs. East Tennessee State Buccaneers: Game Highlights",
+        "San Francisco 49ers 2026 NFL Playoff Simulator - The Athletic"
       ],
-      "newest_entry": "2026-12-20T22:10:00+00:00"
+      "newest_entry": "2026-12-20T22:06:26+00:00"
     },
     {
       "topic": "49ers/NFL",
@@ -634,8 +833,8 @@
       "kept": 22,
       "drops": {
         "undated": 0,
-        "old": 9,
-        "require": 57,
+        "old": 8,
+        "require": 58,
         "blocked": 0,
         "exclude": 0,
         "classify": 12
@@ -663,7 +862,7 @@
       "dropped_samples": [
         "PODCAST: Luigi Mangione, Rubio moves to deport Somali refugees and AI squeezes young worke"
       ],
-      "newest_entry": "2026-12-20T19:57:59+00:00"
+      "newest_entry": "2026-12-20T22:33:00+00:00"
     },
     {
       "topic": "Tech/AI",
@@ -695,7 +894,7 @@
         "classify": 0
       },
       "dropped_samples": [],
-      "newest_entry": "2026-12-20T21:22:47+00:00"
+      "newest_entry": "2026-12-20T22:48:33+00:00"
     },
     {
       "topic": "Health",
@@ -730,7 +929,7 @@
         "Northern Trust 2056 Inflation-Linked Dist Ldr ETF (TIPH.N) | Stock Price & Latest News",
         "Slowing wage growth allows Fed to take 'deep breath' -portfolio manager"
       ],
-      "newest_entry": "2026-12-20T21:48:00+00:00"
+      "newest_entry": "2026-12-20T22:51:00+00:00"
     },
     {
       "topic": "Finance",
@@ -752,11 +951,11 @@
       "topic": "Video games",
       "feed": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR",
       "entries": 100,
-      "kept": 9,
+      "kept": 10,
       "drops": {
         "undated": 0,
         "old": 0,
-        "require": 73,
+        "require": 72,
         "blocked": 2,
         "exclude": 3,
         "classify": 12
