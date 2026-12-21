@@ -37,6 +37,7 @@ ROOT = Path(__file__).resolve().parent
 FEEDS_FILE = ROOT / "feeds.json"
 OUT_MD = ROOT / "latest.md"
 OUT_JSON = ROOT / "latest.json"
+OUT_LINKS = ROOT / "links.txt"   # "ID URL" per line, so the digest can grep only the IDs it picked
 
 MAX_AGE_HOURS = 26          # a little over 24h so a late cron run doesn't lose stories
 PER_TOPIC_LIMIT = 8         # candidates per topic handed to the digest
@@ -363,6 +364,7 @@ def main() -> int:
     result = build()
     OUT_JSON.write_text(json.dumps(result, indent=2))
     OUT_MD.write_text(to_markdown(result))
+    OUT_LINKS.write_text("".join(f"{k} {v}\n" for k, v in result["links"].items()))
     total = sum(len(v) for v in result["topics"].values())
     print(f"wrote {total} candidates, {len(result['failed_feeds'])} failed feeds")
     # Fail the workflow only if every feed failed, so a single dead feed doesn't block the file.

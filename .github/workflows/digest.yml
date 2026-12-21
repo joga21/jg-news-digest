@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "news-digest-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add latest.md latest.json
+          git add latest.md latest.json links.txt
           if git diff --cached --quiet; then
             echo "No changes"
           else
