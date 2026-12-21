@@ -1,109 +1,111 @@
 # News candidates
-Generated: Sun Dec 20 2026 6:57 PM PT
+Generated: Mon Dec 21 2026 7:48 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
-- U1 [3] US Senate bans sexual relations between members and staff | Reuters | Sun 5:57 PM
-- U2 [1] A surge of productivity in the Senate, as unified Republican control of Washington ends | NPR | Sun 2:23 PM
-- U3 [2] US Senate sends college sports overhaul to Trump | Reuters | Sun 3:26 PM
-- U4 [2] Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | PBS | Sun 1:03 PM
-- U5 [2] Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights | AP News | Sun 12:05 PM
-- U6 [2] US spy powers are set for a temporary extension as Congress gives final approval | AP News | Sun 9:13 AM
-- U7 [2] US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific | AP News | Sun 5:23 AM
-- U8 [1] US Senate rejects Trump's FTC pick as departing Republicans join Democrats | Reuters | Sun 6:32 PM
+- U1 [2] US Senate bans sexual relations between members and staff | Reuters | Mon 3:16 AM
+- U2 [1] Trump faces pushback from his own party on major issues | NPR | Mon 4:10 AM
+- U3 [2] US Senate sends college sports overhaul to Trump | Reuters | Mon 2:52 AM
+- U4 [1] GOP strategist on how Trump might adjust as Democrats take control of Congress | NPR | Mon 4:10 AM
+- U5 [2] Congress rushes to tighten AI export controls in aftermath of Nvidia investigations | PBS | Sun 1:03 PM
+- U6 [1] Turning Point USA event reveals division over the GOP's future | NPR | Mon 4:10 AM
+- U7 [2] Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights | AP News | Sun 12:05 PM
+- U8 [1] Senate burns the midnight oil in last gasp of 119th Congress | NPR | Sun 7:23 AM
 
 ## World
-- W1 [1] China holds lending benchmarks in December for 19th successive month | Reuters | Sun 5:52 PM
-- W2 [1] Meet Ukraine’s Christmas star maker preserving a much-loved tradition in wartime | AP News | Sun 5:03 PM
-- W3 [1] Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says | Reuters | Sun 5:00 PM
-- W4 [1] Russia kills 4 in Ukraine as Kyiv attacks Crimea's Kerch Bridge with 200 drones and missiles | AP News | Sun 12:05 PM
-- W5 [1] Israel’s prime minister condemns anti-government protest that turned violent | AP News | Sun 12:57 PM
-- W6 [1] Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest | Reuters | Sun 9:47 AM
-- W7 [1] A baby dies of hypothermia in Gaza, and other Mideast news | AP News | Sun 12:47 PM
-- W8 [1] 'A red line': Israel's new leader Eisenkot condemns violent protests | Reuters | Sun 8:07 AM
-- W9 [1] One killed after Hezbollah stages largest anti-government rally yet in Beirut | Reuters | Sun 12:11 PM
-- W10 [1] Schiff says Cipollone was 'in the loop' in Ukraine pressure scheme | Reuters | Sun 7:42 AM
-- W11 [1] Hezbollah supporters rally in Beirut in biggest anti-government protest in weeks | AP News | Sun 11:32 AM
-- W12 [1] One killed, three injured after Hezbollah rally in Beirut, security officials say | Reuters | Sun 6:51 AM
+- W1 [1] Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says | AP News | Mon 6:44 AM
+- W2 [1] Critical Metals to buy Ukraine titanium producer Velta | Reuters | Mon 6:53 AM
+- W3 [1] Four Chinese tech firms seek up to $275 million in Hong Kong IPOs | Reuters | Sun 9:47 PM
+- W4 [1] AbbVie strikes up to $2.2 billion obesity drug deal with China's Raynovent | Reuters | Mon 6:17 AM
+- W5 [1] In Kharkiv's streets, residents feel hunted by Russian drones | Reuters | Mon 6:46 AM
+- W6 [1] China holds lending benchmarks in December for 19th successive month | Reuters | Sun 5:52 PM
+- W7 [1] France’s foreign minister visits Gaza crossing as Israeli strikes kill 7, and other Mideast news | AP News | Mon 6:08 AM
+- W8 [1] Italy denies watered-down 'exit tax' would favour people moving to Russia | Reuters | Mon 1:55 AM
+- W9 [1] Israeli shells hit UN warehouse in Gaza killing three, Gaza civil defence says | Reuters | Mon 5:37 AM
+- W10 [1] Poland foils Russian-ordered arson plot in Gdansk | Reuters | Mon 1:22 AM
+- W11 [1] How a new US bill aims to limit chip access for China's AI giants | Reuters | Mon 5:30 AM
+- W12 [1] Number killed in Russian strike on Ukraine’s Zaporizhzhia rises | AP News | Mon 1:14 AM
 
 ## Philippines
-- P1 [2] New vice president to be nominated on Dec. 21 by Marcos | Cebu Daily News | Sun 2:15 PM
-- P2 [1] Buzz on next VP points to Sotto as likely Marcos pick | Inquirer.net | Sun 1:50 PM
-- P3 [1] New PAF chief served in Mindanao war as combat pilot | Inquirer.net | Sun 12:30 PM
-- P4 [1] Lacson: Senate ready in case President Marcos impeached | Philstar.com | Sun 8:00 AM
-- P5 [1] NBI nabs 2 over Philippines visa extortion scheme | Philstar.com | Sun 8:00 AM
-- P6 [1] Philippines welcomes Japan’s adoption of national security, defense documents | Philstar.com | Sun 8:00 AM
-- P7 [1] Shear line, monsoon bring rains in Luzon | Philstar.com | Sun 8:00 AM
-- P8 [1] ‘Admit ex-Davao cop’s testimony in Duterte trial’ | Philstar.com | Sun 8:00 AM
+- P1 [3] Philippines' Marcos nominates veteran senator Vicente Sotto for vice president | Reuters | Mon 12:29 AM
+- P2 [1] Lanao viaduct seen as key to Mindanao economic development | Philstar.com | Mon 4:00 AM
+- P3 [1] Marcos skips AFP anniversary rites, cites feeling ‘under the weather’ | Inquirer.net | Mon 1:15 AM
+- P4 [1] FACT CHECK: Sandro Marcos quote expressing interest in VP post is fake | Rappler | Mon 1:07 AM
+- P5 [1] Modest Philippine GDP recovery in 2027 seen | Philstar.com | Mon 12:48 AM
+- P6 [1] Sara Duterte to be arraigned in January on grave threats charges | Philstar.com | Mon 12:13 AM
+- P7 [1] The Holidays come alive across the Philippines with SM’s 12 Weeks of Iconic Christmas Experiences | Cebu Daily News | Mon 12:12 AM
+- P8 [1] CBCP reminds Filipinos: God has not abandoned you | Inquirer.net | Mon 12:00 AM
 
 ## California
-- C1 [1] CHP officer struck and killed by car in East Bay Area: ‘Devastating and profound loss’ | Los Angeles Times | Sun 4:19 PM
-- C2 [1] Senate Farm Bill Delays Cuts to SNAP, Bolsters Wildfire Research in California | KQED | Sun 3:08 PM
-- C3 [1] L.A. parent arrested by federal officers outside school while child is in car, teachers union says | Los Angeles Times | Sun 12:25 PM
-- C4 [1] Financial Aid Scams May Be Costing California Community Colleges More Than Reported | KQED | Sun 11:00 AM
-- C5 [1] Governor Newsom honors fallen California Highway Patrol Officer Karson Wheeler | California State Portal | CA.gov | Sun 10:47 AM
-- C6 [1] A new breed of burglary ring targeting L.A.’s rich, police say | Los Angeles Times | Sun 7:45 AM
-- C7 [1] Los Angeles bars and restaurants are struggling. DTLA's Bar Jackalope hopes to buck that trend | Los Angeles Times | Sun 6:30 AM
-- C8 [1] California's Film Tax Credit May Bring Productions Back to LA While Consolidation Shrinks Hollywood Jobs | Los Angeles Times | Sun 3:48 AM
+- C1 [1] Winter welcome: Cold storm brings rain, wind, snow to Southern California | Los Angeles Times | Mon 7:24 AM
+- C2 [1] On-the-ground mental health services lose funding in fallout from Newsom ballot measure | CalMatters | Mon 5:05 AM
+- C3 [1] How rival street gangs joined forces to target L.A.’s wealthiest homes | Los Angeles Times | Mon 6:30 AM
+- C4 [1] Who pays for California’s plastic law? Shoppers could feel the pinch before they see less plastic | CalMatters | Mon 5:00 AM
+- C5 [1] How a California law to protect kids online turned into a First Amendment battle | CalMatters | Mon 5:00 AM
+- C6 [1] More clean energy, more electric cars: Newsom’s climate legacy in numbers | CalMatters | Mon 5:00 AM
+- C7 [1] California shortchanges many rural colleges, depriving their students of basic services | CalMatters | Mon 5:00 AM
+- C8 [1] California Prison Higher Education Push Expands to San Quentin | KQED | Mon 4:00 AM
 
 ## Bay Area/Sunnyvale
-- B1 [2] Person fatally struck by Muni train in San Francisco’s Inner Sunset | San Francisco Chronicle | Sun 2:42 PM
-- B2 [1] MAIN: EasyTech Seniors: Sunnyvale Beam Events Calendar | Sunnyvale.ca.gov | Sun 8:23 AM
-- B3 [2] Antti Niemi, longtime San Jose Sharks goalie and Stanley Cup champion, dies at 43 | San Francisco Chronicle | Sun 11:19 AM
-- B4 [1] Cal’s run at best start in school history thwarted by Nebraska at Bay Area Women’s Classic | The Mercury News | Sun 5:34 PM
-- B5 [1] Swiftly moving storm could produce waterspouts over Bay Area | SFGATE | Sun 1:32 PM
-- B6 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Sun 8:45 AM
-- B7 [1] Pelosi’s exit leaves a political power vacuum in the Bay Area for the first time in decades | San Francisco Chronicle | Sun 4:02 AM
-- B8 [1] Weather Forecast For The San Francisco Bay Area | SFGATE | Sun 3:20 AM
+- B1 [2] Person fatally struck by Muni train in San Francisco’s Inner Sunset | San Francisco Chronicle | Sun 6:14 PM
+- B2 [1] Breaking News ABC7 KGO News Feed - ABC7 San Francisco | ABC7 Bay Area | Mon 6:59 AM
+- B3 [2] On-Duty Highway Officer Killed in Contra Costa County | KQED | Sun 3:40 PM
+- B4 [1] San Francisco home values just hit an all-time high | SFGATE | Mon 4:05 AM
+- B5 [1] In just one day, a San Jose school saw its library transformed | The Mercury News | Mon 5:00 AM
+- B6 [1] Bay Area cities voting to restrict ICE from local government property | KRON4 | Sun 6:48 PM
+- B7 [1] Weather alert for showers in San Francisco County Sunday night | The Mercury News | Sun 10:25 PM
+- B8 [1] MAIN: EasyTech Seniors: Sunnyvale Beam Events Calendar | Sunnyvale.ca.gov | Sun 8:23 AM
 
 ## Warriors/NBA
-- N1 [1] Stephen Curry scores and draws the foul | NBA.com | Sun 6:36 PM
-- N2 [2] Boozer (ankle) nearing return to Grizzlies | NBA.com | Sun 4:38 PM
-- N3 [1] Stephen Curry shows off the vision for the slick assist | NBA.com | Sun 6:20 PM
-- N4 [1] Jenkins details 'difficult day for Bucks' in wake of NBA probe | ESPN | Sun 5:22 PM
-- N5 [1] Stephen Curry drills the trey | NBA.com | Sun 5:52 PM
-- N6 [1] 2026 NBA G League Winter Showcase Schedule + Results | NBA.com | Sun 5:13 PM
-- N7 [1] What a shot by Stephen Curry | NBA.com | Sun 5:28 PM
-- N8 [1] Collin Murray‑Boyles Post Game vs Rockets December 20, 2026 | NBA.com | Sun 5:10 PM
+- N1 [3] Stephen Curry scores 31 points vs. Bucks | NBA.com | Mon 2:58 AM
+- N2 [2] Game Recap: Spurs 109, Pelicans 96 | NBA.com | Sun 7:37 PM
+- N3 [2] Game Recap: Warriors 116, Bucks 101 | NBA.com | Sun 8:36 PM
+- N4 [1] The seven most intriguing NBA players ahead of trade deadline, 2027 playoffs | ESPN | Mon 2:53 AM
+- N5 [1] Golden State Warriors FAHERTY, Warriors Collection, Warriors FAHERTY Gear | NBA Store | Mon 3:00 AM
+- N6 [1] Coach Spo on how Bam and Giannis powered the team’s defense vs Kings | NBA.com | Mon 1:18 AM
+- N7 [1] Two-Point/Three-Point Field Goal: 76ers @ Warriors | Official NBA | Sun 9:41 PM
+- N8 [1] Minnesota Timberwolves - ESPN Global | ESPN Global | Mon 1:02 AM
 
 ## 49ers/NFL
-- F1 [1] San Francisco 49ers 2026 NFL Regular Season Players Stats | ESPN | Sun 3:54 PM
-- F2 [2] Josh Allen throws 4 TD passes and Bills clinch AFC East with 34-28 win over Chicago Bears | AP News | Sun 7:49 AM
-- F3 [1] Christian McCaffrey is 49ers’ new behind-closed-doors hype man | The Mercury News | Sun 5:45 AM
-- F4 [1] Panthers 45-20 Bengals (Dec 20, 2026) Game Recap | ESPN | Sun 5:30 PM
-- F5 [1] Warren says Steelers lacking game plan, culture after tie against Ravens | ESPN | Sun 4:41 PM
-- F6 [1] Ravens take issue with officials' calls in OT as tie cements playoff-less season | ESPN | Sun 4:35 PM
-- F7 [1] Jaguars clinch AFC South for back-to-back playoff trips for 1st time since 1998-99 | ESPN | Sun 4:12 PM
-- F8 [1] Panthers resurface Bengals' Ja'Marr Chase quote, headline NFL Week 15 trolls | ESPN | Sun 4:08 PM
+- F1 [1] Can any NFL team beat the 49ers in the playoffs? Sizing up 12 contenders | ESPN | Mon 5:53 AM
+- F2 [1] Rex slams Mike McCarthy for OT clock management in Steelers tie | ESPN | Mon 5:27 AM
+- F3 [1] 49ers minutia minute: Christian McCaffrey’s explosion is back, Upton Stout aces new role | The New York Times | Mon 5:15 AM
+- F4 [1] Top photos from Week 15 of the NFL season as the Vikings and Lions chase playoff spots | AP News | Mon 5:19 AM
+- F5 [1] Kurtenbach: Brock Purdy is buying the 49ers time to fix their growing list of flaws | The Mercury News | Mon 2:37 AM
+- F6 [1] Former Lebanese army and intelligence chiefs among 9 arrested in 2020 Beirut port blast probe | AP News | Mon 4:45 AM
+- F7 [1] San Francisco 49ers 2026 NFL Regular Season Players Stats | ESPN | Sun 3:25 PM
+- F8 [1] Lions 27-24 Vikings (Dec 20, 2026) Game Recap | ESPN | Mon 12:32 AM
 
 ## Tech/AI
-- T1 [2] US Senate passes export-control legislation amid Nvidia concerns | Reuters | Sun 5:55 PM
-- T2 [1] OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry | The Verge | Sun 6:03 PM
-- T3 [1] Nvidia customer Megaspeed could face further action in Singapore | CNBC | Sun 6:02 PM
-- T4 [1] OpenAI halts AI experiment after agents begin pursuing own goals | Reuters | Sun 5:54 PM
-- T5 [1] OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding | CNBC | Sun 5:20 PM
-- T6 [1] Shares rise in Asia, inflation and Nvidia remain a risk | Reuters | Sun 4:51 PM
-- T7 [1] Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense | AP News | Sun 4:13 PM
-- T8 [1] Nvidia to help develop research centre with Israel's Sheba medical center | Reuters | Sun 10:34 AM
+- T1 [2] US Senate passes export-control legislation amid Nvidia concerns | Reuters | Mon 4:57 AM
+- T2 [1] Nvidia's troubles spur shareholder push for boardroom changes | Reuters | Mon 7:11 AM
+- T3 [1] OpenAI offers select firms access to powerful internal AI models days after agents go off-script | Reuters | Mon 6:59 AM
+- T4 [1] Wall St opens higher as megacaps boost year-end rally hopes | Reuters | Mon 6:39 AM
+- T5 [1] Amazon strikes AI shopping deal with Instinct, ending ban on outside agents | CNBC | Mon 6:22 AM
+- T6 [1] Duke signs jersey patch deal with AI startup Serval | CNBC | Mon 6:00 AM
+- T7 [1] Instinct is the first AI agent given access to Amazon listings | The Verge | Mon 6:00 AM
+- T8 [1] OpenAI launches Voyager, bringing advanced models and capabilities to select companies | CNBC | Mon 5:45 AM
 
 ## Health
-- H1 [1] NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent | AP News | Sun 5:13 PM
+- H1 [1] NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent | AP News | Mon 4:18 AM
+- H2 [1] WHO chief tells AP violence means Congo’s Ebola outbreak could last at least until vaccine is ready | AP News | Mon 3:10 AM
 
 ## Finance
-- M1 [1] Gold rises on softer dollar ahead of key US inflation data | Reuters | Sun 6:19 PM
-- M2 [1] Alphabet pays $362 mln in EU tax outside Ireland despite $100 bln in European sales | Reuters | Sun 11:05 AM
-- M3 [1] Brutal job market hits Black women hardest, with long-term unemployment soaring | AP News | Sun 6:00 AM
+- M1 [1] Gold falls as yields climb on rate-hike bets; US inflation data awaited | Reuters | Mon 6:46 AM
+- M2 [1] Dollar falls as market awaits inflation data, minutes later this week | Reuters | Mon 4:54 AM
+- M3 [1] Fate of Fed's rate-projection chart uncertain as Warsh retools public communications | Reuters | Mon 3:40 AM
+- M4 [1] European luxury stocks shed $375 billion in bruising 2026 | Reuters | Mon 1:19 AM
 
 ## Video games
-- G1 [1] 8 Perfect Games You Can Beat in One Night for People With Real-Life Schedules | Polygon.com | Sun 2:00 PM
-- G2 [1] Epic Games Set to Ban AI Training on Its Products in Ironic Twist | Polygon.com | Sun 1:03 PM
-- G3 [1] Xbox Game Pass Officially Gets the Most Terrifying Dating Sim Ever Made | Polygon.com | Sun 11:00 AM
-- G4 [1] IGN Tech: Electronics, Gadgets, TVs, Video Game Hardware | IGN | Sun 10:57 AM
-- G5 [1] You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price | IGN | Sun 10:00 AM
-- G6 [1] Epic Games Store reveals its free games — every day for the rest of 2026 | Polygon.com | Sun 8:10 AM
-- G7 [1] Sony Just Gave Us the Best Christmas Present: No PS6 | Polygon.com | Sun 5:00 AM
-- G8 [1] Child (Past) - The Legend of Zelda: Ocarina of Time (Switch 2 Remake) Map | IGN | Sat 8:36 PM
+- G1 [2] OpenAI Says Some of Its AI Agents Went Rogue and Put Off Tasks So They Could Get Married in a Video Game and Create a 'Daughter' | IGN Southeast Asia | Mon 6:03 AM
+- G2 [1] "We're a small team with no server costs, we don't need to sell millions" – Splitgate dev 1047 Games abandons live-service titles to focus on budget-priced indies | GamesIndustry.biz | Mon 3:19 AM
+- G3 [1] Xbox and PlayStation both get to keep their tariff refunds. | The Verge | Mon 4:44 AM
+- G4 [1] Games industry legal trends to watch in 2027: from unauthorised AI ports to pressure on virtual currencies Year in Review | GamesIndustry.biz | Mon 4:27 AM
+- G5 [1] BioShock Infinite Xbox 360/PS3 Review | IGN Southeast Asia | Mon 4:03 AM
+- G6 [1] The 50 best games of 2026 | Polygon.com | Mon 3:01 AM
+- G7 [1] Nintendo Games, Wikis, Cheats, News, Reviews & Videos | IGN | Sun 4:57 PM
+- G8 [1] Video Game News, Reviews, and Walkthroughs - IGN | IGN | Sun 4:40 PM
 
 ## Failed feeds
 - none
