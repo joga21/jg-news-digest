@@ -2,6 +2,8 @@
 # GitHub's scheduler can delay or silently drop runs (it dropped the first one),
 # so run three times before the 5:41 AM PT brief. Each commits only if output changed.
 # 10:17 / 11:13 / 12:07 UTC = 2:17 / 3:13 / 4:07 AM PST (3:17 / 4:13 / 5:07 AM PDT).
+# 03:23 UTC = 7:23 PM PST (8:23 PM PDT): evening backup, so if every morning run is
+# skipped the brief still gets a file inside its 14-hour freshness window.
 name: news-digest
 
 on:
@@ -9,6 +11,7 @@ on:
     - cron: "17 10 * * *"
     - cron: "13 11 * * *"
     - cron: "7 12 * * *"
+    - cron: "23 3 * * *"
   workflow_dispatch: {}
 
 permissions:
