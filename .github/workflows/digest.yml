@@ -1,11 +1,14 @@
 # Builds latest.md / latest.json each morning for John's digest.
-# 11:47 UTC = 3:47 AM PST / 4:47 AM PDT, leaving margin before the 5:41 AM PT digest
-# even when GitHub's scheduler runs late.
+# GitHub's scheduler can delay or silently drop runs (it dropped the first one),
+# so run three times before the 5:41 AM PT brief. Each commits only if output changed.
+# 10:17 / 11:13 / 12:07 UTC = 2:17 / 3:13 / 4:07 AM PST (3:17 / 4:13 / 5:07 AM PDT).
 name: news-digest
 
 on:
   schedule:
-    - cron: "47 11 * * *"
+    - cron: "17 10 * * *"
+    - cron: "13 11 * * *"
+    - cron: "7 12 * * *"
   workflow_dispatch: {}
 
 permissions:
