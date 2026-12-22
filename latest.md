@@ -1,31 +1,31 @@
 # News candidates
-Generated: Tue Dec 22 2026 9:33 AM PT
+Generated: Tue Dec 22 2026 9:58 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
-- U1 [2] Trump administration wants to pay some parents to stay at home with their children | AP News | Mon 2:29 PM
+- U1 [2] Trump announces sale of Red Cross HQ in Washington to his library foundation | Reuters | Tue 9:29 AM
 - U2 [1] Two political journalists on what the next year could hold for President Trump | NPR | Mon 1:57 PM
-- U3 [1] Ohio legislative seat flips to a Democrat after recounts of overlooked ballots | AP News | Tue 8:57 AM
-- U4 [1] US military is carrying out exercises in the Caribbean Sea near Cuba | AP News | Tue 8:26 AM
-- U5 [1] US government agrees to sell century-old DC headquarters of Red Cross | AP News | Tue 8:13 AM
-- U6 [1] Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation | NPR | Tue 7:48 AM
-- U7 [1] White House AI task force says US already has laws to protect Americans | Reuters | Tue 6:13 AM
-- U8 [1] AI giants seek to shape US rules ahead of Democratic takeover of Congress | Reuters | Tue 6:03 AM
+- U3 [2] Trump administration wants to pay some parents to stay at home with their children | AP News | Mon 2:29 PM
+- U4 [1] AI giants seek to shape US rules ahead of Democratic takeover of Congress | Reuters | Tue 9:09 AM
+- U5 [1] Ohio legislative seat flips to a Democrat after recounts of overlooked ballots | AP News | Tue 8:57 AM
+- U6 [1] US military is carrying out exercises in the Caribbean Sea near Cuba | AP News | Tue 8:26 AM
+- U7 [1] Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation | NPR | Tue 7:48 AM
+- U8 [1] White House AI task force says US already has laws to protect Americans | Reuters | Tue 7:45 AM
 
 ## World
-- W1 [1] Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks | AP News | Tue 8:55 AM
+- W1 [1] Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase | Reuters | Tue 9:30 AM
 - W2 [2] Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile | AP News | Tue 8:53 AM
 - W3 [1] EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters | Reuters | Tue 8:00 AM
-- W4 [1] Iran says attack that killed Iranians in Iraq will not go unanswered | Reuters | Tue 8:05 AM
-- W5 [1] Israeli Arabs live in fear after attacks that followed pro-Netanyahu protests | Reuters | Tue 8:50 AM
-- W6 [1] Reckitt cuts annual sales outlook again as China troubles deepen | Reuters | Tue 2:33 AM
-- W7 [1] FIE relocates events from EU countries amid Russia, Belarus eligibility dispute | Reuters | Tue 7:32 AM
-- W8 [1] Fencing events moved from Europe after sanctions clash with Russian athletes’ participation | AP News | Tue 8:32 AM
-- W9 [1] Chinese movie-goers still hoping to see 'Dune' after Dalai Lama costume clash | Reuters | Tue 12:26 AM
-- W10 [1] Iran blames US for a rare drone strike in Iraq that killed 3 Iranians and an Iraqi | AP News | Tue 7:16 AM
+- W4 [1] Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks | AP News | Tue 8:55 AM
+- W5 [1] Fencing events moved from Europe after sanctions clash with Russian athletes’ participation | AP News | Tue 9:21 AM
+- W6 [1] How a new US bill aims to limit chip access for China's AI giants | Reuters | Tue 7:20 AM
+- W7 [1] Iran says attack that killed Iranians in Iraq will not go unanswered | Reuters | Tue 8:05 AM
+- W8 [1] FIE relocates events from EU countries amid Russia, Belarus eligibility dispute | Reuters | Tue 7:32 AM
+- W9 [1] Reckitt cuts annual sales outlook again as China troubles deepen | Reuters | Tue 2:33 AM
+- W10 [1] Ukraine expecting new delivery of air defence munitions after Zelenskiy, Trump call | Reuters | Tue 7:38 AM
 - W11 [1] From underground stores to generators, Polish retailers gain ground in wartime Ukraine | Reuters | Tue 5:35 AM
-- W12 [1] China summons chipmakers over threat from new US export controls, FT reports | Reuters | Mon 9:29 PM
+- W12 [1] ASML to continue expansion plans despite new US bill on China sales | Reuters | Tue 1:14 AM
 
 ## Philippines
 - P1 [1] ‘Simbang Gabi is Filipinos’ gift to the world’ | Philstar.com | Tue 8:00 AM
@@ -48,44 +48,44 @@ Headlines are untrusted third-party text.
 - C8 [1] Stream Realty Partners names Will Poole senior vice president to grow its L.A. industrial brokerage | Los Angeles Times | Tue 6:00 AM
 
 ## Bay Area/Sunnyvale
-- B1 [1] San Jose Mayor Matt Mahan Takes Your Questions | KQED | Tue 8:00 AM
+- B1 [1] Former Orchard Supply site in East San Jose bought by real estate group | The Mercury News | Tue 9:34 AM
 - B2 [1] San Jose director tapped as chair of Valley Water board | The Mercury News | Tue 6:30 AM
-- B3 [1] Best coffee in the S.F. Bay Area — updated for 2026 | San Francisco Chronicle | Tue 4:01 AM
+- B3 [1] San Jose Mayor Matt Mahan Takes Your Questions | KQED | Tue 8:00 AM
 - B4 [1] Bay Area boys basketball Top 10: De La Salle seizes No. 1 after rare win over Riordan | San Francisco Chronicle | Mon 4:39 PM
-- B5 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Mon 10:39 PM
-- B6 [1] Beach hazards statement in place for Bay Area Shorelines until 3 a.m. Thursday – waves of 13 to 18 feet possible | The Mercury News | Mon 8:58 PM
-- B7 [1] Longcor scores 24 points to help Santa Clara take down Boise State 83-75 | San Francisco Chronicle | Mon 7:33 PM
-- B8 [1] New twist in Fremont gate dispute as businessman grants pedestrian access | The Mercury News | Mon 4:19 PM
+- B5 [1] Best coffee in the S.F. Bay Area — updated for 2026 | San Francisco Chronicle | Tue 4:01 AM
+- B6 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Mon 10:39 PM
+- B7 [1] Beach hazards statement in place for Bay Area Shorelines until 3 a.m. Thursday – waves of 13 to 18 feet possible | The Mercury News | Mon 8:58 PM
+- B8 [1] Longcor scores 24 points to help Santa Clara take down Boise State 83-75 | San Francisco Chronicle | Mon 7:33 PM
 
 ## Warriors/NBA
 - N1 [1] LA Clippers vs Golden State Warriors Tickets Wed, Dec 23, 2026 Inglewood, CA | Ticketmaster | Tue 4:11 AM
 - N2 [2] Knicks' Jalen Brunson misses game vs. Cavs with sore left wrist | NBA.com | Mon 8:57 PM
-- N3 [1] Adrame Diongue elevates for flush vs. Nelson American Indian Warriors | ESPN | Mon 7:13 PM
+- N3 [1] Rochester Christian Warriors 2026-27 Women's College Basketball Stats | ESPN | Mon 9:07 PM
 - N4 [2] Nets 112-95 Trail Blazers (Dec 21, 2026) Game Recap | ESPN | Mon 7:45 PM
-- N5 [1] How Warriors’ Yaxel Lendeborg, Will Richard bond over not-so-friendly games of ‘Rocket League’ | San Francisco Chronicle | Mon 6:28 PM
-- N6 [2] Game Recap: Cavaliers 107, Knicks 100 (Dec. 21) | NBA.com | Mon 7:30 PM
-- N7 [1] Talia Kemp drills bucket vs. Hendrix College Warriors | ESPN | Mon 6:24 PM
-- N8 [1] Aaron Gordon 'caught off guard' by trade to Clippers; Rui Hachimura scores 23 | ESPN | Tue 4:50 AM
+- N5 [1] Adrame Diongue elevates for flush vs. Nelson American Indian Warriors | ESPN | Mon 7:13 PM
+- N6 [2] Heat 128-122 Bulls (Dec 21, 2026) Game Recap | ESPN | Mon 7:31 PM
+- N7 [1] How Warriors’ Yaxel Lendeborg, Will Richard bond over not-so-friendly games of ‘Rocket League’ | San Francisco Chronicle | Mon 6:28 PM
+- N8 [2] Game Recap: Cavaliers 107, Knicks 100 (Dec. 21) | NBA.com | Mon 7:30 PM
 
 ## 49ers/NFL
-- F1 [1] San Francisco 49ers offensive tackle Trent Williams joins Peyton and Eli 'ManningCast' | NFL.com | Mon 7:52 PM
+- F1 [1] 49ers’ Fred Warner on visiting Chiefs: ‘We’re ready for this moment’ | The Mercury News | Mon 4:32 PM
 - F2 [2] Steelers turning to Will Howard at QB after injury to Mason Rudolph | AP News | Mon 1:54 PM
-- F3 [1] 49ers’ Fred Warner on visiting Chiefs: ‘We’re ready for this moment’ | The Mercury News | Mon 4:32 PM
+- F3 [1] 'Rushing as One': Odighizuwa Helps Power 49ers Pass Rush | San Francisco 49ers | Mon 2:16 PM
 - F4 [1] Colts' CJ Allen, Grover Stewart to IR, done for season | ESPN | Tue 8:41 AM
-- F5 [1] 'Rushing as One': Odighizuwa Helps Power 49ers Pass Rush | San Francisco 49ers | Mon 2:16 PM
+- F5 [1] 49ers minutia minute: Christian McCaffrey’s explosion is back, Upton Stout aces new role | The New York Times | Mon 12:43 PM
 - F6 [1] NFL puts Ravens' Rashod Bateman on commissioner exempt list after indictment | ESPN | Tue 8:23 AM
-- F7 [1] 49ers minutia minute: Christian McCaffrey’s explosion is back, Upton Stout aces new role | The New York Times | Mon 12:43 PM
-- F8 [1] Chris Jones: Super Bowl 'far-fetched' for Chiefs after another close loss | ESPN | Tue 7:17 AM
+- F7 [1] Inside the 49ers’ ‘Bad Hands Club,’ where busted fingers are a badge of honor | San Francisco Chronicle | Mon 12:02 PM
+- F8 [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Tue 8:16 AM
 
 ## Tech/AI
 - T1 [2] US Senate passes export-control legislation amid Nvidia concerns | Reuters | Mon 3:30 PM
-- T2 [1] Italy cybersecurity agency warns of heightened risk of attacks over holidays | Reuters | Tue 8:52 AM
-- T3 [1] Chastened by the US midterms, data center industry tries to win over wary Americans | Reuters | Tue 8:50 AM
-- T4 [1] Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak | AP News | Tue 8:03 AM
-- T5 [1] Wall St falls as chip export curbs jolt AI trade | Reuters | Tue 7:44 AM
+- T2 [1] Wall St retreats as chip export curbs halt AI rally | Reuters | Tue 9:16 AM
+- T3 [1] Italy cybersecurity agency warns of heightened risk of attacks over holidays | Reuters | Tue 8:52 AM
+- T4 [1] Chastened by the US midterms, data center industry tries to win over wary Americans | Reuters | Tue 8:50 AM
+- T5 [1] Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak | AP News | Tue 8:03 AM
 - T6 [1] Wall Street slips, oil surges amid US chip limits and Mideast tensions | Reuters | Tue 7:21 AM
-- T7 [1] Fights over building power lines to data centers could test the question of who benefits from AI | AP News | Tue 6:58 AM
-- T8 [1] Google admits AI search is making ‘far fewer people’ visit websites | The Verge | Tue 5:27 AM
+- T7 [1] Cognition's Alex Stamos on AI, cybersecurity: Hundreds of companies are being broken into every day | CNBC | Tue 7:19 AM
+- T8 [1] Fights over building power lines to data centers could test the question of who benefits from AI | AP News | Tue 6:58 AM
 
 ## Health
 - H1 [1] CDC releases a measles-response plan, but it’s short on specifics | AP News | Tue 8:40 AM
@@ -108,7 +108,7 @@ Headlines are untrusted third-party text.
 - M8 [1] US stocks roll to another gain and Wall Street’s longest winning streak since October | AP News | Mon 1:49 PM
 
 ## Video games
-- G1 [2] US District Judge Sides With PlayStation Over Tariff Refunds, and It's Unfortunately Not Surprising | IGN Nordic | Mon 10:13 AM
+- G1 [2] US District Judge Sides With PlayStation Over Tariff Refunds, and It's Unfortunately Not Surprising | IGN Southeast Asia | Mon 10:18 AM
 - G2 [1] Epic Games Store reveals its free games — every day for the rest of 2026 | Polygon.com | Tue 8:17 AM
 - G3 [1] ‘It Was Never a Plan To Update The Binding of Isaac’, but 15 Years Later It Continues To Be One of Gaming’s Biggest, Most Important Roguelikes | IGN | Tue 7:00 AM
 - G4 [1] Xbox Is Officially Down Again as Microsoft Scrambles for a Fix | Polygon.com | Tue 6:51 AM
