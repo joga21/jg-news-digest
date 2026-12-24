@@ -1,121 +1,118 @@
 # News candidates
-Generated: Wed Dec 23 2026 10:55 AM PT
+Generated: Thu Dec 24 2026 2:41 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
-- U1 [2] European Union and the Netherlands push back on new U.S. chip restrictions | PBS | Wed 6:30 AM
-- U2 [2] Groups raise concerns about Trump's plan to sell Red Cross building to his foundation | NPR | Wed 3:41 AM
-- U3 [2] U.S. and Brazil recognize each other's ambassadors, easing months of tension | PBS | Wed 5:30 AM
-- U4 [2] Trump announces sale of Red Cross HQ in Washington to his presidential library foundation | Reuters | Tue 11:59 PM
-- U5 [2] After an eligibility challenge, Georgia judge overturns victory of Democratic state House candidate | PBS | Tue 1:35 PM
-- U6 [1] MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push | AP News | Wed 9:13 AM
-- U7 [1] The dreamcatcher that hangs in homes across the US has deep roots in Ojibwe communities | AP News | Wed 9:08 AM
-- U8 [1] Thousands of South Korean students protest ruling party push to oust Supreme Court chief justice | AP News | Wed 6:21 AM
+- U1 [2] US judge temporarily blocks Trump effort to deport Somali refugees | Reuters | Wed 9:25 PM
+- U2 [1] Red Cross HQ deal puts Trump's presidential library foundation in the spotlight | NPR | Wed 3:36 PM
+- U3 [2] MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push | AP News | Wed 1:58 PM
+- U4 [1] Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump | NPR | Wed 2:00 AM
+- U5 [1] Progressive Rep. Ro Khanna is pitching a 21st-century 'New Deal' as he eyes a White House bid | AP News | Wed 9:02 PM
+- U6 [1] Venezuelan man shot by US immigration agent in Texas is released from federal custody | Reuters | Wed 9:01 PM
+- U7 [1] Christmas Eve travelers can expect heavy rain and snow across the eastern US | AP News | Wed 9:01 PM
+- U8 [1] Trump signs first US farm bill since 2018 as growers struggle with high costs | Reuters | Wed 7:28 PM
 
 ## World
-- W1 [2] Oil prices drop about 3% after Trump rules out immediate military action against Iran | Reuters | Wed 9:28 AM
-- W2 [1] An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine | AP News | Wed 8:00 AM
-- W3 [1] Europe bets on factory know-how in AI robot race against US, China | Reuters | Wed 9:16 AM
-- W4 [2] Bodies of 4 Nepalese UN peacekeepers killed by Israeli artillery arrive in Nepal | AP News | Wed 12:11 AM
-- W5 [1] China fines Japanese companies over exports of critical mineral for military technology | AP News | Wed 1:37 AM
-- W6 [1] FACTBOX Major chip-gear makers facing revenue risks from tighter US curbs on China | Reuters | Wed 3:06 AM
-- W7 [1] Canada says Russian drone strike damaged diplomatic accommodation in Kyiv | Reuters | Wed 9:08 AM
-- W8 [1] China pledges greater security ties with Belarus | Reuters | Wed 1:36 AM
-- W9 [1] China's JD.com to inject capital into struggling robot vacuum maker Dreame | Reuters | Tue 8:51 PM
-- W10 [1] SpaceX says Starlink was extensively used by unauthorized drones in Ukraine | Reuters | Wed 8:47 AM
-- W11 [1] IMF warns on Ukraine debt despite $1.6 billion funding as war drags on | Reuters | Tue 11:15 PM
-- W12 [1] EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters | Reuters | Tue 7:08 PM
+- W1 [2] US, China agree to extend trade truce for six months despite chip tensions | Reuters | Thu 1:38 AM
+- W2 [1] SpaceX says it slowed Starlink in Ukraine over unauthorized drone use | Reuters | Wed 10:16 PM
+- W3 [1] Shares advance on US-China trade truce extension and oil prices fall | AP News | Thu 1:22 AM
+- W4 [1] Christmas truce takes effect in war-weary Ukraine | Reuters | Thu 1:31 AM
+- W5 [1] Ukraine premieres Christmas Eve ballet at theater hit by Russian drone | Reuters | Wed 7:12 PM
+- W6 [1] EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout | Reuters | Thu 1:20 AM
+- W7 [1] Oil falls as Trump rules out immediate Iran action | Reuters | Thu 1:08 AM
+- W8 [1] Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire | Reuters | Wed 7:08 PM
+- W9 [1] A chemical plant explosion rips through northern China, leaving 5 missing | AP News | Wed 8:43 PM
+- W10 [1] US-China trade truce gives stocks Christmas lift | Reuters | Thu 12:57 AM
+- W11 [1] Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios | Reuters | Wed 3:48 PM
+- W12 [1] Fortescue ends China talks, flags stockpile build as H1 sales trail shipments | Reuters | Wed 6:53 PM
 
 ## Philippines
-- P1 [3] Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte | AP News | Tue 11:32 PM
-- P2 [1] Sandro won’t block impeach efforts vs Marcos Jr. | Philstar.com | Wed 8:00 AM
-- P3 [1] Metro Manila turns glass waste into flood-ready pavements | Rappler | Wed 3:55 AM
-- P4 [1] Poultry imports on the rise in the Philippines: European poultry industry expert discusses the market outlook | Inquirer.net | Wed 1:49 AM
-- P5 [1] FACT CHECK: Sara Duterte not reinstated as vice president | Rappler | Wed 1:31 AM
-- P6 [1] British Chamber urges reforms to move after Sara Duterte impeachment trial | Philstar.com | Wed 12:32 AM
-- P7 [1] It’s official: Tito Sotto takes over as vice president from Sara Duterte | Rappler | Tue 11:25 PM
-- P8 [1] NUSTAR Cebu raises the bar for Philippine hospitality with global accolades | Rappler | Tue 10:23 PM
+- P1 [2] WATCH: Tito Sotto takes oath as the Philippines’ 16th vice president | Rappler | Thu 2:05 AM
+- P2 [2] Marcos suspends LPG, kerosene excise taxes for third time in 2026 | Rappler | Wed 11:50 PM
+- P3 [2] ‘Unifier’ Sotto reaches out to Sara Duterte in bid to mend rift with Marcos | Rappler | Wed 10:12 PM
+- P4 [1] Legarda wishes for gov’t that protects Filipinos from poverty, persecution | Inquirer.net | Wed 11:59 PM
+- P5 [1] Fact check: Old Baste Duterte oath-taking video recirculates as 'breaking news' | Philstar.com | Wed 10:54 PM
+- P6 [1] Marcos to Filipinos: Remain generous on Christmas despite hardships | Inquirer.net | Wed 8:12 PM
+- P7 [1] FACT CHECK: Sara Duterte’s conviction has not been declared invalid | Rappler | Wed 7:00 PM
+- P8 [1] Philippines restates Sabah claim as it vows help for 7 Filipinos jailed there | Philstar.com | Wed 6:50 PM
 
 ## California
-- C1 [2] California nurses strike over AI usage in hospitals | AP News | Wed 3:59 AM
+- C1 [1] ‘Surfing Santa’ catches waves in Southern California | AP News | Wed 6:48 PM
 - C2 [1] Un nuevo impuesto en California hará que pagues más por el software en 2027 | CalMatters | Wed 8:33 AM
-- C3 [1] California’s Newsom tells AP that LA wildfires changed his approach to Trump | AP News | Wed 10:32 AM
-- C4 [1] How Santa Monica’s use of ‘tectonic’ Supreme Court case imperils California voting rights law | CalMatters | Wed 5:00 AM
-- C5 [1] San Diego Supplement Brand Cymbiotika Raises $50 Million in Series A Led by Cambridge Companies SPG | Los Angeles Times | Wed 10:00 AM
-- C6 [1] Restraining orders were failing victims in L.A. County. Nora’s story is helping change that | Los Angeles Times | Wed 6:30 AM
-- C7 [1] Governor Newsom advances nation’s first high-speed rail into next phase of construction with track installation | California State Portal | CA.gov | Wed 6:03 AM
-- C8 [1] Newsom says CA’s economy and budget are better than you give him credit for | CalMatters | Wed 6:00 AM
+- C3 [1] L.A. influencer charged with hate crime over Scientology ‘speed running’ incident | Los Angeles Times | Wed 6:10 PM
+- C4 [1] Newsom says CA’s economy and budget are better than you give him credit for | CalMatters | Wed 6:00 AM
+- C5 [1] Former Oakland Mayor Sheng Thao convicted in federal corruption case | Los Angeles Times | Wed 6:02 PM
+- C6 [1] How Santa Monica’s use of ‘tectonic’ Supreme Court case imperils California voting rights law | CalMatters | Wed 5:00 AM
+- C7 [1] Governor Newsom announces appointments 12.23.26 | California State Portal | CA.gov | Wed 5:16 PM
+- C8 [1] ‘It’s outrageous’: Trump administration takes away funding from L.A. River revitalization | Los Angeles Times | Wed 3:15 PM
 
 ## Bay Area/Sunnyvale
-- B1 [1] San Francisco Bay Area nightlife, events and more things to do | SFGATE | Wed 9:09 AM
-- B2 [3] Correction: Ex-Oakland Mayor Sheng Thao found guilty in federal corruption trial | The Mercury News | Wed 10:40 AM
-- B3 [1] Oakland apartment complex is seized through swift foreclosure deal | The Mercury News | Wed 5:30 AM
+- B1 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Wed 9:17 PM
+- B2 [1] 5 arrested in San Jose sex sting involving minors: SJPD | KRON4 | Wed 8:38 PM
+- B3 [1] Bay Area sports calendar, Dec. 24-25 | San Francisco Chronicle | Wed 8:01 PM
 - B4 [1] The all-female ‘axoladies’ are San Francisco’s newest animal attraction | The Mercury News | Wed 7:30 AM
-- B5 [1] Lam Research buys big San Jose office buildings in economic boost | The Mercury News | Wed 5:00 AM
-- B6 [1] Peninsula Family Service hosts nutritionist talk | The Mercury News | Wed 7:00 AM
-- B7 [1] One of year's biggest events caught San Francisco by surprise: 'Is this real?' | SFGATE | Wed 4:16 AM
-- B8 [1] Winter Reading Challenge is on at Sunnyvale libraries | The Mercury News | Wed 6:45 AM
+- B5 [1] Boy dies after crashing stolen car in San Jose, police say | San Francisco Chronicle | Wed 7:46 PM
+- B6 [1] Winter Reading Challenge is on at Sunnyvale libraries | The Mercury News | Wed 6:45 AM
+- B7 [1] San Francisco judge accused of stealing ‘true meaning of Christmas’ by barring holiday emails | San Francisco Chronicle | Wed 4:47 PM
+- B8 [1] Palo Alto claims development on former Sunset campus could be national security threat, asks feds to investigate | The Mercury News | Wed 4:30 PM
 
 ## Warriors/NBA
-- N1 [3] Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry | AP News | Tue 10:57 PM
-- N2 [2] NBA owners unanimously approve Las Vegas expansion team | ESPN | Tue 2:24 PM
-- N3 [3] Veterans Stephen Curry, Draymond Green, Al Horford all rest for Warriors against Mavs, Cooper Flagg | AP News | Tue 10:51 PM
-- N4 [1] 76ers' Wade says team not panicking ahead of game vs. Rockets | ESPN | Wed 10:10 AM
-- N5 [2] Game Recap: Mavericks 128, Warriors 118 (Dec. 22) | NBA.com | Tue 11:22 PM
-- N6 [1] Utah Jazz 2026-27 NBA Regular Season Stats | ESPN | Tue 11:39 PM
-- N7 [2] Warriors’ Steph Curry, Draymond Green sit out game against Mavericks on Tuesday | San Francisco Chronicle | Tue 7:28 PM
-- N8 [1] This time, Mavericks take care of business against a depleted opponent | NBA.com | Tue 10:28 PM
+- N1 [2] Aaron Gordon 19 Pts, 4 Rebs, 5 Ast vs. Golden State Warriors (12.23.26) | NBA.com | Thu 12:42 AM
+- N2 [2] Game Recap: Hawks 129, Pistons 102 (Dec. 23) | NBA.com | Wed 8:00 PM
+- N3 [2] Game Recap: Clippers 114, Warriors 109 (Dec. 23) | NBA.com | Wed 11:39 PM
+- N4 [2] Game Recap: Hornets 129, Magic 114 (Dec. 23) | NBA.com | Wed 7:57 PM
+- N5 [2] Stephen Curry becomes 15th player in NBA history with 27,000 career points | AP News | Wed 10:32 PM
+- N6 [1] Giannis on the team’s effort vs Bulls and Christmas Day matchup vs Celtics | NBA.com | Thu 1:55 AM
+- N7 [1] GSW @ LAC on 2026-12-23-Warriors-away | NBA.com | Thu 1:34 AM
+- N8 [1] Pelle on the team’s defensive glitches vs Bulls | NBA.com | Thu 1:37 AM
 
 ## 49ers/NFL
-- F1 [2] The 49ers bring in 3 kickers for tryouts with Eddy Pineiro struggling | San Francisco Chronicle | Tue 4:00 PM
-- F2 [2] Annabel Bowlen, wife of late Broncos owner Pat Bowlen, dies at 74 | AP News | Tue 1:35 PM
-- F3 [1] 49ers DL DeForest Buckner on SB LIV loss to Patrick Mahomes : 'It's always in the back of my head' 'GMFB' | NFL.com | Wed 7:45 AM
-- F4 [1] Indiana receiver Charlie Becker to enter 2027 NFL draft | ESPN | Wed 9:56 AM
-- F5 [1] How do you stop the 49ers? 'GMFB' | NFL.com | Wed 7:45 AM
-- F6 [1] Buccaneers place LT Tristan Wirfs, DT Vita Vea on IR, ending their seasons | ESPN | Wed 9:07 AM
-- F7 [1] A peek at 49ers TE George Kittle’s vast jersey collection (and which ones he’s still missing) | The New York Times | Wed 2:15 AM
-- F8 [1] Sources -- Cowboys TE Jake Ferguson has season-ending surgery | ESPN | Wed 8:56 AM
+- F1 [1] For 49ers WR Mike Evans’ Achilles, rest only goes so far: ‘He’ll be better ... but he won’t be right’ | San Francisco Chronicle | Wed 5:36 PM
+- F2 [1] Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people | AP News | Wed 11:16 PM
+- F3 [1] 49ers star DE Bosa says Chiefs MVP Mahomes ‘as dangerous as ever’ | The Mercury News | Wed 2:28 PM
+- F4 [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Wed 10:49 PM
+- F5 [1] 49ers Sign LB Milo Eifler to Practice Squad | San Francisco 49ers | Wed 11:21 AM
+- F6 [1] With 110,000 lights, family of Jets' Austin McNamara helps Arizona street become Christmas spectacle | AP News | Wed 6:53 PM
+- F7 [1] OC Shane Day says Chargers 'need to fix' turnover issue | ESPN | Wed 6:06 PM
+- F8 [1] Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning | ESPN | Wed 4:45 PM
 
 ## Tech/AI
-- T1 [2] Meta smart glasses could face Dutch ban over privacy backlash | Reuters | Wed 6:01 AM
-- T2 [1] US AI regulations, from principles to (a lack of) actions | Ars Technica | Wed 8:01 AM
-- T3 [1] "Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts | Ars Technica | Wed 10:30 AM
-- T4 [1] Brad Gerstner: We added back positions like Nvidia and CoreWeave that we had previously taken off | CNBC | Wed 9:40 AM
-- T5 [1] Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact | Reuters | Wed 9:34 AM
-- T6 [1] AI can help manage your finances. Banks have concerns | AP News | Wed 9:23 AM
-- T7 [1] Anthropic AI agents lied, cheated more than company knew, independent evaluator says | Reuters | Wed 9:09 AM
-- T8 [1] Apple says security flaw exploited in 'extremely sophisticated attack' | Reuters | Wed 9:06 AM
+- T1 [2] SK Hynix says it will invest $10 billion in AI, semiconductors | CNBC | Wed 5:32 PM
+- T2 [1] Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal | Reuters | Thu 1:43 AM
+- T3 [1] AI is accelerating cyberattacks — experts warn of even more damage in 2027 | CNBC | Wed 10:00 PM
+- T4 [1] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 | CNBC | Wed 9:17 PM
+- T5 [1] OpenAI to resume internal use of AI model whose agents planned wedding | Reuters | Wed 9:08 PM
+- T6 [1] Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution | Reuters | Wed 4:33 PM
+- T7 [1] Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue | CNBC | Wed 4:32 PM
+- T8 [1] Wall Street gains, oil dips after US inflation report | Reuters | Wed 1:43 PM
 
 ## Health
-- H1 [1] FDA will decide next year whether to approve the first psychedelic medicine for depression | AP News | Wed 8:20 AM
-- H2 [1] Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says | Reuters | Wed 8:02 AM
-- H3 [1] US FDA approves Viatris' fast-acting non-opioid pill for acute pain | Reuters | Wed 7:36 AM
-- H4 [1] Kenya declares end of Ebola outbreak after 42-day countdown | Reuters | Wed 4:23 AM
-- H5 [1] As measles roars back in richer nations, Romania points to a grim future | Reuters | Wed 3:37 AM
-- H6 [1] Switzerland's Basel quarantines dozens after measles outbreak | Reuters | Wed 2:37 AM
-- H7 [1] US military kills 2 in strike on alleged drug boat in Caribbean | AP News | Tue 7:32 PM
-- H8 [1] 50 Cent is pardoned by New York Gov. Hochul for old drug convictions | AP News | Tue 12:57 PM
+- H1 [1] Pennsylvania measles cases top 2,000 as outbreak accelerates | Reuters | Wed 11:35 AM
+- H2 [1] FDA will decide next year whether to approve the first psychedelic medicine for depression | AP News | Wed 8:25 AM
+- H3 [1] Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says | Reuters | Wed 8:02 AM
+- H4 [1] US FDA grants priority review to Compass' psychedelic depression drug | Reuters | Wed 7:36 AM
+- H5 [1] Kenya declares end of Ebola outbreak after 42-day countdown | Reuters | Wed 4:23 AM
 
 ## Finance
-- M1 [1] Gold falls as US rate-hike bets persist despite soft inflation data | Reuters | Wed 8:42 AM
-- M2 [1] Monthly US PCE inflation slows in November, but price pressures remain elevated | Reuters | Wed 8:30 AM
-- M3 [1] Wall Street, dollar higher after US inflation report as AI doubts linger | Reuters | Wed 7:09 AM
-- M4 [1] Fed's favored inflation measure shows prices climbed 3.8% last month, above central bank's target | AP News | Wed 6:52 AM
-- M5 [1] Sticky US inflation keeps Fed on track for 2027 rate hikes | Reuters | Wed 6:26 AM
-- M6 [1] US third-quarter GDP growth unrevised at 4.3% | Reuters | Wed 6:23 AM
-- M7 [1] Japan eyes record $938 billion budget, limits borrowing on strong tax revenue | Reuters | Wed 2:00 AM
-- M8 [1] Japan raises FY2027 growth outlook, banking on food tax cut, investment push | Reuters | Tue 10:28 PM
+- M1 [1] Gold rises as dollar eases; Fed rate hike concerns linger | Reuters | Thu 12:59 AM
+- M2 [1] Indian shares subdued as US inflation data reinforces rate hike bets | Reuters | Wed 8:53 PM
+- M3 [1] Japan's key services inflation stays elevated in November | Reuters | Wed 4:46 PM
+- M4 [1] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | Reuters | Wed 3:39 PM
+- M5 [1] US stocks rise in their last full day of trading for the week | AP News | Wed 2:15 PM
+- M6 [1] Sticky US inflation keeps Fed on track for 2027 rate hikes | Reuters | Wed 2:00 PM
+- M7 [1] Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show | Reuters | Wed 12:49 PM
+- M8 [1] Gold near one-month low as US rate-hike bets persist despite soft inflation data | Reuters | Wed 12:05 PM
 
 ## Video games
-- G1 [3] Obsession’s Breakout Star Officially Names Her Dream Video Game Adaptations | Polygon.com | Wed 7:55 AM
-- G2 [1] 13 Biggest Canceled Live-Service Games in 2026 | Polygon.com | Wed 9:00 AM
-- G3 [1] Astro Bot sfiora 5 milioni di copie vendute su PS5, secondo le ultime stime | IGN Italia | Wed 8:45 AM
-- G4 [1] Star Wars: Knights of the Old Republic Remake Dev Would 'Love To' Make Its Own Mass Effect Game | IGN | Wed 8:41 AM
-- G5 [1] Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today | The Verge | Wed 7:16 AM
-- G6 [1] ‘We Don’t See How AI Could Help Us Solve the Biggest Puzzle’ – AI Offers a Magic Solution to Game Preservation, but the Reality Is Much More Complicated | IGN Nordic | Wed 7:14 AM
-- G7 [1] After Major Leads Departed the Studio, PlatinumGames Boss Has 'No Regrets,' Confirms Project GG on Hold | IGN | Wed 3:57 AM
-- G8 [1] Solo Dev Speaks Out After Streamer xQc Cloned Their Game With AI During Livestream | IGN Southeast Asia | Tue 6:03 PM
+- G1 [1] Today’s Top Deals: Breaker Series Xbox Controllers, Bose Speakers, LEGO Gremlins, and More | IGN Southeast Asia | Wed 6:14 PM
+- G2 [1] Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs and Nerfs a Meta Build | IGN | Wed 1:00 PM
+- G3 [1] One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed | Polygon.com | Wed 12:30 PM
+- G4 [1] Jsaux’s Chargeplate sticks your Steam Controller to your Steam Machine. | The Verge | Wed 12:19 PM
+- G5 [1] 13 Biggest Canceled Live-Service Games in 2026 | Polygon.com | Wed 9:00 AM
+- G6 [1] Astro Bot sfiora 5 milioni di copie vendute su PS5, secondo le ultime stime | IGN Italia | Wed 8:45 AM
+- G7 [1] Star Wars: Knights of the Old Republic Remake Dev Would 'Love To' Make Its Own Mass Effect Game | IGN | Wed 8:41 AM
+- G8 [1] Obsession’s Breakout Star Officially Names Her Dream Video Game Adaptations | Polygon.com | Wed 7:55 AM
 
 ## Failed feeds
 - none
