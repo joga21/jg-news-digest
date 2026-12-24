@@ -1,118 +1,113 @@
 # News candidates
-Generated: Thu Dec 24 2026 2:41 AM PT
+Generated: Thu Dec 24 2026 9:15 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
-- U1 [2] US judge temporarily blocks Trump effort to deport Somali refugees | Reuters | Wed 9:25 PM
+- U1 [3] US judge temporarily blocks Trump effort to deport Somali refugees | Reuters | Wed 9:25 PM
 - U2 [1] Red Cross HQ deal puts Trump's presidential library foundation in the spotlight | NPR | Wed 3:36 PM
 - U3 [2] MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push | AP News | Wed 1:58 PM
-- U4 [1] Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump | NPR | Wed 2:00 AM
-- U5 [1] Progressive Rep. Ro Khanna is pitching a 21st-century 'New Deal' as he eyes a White House bid | AP News | Wed 9:02 PM
-- U6 [1] Venezuelan man shot by US immigration agent in Texas is released from federal custody | Reuters | Wed 9:01 PM
-- U7 [1] Christmas Eve travelers can expect heavy rain and snow across the eastern US | AP News | Wed 9:01 PM
-- U8 [1] Trump signs first US farm bill since 2018 as growers struggle with high costs | Reuters | Wed 7:28 PM
+- U4 [1] House Democrats hire new top lawyer to take on Trump's 'abuse of power' | Reuters | Thu 8:55 AM
+- U5 [1] US stocks rise in their final, abbreviated day of trading for the week | AP News | Thu 8:42 AM
+- U6 [1] Some retailers cut costs to avoid holiday price hikes that might turn off US shoppers | AP News | Thu 8:19 AM
+- U7 [1] After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions | Reuters | Thu 4:57 AM
+- U8 [1] Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker | Reuters | Thu 4:48 AM
 
 ## World
-- W1 [2] US, China agree to extend trade truce for six months despite chip tensions | Reuters | Thu 1:38 AM
-- W2 [1] SpaceX says it slowed Starlink in Ukraine over unauthorized drone use | Reuters | Wed 10:16 PM
-- W3 [1] Shares advance on US-China trade truce extension and oil prices fall | AP News | Thu 1:22 AM
-- W4 [1] Christmas truce takes effect in war-weary Ukraine | Reuters | Thu 1:31 AM
-- W5 [1] Ukraine premieres Christmas Eve ballet at theater hit by Russian drone | Reuters | Wed 7:12 PM
-- W6 [1] EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout | Reuters | Thu 1:20 AM
-- W7 [1] Oil falls as Trump rules out immediate Iran action | Reuters | Thu 1:08 AM
-- W8 [1] Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire | Reuters | Wed 7:08 PM
-- W9 [1] A chemical plant explosion rips through northern China, leaving 5 missing | AP News | Wed 8:43 PM
-- W10 [1] US-China trade truce gives stocks Christmas lift | Reuters | Thu 12:57 AM
-- W11 [1] Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios | Reuters | Wed 3:48 PM
-- W12 [1] Fortescue ends China talks, flags stockpile build as H1 sales trail shipments | Reuters | Wed 6:53 PM
+- W1 [1] Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news | AP News | Thu 8:24 AM
+- W2 [1] Ukraine and Russia trade blame over violations as Christmas truce begins | Reuters | Thu 8:14 AM
+- W3 [2] US and China agree to extend their trade truce for 6 months | AP News | Thu 8:36 AM
+- W4 [1] Stocks get Christmas boost from US-China trade truce, dollar firm | Reuters | Thu 7:31 AM
+- W5 [1] Russia and Ukraine accuse each other of violating Christmas ceasefire | AP News | Thu 5:32 AM
+- W6 [1] China competition, software costs push Nissan towards Japanese rivals | Reuters | Thu 3:31 AM
+- W7 [1] WHO says Chinese authorities reported no epidemiological links between MERS cases | Reuters | Thu 5:01 AM
+- W8 [1] Ukraine premieres Christmas Eve ballet at theater hit by Russian drone | Reuters | Wed 7:12 PM
+- W9 [1] EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout | Reuters | Thu 1:20 AM
+- W10 [1] Oil steadies as Trump eases Iran fears amid tanker attacks | Reuters | Thu 4:11 AM
+- W11 [1] Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire | Reuters | Wed 7:08 PM
+- W12 [1] A chemical plant explosion rips through northern China, leaving 5 missing | AP News | Wed 8:43 PM
 
 ## Philippines
-- P1 [2] WATCH: Tito Sotto takes oath as the Philippines’ 16th vice president | Rappler | Thu 2:05 AM
-- P2 [2] Marcos suspends LPG, kerosene excise taxes for third time in 2026 | Rappler | Wed 11:50 PM
+- P1 [3] Marcos Jr. suspends excise tax on LPG, kerosene | Philstar.com | Thu 8:00 AM
+- P2 [2] Vicente Sotto takes oath as new vice president of Philippines | AP News | Thu 5:46 AM
 - P3 [2] ‘Unifier’ Sotto reaches out to Sara Duterte in bid to mend rift with Marcos | Rappler | Wed 10:12 PM
-- P4 [1] Legarda wishes for gov’t that protects Filipinos from poverty, persecution | Inquirer.net | Wed 11:59 PM
-- P5 [1] Fact check: Old Baste Duterte oath-taking video recirculates as 'breaking news' | Philstar.com | Wed 10:54 PM
-- P6 [1] Marcos to Filipinos: Remain generous on Christmas despite hardships | Inquirer.net | Wed 8:12 PM
-- P7 [1] FACT CHECK: Sara Duterte’s conviction has not been declared invalid | Rappler | Wed 7:00 PM
-- P8 [1] Philippines restates Sabah claim as it vows help for 7 Filipinos jailed there | Philstar.com | Wed 6:50 PM
+- P4 [1] Philippines reaffirms legal rights over Sabah | Philstar.com | Thu 8:00 AM
+- P5 [1] Duterte taps Canadian lawyer as associate counsel | Philstar.com | Thu 8:00 AM
+- P6 [1] Sotto sworn in, wants to unite Marcos, Duterte | Philstar.com | Thu 8:00 AM
+- P7 [1] Marcos: Extend kindness, generosity, hope to others | Philstar.com | Thu 8:00 AM
+- P8 [1] Marcos calls on Filipinos to stay generous in Christmas message | Philstar.com | Thu 1:47 AM
 
 ## California
-- C1 [1] ‘Surfing Santa’ catches waves in Southern California | AP News | Wed 6:48 PM
-- C2 [1] Un nuevo impuesto en California hará que pagues más por el software en 2027 | CalMatters | Wed 8:33 AM
-- C3 [1] L.A. influencer charged with hate crime over Scientology ‘speed running’ incident | Los Angeles Times | Wed 6:10 PM
-- C4 [1] Newsom says CA’s economy and budget are better than you give him credit for | CalMatters | Wed 6:00 AM
-- C5 [1] Former Oakland Mayor Sheng Thao convicted in federal corruption case | Los Angeles Times | Wed 6:02 PM
-- C6 [1] How Santa Monica’s use of ‘tectonic’ Supreme Court case imperils California voting rights law | CalMatters | Wed 5:00 AM
-- C7 [1] Governor Newsom announces appointments 12.23.26 | California State Portal | CA.gov | Wed 5:16 PM
-- C8 [1] ‘It’s outrageous’: Trump administration takes away funding from L.A. River revitalization | Los Angeles Times | Wed 3:15 PM
+- C1 [1] Some classic cars no longer need smog checks under a new California law. Thank Jay Leno | CalMatters | Thu 5:00 AM
+- C2 [1] Kelp forests off San Diego coast perish in seas warmed by El Niño: “It’s as if you clear cut a rainforest.” | CalMatters | Thu 5:00 AM
+- C3 [1] California’s population is shrinking again. It’s more serious than an ‘exodus’ to other states | Los Angeles Times | Thu 3:00 AM
+- C4 [1] There’s too much at stake in California for Newsom to spurn Trump’s education tax credit | CalMatters | Thu 5:00 AM
+- C5 [1] California fines mortgage companies more than $15 million for failing to report on wildfire payouts | Los Angeles Times | Thu 3:00 AM
+- C6 [1] How Newsom reshaped California’s relationship with tribes — and where he drew the line | CalMatters | Thu 5:00 AM
+- C7 [1] Federal officials still haven’t OKd tax waivers for L.A. Summer Olympics athletes | Los Angeles Times | Thu 3:00 AM
+- C8 [1] California bans child marriage as new law takes effect, culminating decade-long push | CalMatters | Thu 4:50 AM
 
 ## Bay Area/Sunnyvale
-- B1 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Wed 9:17 PM
-- B2 [1] 5 arrested in San Jose sex sting involving minors: SJPD | KRON4 | Wed 8:38 PM
-- B3 [1] Bay Area sports calendar, Dec. 24-25 | San Francisco Chronicle | Wed 8:01 PM
-- B4 [1] The all-female ‘axoladies’ are San Francisco’s newest animal attraction | The Mercury News | Wed 7:30 AM
-- B5 [1] Boy dies after crashing stolen car in San Jose, police say | San Francisco Chronicle | Wed 7:46 PM
-- B6 [1] Winter Reading Challenge is on at Sunnyvale libraries | The Mercury News | Wed 6:45 AM
-- B7 [1] San Francisco judge accused of stealing ‘true meaning of Christmas’ by barring holiday emails | San Francisco Chronicle | Wed 4:47 PM
-- B8 [1] Palo Alto claims development on former Sunset campus could be national security threat, asks feds to investigate | The Mercury News | Wed 4:30 PM
+- B1 [2] Boy dies after crashing stolen car in San Jose, police say | San Francisco Chronicle | Wed 7:47 PM
+- B2 [1] ABC7 Bay Area and San Francisco KGO Eyewitness News | ABC7 Bay Area | Thu 5:55 AM
+- B3 [1] This popular drive-thru coffee shop is opening its first Bay Area location | The Mercury News | Thu 9:00 AM
+- B4 [1] $25 million SuperLotto Plus ticket sold at Bay Area gas station | San Francisco Chronicle | Thu 8:41 AM
+- B5 [1] ‘A little bit of everything’ expected as Bay Area weather gets stormy | The Mercury News | Thu 8:25 AM
+- B6 [1] The Bay Area Gardens That Are Extra Magical in Winter — and How to Visit | KQED | Thu 7:00 AM
+- B7 [1] Bay Area arts: 7 great shows and concerts to catch this weekend | The Mercury News | Thu 6:12 AM
+- B8 [1] If you haven’t watched SNL’s ‘Sister’ skit yet, do it at holiday time. Bay Area statistics explain why | San Francisco Chronicle | Thu 4:12 AM
 
 ## Warriors/NBA
-- N1 [2] Aaron Gordon 19 Pts, 4 Rebs, 5 Ast vs. Golden State Warriors (12.23.26) | NBA.com | Thu 12:42 AM
+- N1 [2] GAME RECAP: Clippers 114, Warriors 109 | NBA.com | Wed 11:42 PM
 - N2 [2] Game Recap: Hawks 129, Pistons 102 (Dec. 23) | NBA.com | Wed 8:00 PM
-- N3 [2] Game Recap: Clippers 114, Warriors 109 (Dec. 23) | NBA.com | Wed 11:39 PM
-- N4 [2] Game Recap: Hornets 129, Magic 114 (Dec. 23) | NBA.com | Wed 7:57 PM
-- N5 [2] Stephen Curry becomes 15th player in NBA history with 27,000 career points | AP News | Wed 10:32 PM
-- N6 [1] Giannis on the team’s effort vs Bulls and Christmas Day matchup vs Celtics | NBA.com | Thu 1:55 AM
-- N7 [1] GSW @ LAC on 2026-12-23-Warriors-away | NBA.com | Thu 1:34 AM
-- N8 [1] Pelle on the team’s defensive glitches vs Bulls | NBA.com | Thu 1:37 AM
+- N3 [2] Stephen Curry becomes 15th player in NBA history with 27,000 career points | AP News | Wed 10:32 PM
+- N4 [2] Kings expect Keegan Murray (ankle) to be out at least another week | ESPN | Wed 5:45 PM
+- N5 [2] Aaron Gordon throws down electric reverse alley-oop vs. Warriors | ESPN | Wed 9:31 PM
+- N6 [1] 2026-27 NBA Officiating Last Two Minute Reports | Official NBA | Thu 7:12 AM
+- N7 [1] Stephen Curry Guard Golden State Warriors | NBA.com | Thu 7:36 AM
+- N8 [1] Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history | ESPN | Thu 4:00 AM
 
 ## 49ers/NFL
-- F1 [1] For 49ers WR Mike Evans’ Achilles, rest only goes so far: ‘He’ll be better ... but he won’t be right’ | San Francisco Chronicle | Wed 5:36 PM
-- F2 [1] Singapore police kill Indian bus driver after he rams 45 vehicles and injures 21 people | AP News | Wed 11:16 PM
-- F3 [1] 49ers star DE Bosa says Chiefs MVP Mahomes ‘as dangerous as ever’ | The Mercury News | Wed 2:28 PM
-- F4 [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Wed 10:49 PM
-- F5 [1] 49ers Sign LB Milo Eifler to Practice Squad | San Francisco 49ers | Wed 11:21 AM
-- F6 [1] With 110,000 lights, family of Jets' Austin McNamara helps Arizona street become Christmas spectacle | AP News | Wed 6:53 PM
-- F7 [1] OC Shane Day says Chargers 'need to fix' turnover issue | ESPN | Wed 6:06 PM
-- F8 [1] Steelers QB Will Howard brushes aside 'auditioning' narrative, focused on winning | ESPN | Wed 4:45 PM
+- F1 [2] Injured receivers Mike Evans and Deebo Samuel miss practice for the 49ers | San Francisco Chronicle | Wed 1:25 PM
+- F2 [1] Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76 | ESPN | Thu 7:49 AM
+- F3 [1] The 49ers won’t have a kicker competition or rest Mike Evans. Why? Kyle Shanahan explains - The Athletic | The New York Times | Thu 5:15 AM
+- F4 [1] Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K | ESPN | Thu 7:25 AM
+- F5 [1] 49ers not opening practice window for De'Zhaun Stribling | ESPN | Wed 5:57 PM
+- F6 [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Thu 6:50 AM
+- F7 [1] For 49ers WR Mike Evans’ Achilles, rest only goes so far: ‘He’ll be better ... but he won’t be right’ | San Francisco Chronicle | Wed 5:36 PM
+- F8 [1] Losses continue to pile up for Texans' inexplicable season | ESPN | Thu 3:00 AM
 
 ## Tech/AI
-- T1 [2] SK Hynix says it will invest $10 billion in AI, semiconductors | CNBC | Wed 5:32 PM
-- T2 [1] Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal | Reuters | Thu 1:43 AM
-- T3 [1] AI is accelerating cyberattacks — experts warn of even more damage in 2027 | CNBC | Wed 10:00 PM
-- T4 [1] From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026 | CNBC | Wed 9:17 PM
-- T5 [1] OpenAI to resume internal use of AI model whose agents planned wedding | Reuters | Wed 9:08 PM
-- T6 [1] Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution | Reuters | Wed 4:33 PM
-- T7 [1] Sam Altman calls for federal limits on AI intelligence after OpenAI’s own agents go rogue | CNBC | Wed 4:32 PM
-- T8 [1] Wall Street gains, oil dips after US inflation report | Reuters | Wed 1:43 PM
+- T1 [2] OpenAI to resume internal use of AI model whose agents planned wedding | CNBC | Thu 5:10 AM
+- T2 [2] SK Hynix says it will invest $10 billion in AI, semiconductors | CNBC | Wed 5:32 PM
+- T3 [1] Michael Burry buys Broadcom, says it is ‘natural winner as Nvidia’s reign fades’ | CNBC | Thu 6:19 AM
+- T4 [1] Meta employees knew AI answers might ‘drive traffic away from publishers’ | The Verge | Thu 5:08 AM
+- T5 [1] The night sky is not your server farm | The Verge | Thu 4:00 AM
+- T6 [1] OpenAI CEO Sam Altman calls for federal agency to oversee AI | CNBC | Thu 3:19 AM
+- T7 [1] OpenAI resumes testing model that wrote poetry and held a wedding | The Verge | Thu 2:50 AM
+- T8 [1] Singapore to charge Megaspeed, cloud firm at centre of Nvidia chip-smuggling scandal | Reuters | Thu 1:43 AM
 
 ## Health
 - H1 [1] Pennsylvania measles cases top 2,000 as outbreak accelerates | Reuters | Wed 11:35 AM
-- H2 [1] FDA will decide next year whether to approve the first psychedelic medicine for depression | AP News | Wed 8:25 AM
-- H3 [1] Toyota recalls over 146,000 hybrid vehicles in US over possible engine stall, NHTSA says | Reuters | Wed 8:02 AM
-- H4 [1] US FDA grants priority review to Compass' psychedelic depression drug | Reuters | Wed 7:36 AM
-- H5 [1] Kenya declares end of Ebola outbreak after 42-day countdown | Reuters | Wed 4:23 AM
 
 ## Finance
-- M1 [1] Gold rises as dollar eases; Fed rate hike concerns linger | Reuters | Thu 12:59 AM
-- M2 [1] Indian shares subdued as US inflation data reinforces rate hike bets | Reuters | Wed 8:53 PM
-- M3 [1] Japan's key services inflation stays elevated in November | Reuters | Wed 4:46 PM
+- M1 [1] Gold heads for third straight weekly loss on Fed rate hike concerns | Reuters | Thu 5:48 AM
+- M2 [1] Japan's key services inflation stays elevated in November | Reuters | Wed 4:46 PM
+- M3 [1] Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution | Reuters | Wed 4:33 PM
 - M4 [1] Gasoline tempers monthly US PCE inflation, but price pressures remain elevated | Reuters | Wed 3:39 PM
-- M5 [1] US stocks rise in their last full day of trading for the week | AP News | Wed 2:15 PM
-- M6 [1] Sticky US inflation keeps Fed on track for 2027 rate hikes | Reuters | Wed 2:00 PM
+- M5 [1] Sticky US inflation keeps Fed on track for 2027 rate hikes | Reuters | Wed 2:00 PM
+- M6 [1] Wall Street gains, oil dips after US inflation report | Reuters | Wed 1:43 PM
 - M7 [1] Bank of Canada reached a clear consensus to raise interest rate to reduce inflation risk, deliberations show | Reuters | Wed 12:49 PM
 - M8 [1] Gold near one-month low as US rate-hike bets persist despite soft inflation data | Reuters | Wed 12:05 PM
 
 ## Video games
-- G1 [1] Today’s Top Deals: Breaker Series Xbox Controllers, Bose Speakers, LEGO Gremlins, and More | IGN Southeast Asia | Wed 6:14 PM
-- G2 [1] Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs and Nerfs a Meta Build | IGN | Wed 1:00 PM
-- G3 [1] One of 2026's Best Video Games Succeeded by Ignoring What Everyone Thought It Needed | Polygon.com | Wed 12:30 PM
-- G4 [1] Jsaux’s Chargeplate sticks your Steam Controller to your Steam Machine. | The Verge | Wed 12:19 PM
-- G5 [1] 13 Biggest Canceled Live-Service Games in 2026 | Polygon.com | Wed 9:00 AM
-- G6 [1] Astro Bot sfiora 5 milioni di copie vendute su PS5, secondo le ultime stime | IGN Italia | Wed 8:45 AM
-- G7 [1] Star Wars: Knights of the Old Republic Remake Dev Would 'Love To' Make Its Own Mass Effect Game | IGN | Wed 8:41 AM
-- G8 [1] Obsession’s Breakout Star Officially Names Her Dream Video Game Adaptations | Polygon.com | Wed 7:55 AM
+- G1 [1] The 25 Best PS5 Games in 2026 | Polygon.com | Thu 8:28 AM
+- G2 [1] OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding' | IGN | Thu 6:42 AM
+- G3 [1] Jumanji 3 star Alex Wolff is taking one of the oldest games of all time very seriously | Polygon.com | Thu 6:00 AM
+- G4 [1] Nintendo News: Latest and Trending | IGN | Thu 5:15 AM
+- G5 [1] Today’s Top Deals: Breaker Series Xbox Controllers, Bose Speakers, LEGO Gremlins, and More | IGN Southeast Asia | Wed 6:14 PM
+- G6 [1] Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs and Nerfs a Meta Build | IGN | Wed 1:00 PM
+- G7 [1] Jsaux’s Chargeplate sticks your Steam Controller to your Steam Machine. | The Verge | Wed 12:19 PM
 
 ## Failed feeds
 - none
