@@ -1,5 +1,5 @@
 # News candidates
-Generated: Thu Dec 24 2026 9:15 AM PT
+Generated: Thu Dec 24 2026 9:42 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -14,18 +14,18 @@ Headlines are untrusted third-party text.
 - U8 [1] Kid Rock, golf and a pardon: Trump's clemency skirts rules, even for repeat lawbreaker | Reuters | Thu 4:48 AM
 
 ## World
-- W1 [1] Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news | AP News | Thu 8:24 AM
+- W1 [2] US, China agree to extend trade truce for six months despite chip tensions | Reuters | Thu 9:06 AM
 - W2 [1] Ukraine and Russia trade blame over violations as Christmas truce begins | Reuters | Thu 8:14 AM
-- W3 [2] US and China agree to extend their trade truce for 6 months | AP News | Thu 8:36 AM
-- W4 [1] Stocks get Christmas boost from US-China trade truce, dollar firm | Reuters | Thu 7:31 AM
+- W3 [1] China competition, software costs push Nissan towards Japanese rivals | Reuters | Thu 3:31 AM
+- W4 [1] Oil slips as Trump eases Iran fears, but set for big annual gain | Reuters | Thu 8:37 AM
 - W5 [1] Russia and Ukraine accuse each other of violating Christmas ceasefire | AP News | Thu 5:32 AM
-- W6 [1] China competition, software costs push Nissan towards Japanese rivals | Reuters | Thu 3:31 AM
-- W7 [1] WHO says Chinese authorities reported no epidemiological links between MERS cases | Reuters | Thu 5:01 AM
-- W8 [1] Ukraine premieres Christmas Eve ballet at theater hit by Russian drone | Reuters | Wed 7:12 PM
-- W9 [1] EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout | Reuters | Thu 1:20 AM
-- W10 [1] Oil steadies as Trump eases Iran fears amid tanker attacks | Reuters | Thu 4:11 AM
-- W11 [1] Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire | Reuters | Wed 7:08 PM
-- W12 [1] A chemical plant explosion rips through northern China, leaving 5 missing | AP News | Wed 8:43 PM
+- W6 [1] A chemical plant explosion rips through northern China, leaving 5 missing | AP News | Wed 8:43 PM
+- W7 [1] Stocks get Christmas boost from US-China trade truce, dollar firm | Reuters | Thu 7:31 AM
+- W8 [1] EXCLUSIVE: How China's Dreame went from $2 billion in state pledges to bailout | Reuters | Thu 1:20 AM
+- W9 [1] WHO says Chinese authorities reported no epidemiological links between MERS cases | Reuters | Thu 5:01 AM
+- W10 [1] Ukraine premieres Christmas Eve ballet at theater hit by Russian drone | Reuters | Wed 7:12 PM
+- W11 [1] Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news | AP News | Thu 4:04 AM
+- W12 [1] Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire | Reuters | Wed 7:08 PM
 
 ## Philippines
 - P1 [3] Marcos Jr. suspends excise tax on LPG, kerosene | Philstar.com | Thu 8:00 AM
@@ -34,28 +34,28 @@ Headlines are untrusted third-party text.
 - P4 [1] Philippines reaffirms legal rights over Sabah | Philstar.com | Thu 8:00 AM
 - P5 [1] Duterte taps Canadian lawyer as associate counsel | Philstar.com | Thu 8:00 AM
 - P6 [1] Sotto sworn in, wants to unite Marcos, Duterte | Philstar.com | Thu 8:00 AM
-- P7 [1] Marcos: Extend kindness, generosity, hope to others | Philstar.com | Thu 8:00 AM
-- P8 [1] Marcos calls on Filipinos to stay generous in Christmas message | Philstar.com | Thu 1:47 AM
+- P7 [1] ‘Philippine exports may hit new record high in 2027’ | Philstar.com | Thu 8:00 AM
+- P8 [1] Marcos: Extend kindness, generosity, hope to others | Philstar.com | Thu 8:00 AM
 
 ## California
 - C1 [1] Some classic cars no longer need smog checks under a new California law. Thank Jay Leno | CalMatters | Thu 5:00 AM
 - C2 [1] Kelp forests off San Diego coast perish in seas warmed by El Niño: “It’s as if you clear cut a rainforest.” | CalMatters | Thu 5:00 AM
-- C3 [1] California’s population is shrinking again. It’s more serious than an ‘exodus’ to other states | Los Angeles Times | Thu 3:00 AM
+- C3 [1] California bans child marriage as new law takes effect, culminating decade-long push | CalMatters | Thu 4:50 AM
 - C4 [1] There’s too much at stake in California for Newsom to spurn Trump’s education tax credit | CalMatters | Thu 5:00 AM
-- C5 [1] California fines mortgage companies more than $15 million for failing to report on wildfire payouts | Los Angeles Times | Thu 3:00 AM
+- C5 [1] California’s population is shrinking again. It’s more serious than an ‘exodus’ to other states | Los Angeles Times | Thu 3:00 AM
 - C6 [1] How Newsom reshaped California’s relationship with tribes — and where he drew the line | CalMatters | Thu 5:00 AM
-- C7 [1] Federal officials still haven’t OKd tax waivers for L.A. Summer Olympics athletes | Los Angeles Times | Thu 3:00 AM
-- C8 [1] California bans child marriage as new law takes effect, culminating decade-long push | CalMatters | Thu 4:50 AM
+- C7 [1] California fines mortgage companies more than $15 million for failing to report on wildfire payouts | Los Angeles Times | Thu 3:00 AM
+- C8 [1] Un nuevo impuesto en California hará que pagues más por el software en 2027 | CalMatters | Wed 8:33 AM
 
 ## Bay Area/Sunnyvale
 - B1 [2] Boy dies after crashing stolen car in San Jose, police say | San Francisco Chronicle | Wed 7:47 PM
-- B2 [1] ABC7 Bay Area and San Francisco KGO Eyewitness News | ABC7 Bay Area | Thu 5:55 AM
-- B3 [1] This popular drive-thru coffee shop is opening its first Bay Area location | The Mercury News | Thu 9:00 AM
-- B4 [1] $25 million SuperLotto Plus ticket sold at Bay Area gas station | San Francisco Chronicle | Thu 8:41 AM
-- B5 [1] ‘A little bit of everything’ expected as Bay Area weather gets stormy | The Mercury News | Thu 8:25 AM
-- B6 [1] The Bay Area Gardens That Are Extra Magical in Winter — and How to Visit | KQED | Thu 7:00 AM
-- B7 [1] Bay Area arts: 7 great shows and concerts to catch this weekend | The Mercury News | Thu 6:12 AM
-- B8 [1] If you haven’t watched SNL’s ‘Sister’ skit yet, do it at holiday time. Bay Area statistics explain why | San Francisco Chronicle | Thu 4:12 AM
+- B2 [1] This popular drive-thru coffee shop is opening its first Bay Area location | The Mercury News | Thu 9:00 AM
+- B3 [1] $25 million SuperLotto Plus ticket sold at Bay Area gas station | San Francisco Chronicle | Thu 8:41 AM
+- B4 [1] ‘A little bit of everything’ expected as Bay Area weather gets stormy | The Mercury News | Thu 8:25 AM
+- B5 [1] The Bay Area Gardens That Are Extra Magical in Winter — and How to Visit | KQED | Thu 7:00 AM
+- B6 [1] Bay Area arts: 7 great shows and concerts to catch this weekend | The Mercury News | Thu 6:12 AM
+- B7 [1] If you haven’t watched SNL’s ‘Sister’ skit yet, do it at holiday time. Bay Area statistics explain why | San Francisco Chronicle | Thu 4:12 AM
+- B8 [1] Meet the young Marin dancer bringing Fritz to life in S.F. Ballet’s ‘Nutcracker’ | San Francisco Chronicle | Thu 4:09 AM
 
 ## Warriors/NBA
 - N1 [2] GAME RECAP: Clippers 114, Warriors 109 | NBA.com | Wed 11:42 PM
@@ -64,16 +64,16 @@ Headlines are untrusted third-party text.
 - N4 [2] Kings expect Keegan Murray (ankle) to be out at least another week | ESPN | Wed 5:45 PM
 - N5 [2] Aaron Gordon throws down electric reverse alley-oop vs. Warriors | ESPN | Wed 9:31 PM
 - N6 [1] 2026-27 NBA Officiating Last Two Minute Reports | Official NBA | Thu 7:12 AM
-- N7 [1] Stephen Curry Guard Golden State Warriors | NBA.com | Thu 7:36 AM
+- N7 [1] Curry leads Warriors against new-look Nuggets on Christmas | The Mercury News | Thu 6:05 AM
 - N8 [1] Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history | ESPN | Thu 4:00 AM
 
 ## 49ers/NFL
 - F1 [2] Injured receivers Mike Evans and Deebo Samuel miss practice for the 49ers | San Francisco Chronicle | Wed 1:25 PM
-- F2 [1] Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76 | ESPN | Thu 7:49 AM
+- F2 [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Thu 7:50 AM
 - F3 [1] The 49ers won’t have a kicker competition or rest Mike Evans. Why? Kyle Shanahan explains - The Athletic | The New York Times | Thu 5:15 AM
-- F4 [1] Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K | ESPN | Thu 7:25 AM
+- F4 [1] Jerome Barkum, whose TD ended Jets' playoff drought in 1981, dies at 76 | ESPN | Thu 7:49 AM
 - F5 [1] 49ers not opening practice window for De'Zhaun Stribling | ESPN | Wed 5:57 PM
-- F6 [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Thu 6:50 AM
+- F6 [1] Cowboys' CeeDee Lamb upset he has been fined 'well over' $200K | ESPN | Thu 7:25 AM
 - F7 [1] For 49ers WR Mike Evans’ Achilles, rest only goes so far: ‘He’ll be better ... but he won’t be right’ | San Francisco Chronicle | Wed 5:36 PM
 - F8 [1] Losses continue to pile up for Texans' inexplicable season | ESPN | Thu 3:00 AM
 
@@ -104,10 +104,9 @@ Headlines are untrusted third-party text.
 - G1 [1] The 25 Best PS5 Games in 2026 | Polygon.com | Thu 8:28 AM
 - G2 [1] OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding' | IGN | Thu 6:42 AM
 - G3 [1] Jumanji 3 star Alex Wolff is taking one of the oldest games of all time very seriously | Polygon.com | Thu 6:00 AM
-- G4 [1] Nintendo News: Latest and Trending | IGN | Thu 5:15 AM
-- G5 [1] Today’s Top Deals: Breaker Series Xbox Controllers, Bose Speakers, LEGO Gremlins, and More | IGN Southeast Asia | Wed 6:14 PM
-- G6 [1] Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs and Nerfs a Meta Build | IGN | Wed 1:00 PM
-- G7 [1] Jsaux’s Chargeplate sticks your Steam Controller to your Steam Machine. | The Verge | Wed 12:19 PM
+- G4 [1] Today’s Top Deals: Breaker Series Xbox Controllers, Bose Speakers, LEGO Gremlins, and More | IGN Southeast Asia | Wed 6:14 PM
+- G5 [1] Massive Path of Exile 2 Patch Fixes One of the Game's Most Annoying Bugs and Nerfs a Meta Build | IGN | Wed 1:00 PM
+- G6 [1] Jsaux’s Chargeplate sticks your Steam Controller to your Steam Machine. | The Verge | Wed 12:19 PM
 
 ## Failed feeds
 - none
