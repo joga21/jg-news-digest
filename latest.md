@@ -1,5 +1,5 @@
 # News candidates
-Generated: Fri Dec 25 2026 9:44 AM PT
+Generated: Fri Dec 25 2026 10:38 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -15,13 +15,13 @@ Headlines are untrusted third-party text.
 
 ## World
 - W1 [2] Finland says object it shot down was likely to have been a Russian cruise missile | Reuters | Fri 8:05 AM
-- W2 [1] Taiwan condemns China maritime drills, urges ships to disregard orders | Reuters | Thu 6:17 PM
-- W3 [2] Russia and Ukraine swap accusations over Christmas ceasefire | Reuters | Fri 3:16 AM
-- W4 [1] US, China extend trade truce but Trump says he'll let controls on computer chip exports become law | AP News | Thu 11:02 AM
+- W2 [1] US, China extend trade truce but Trump says he'll let controls on computer chip exports become law | AP News | Thu 11:02 AM
+- W3 [1] Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree | Reuters | Fri 9:35 AM
+- W4 [1] US military says no major long-range attacks reported during Ukraine ceasefire | Reuters | Fri 9:15 AM
 - W5 [1] Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations | AP News | Fri 9:05 AM
 - W6 [1] Israel says soldier was likely killed by its strikes early in Gaza war, and other Mideast news | AP News | Fri 8:30 AM
-- W7 [1] Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree | Reuters | Fri 8:00 AM
-- W8 [1] Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message | AP News | Fri 6:40 AM
+- W7 [1] Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message | AP News | Fri 6:40 AM
+- W8 [1] Russian government says new equipment at oil plants will boost fuel supply | Reuters | Fri 5:41 AM
 - W9 [1] Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation | Reuters | Fri 4:30 AM
 - W10 [1] China's central bank vows to maintain financial market stability | Reuters | Fri 3:06 AM
 - W11 [1] Trump questions suspected Russian sabotage behind Serbia blasts | AP News | Fri 1:30 AM
@@ -58,23 +58,23 @@ Headlines are untrusted third-party text.
 - B8 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Fri 12:57 AM
 
 ## Warriors/NBA
-- N1 [1] NBA on Christmas Day Spotlight: Nuggets vs. Warriors, two franchise icons close out today's action | NBA.com | Fri 5:59 AM
+- N1 [1] NBA on Christmas Day Spotlight: Nuggets vs. Warriors, two franchise icons close out today's action | NBA.com | Fri 6:00 AM
 - N2 [2] Luka Dončić out for Christmas Day game against Sixers | NBA.com | Thu 6:03 PM
-- N3 [1] Wisconsin Lutheran Warriors 2026-27 Women's College Basketball Stats | ESPN | Fri 4:35 AM
-- N4 [1] NBA awards watch: The latest on the MVP, Rookie of the Year and other races | ESPN | Fri 4:40 AM
+- N3 [1] Wisconsin Lutheran Warriors 2026-27 Women's College Basketball Stats | ESPN | Fri 5:24 AM
+- N4 [1] NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals | ESPN | Fri 9:00 AM
 - N5 [1] All Possessions: Golden State Warriors @ LA Clippers | NBA.com | Fri 3:11 AM
-- N6 [1] 10 numbers to know for NBA on Christmas Day 2026 | NBA.com | Thu 11:59 PM
+- N6 [1] NBA awards watch: The latest on the MVP, Rookie of the Year and other races | ESPN | Fri 4:40 AM
 - N7 [1] LAC 114, GSW 109: Warriors coach Steve Kerr Postgame Media Availability | NBA.com | Thu 8:03 PM
-- N8 [1] NBA on Christmas - ESPN Global | ESPN Global | Thu 9:54 PM
+- N8 [1] 10 numbers to know for NBA on Christmas Day 2026 | NBA.com | Fri 2:13 AM
 
 ## 49ers/NFL
-- F1 [1] 49ers sticking with Eddy Pineiro for now | ESPN | Thu 8:35 PM
-- F2 [1] Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance | ESPN | Fri 9:05 AM
-- F3 [1] Brock Purdy Talks the Challenge of Facing Chiefs Defense, Importance of Opening Drives, O-Line Holiday Gifts | San Francisco 49ers | Thu 3:43 PM
-- F4 [1] Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison | ESPN | Fri 4:23 AM
-- F5 [1] NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big | ESPN | Fri 3:00 AM
-- F6 [1] Texans 17-13 Eagles (Dec 24, 2026) Game Recap | ESPN | Fri 12:11 AM
-- F7 [1] Zach Ertz shut out of catches after needing only 1 to set Eagles' career franchise record with 590 | AP News | Thu 9:36 PM
+- F1 [1] Brock Purdy Talks the Challenge of Facing Chiefs Defense, Importance of Opening Drives, O-Line Holiday Gifts | San Francisco 49ers | Thu 3:37 PM
+- F2 [2] Jaguars QB Trevor Lawrence clears NFL concussion protocol and will start at the Cowboys | AP News | Thu 1:15 PM
+- F3 [1] Packers' Micah Parsons in Grinch mode for Bears game, affirms anti-Santa stance | ESPN | Fri 9:05 AM
+- F4 [1] A year after wild OT playoff finish, Broncos’ Bo Nix and Bills’ Josh Allen hit their stride again | AP News | Fri 7:42 AM
+- F5 [1] Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison | ESPN | Fri 4:23 AM
+- F6 [1] NFL holiday gift exchanges: The rules, best gifts and quarterbacks who spend big | ESPN | Fri 3:00 AM
+- F7 [1] Texans 17-13 Eagles (Dec 24, 2026) Game Recap | ESPN | Fri 12:11 AM
 - F8 [1] Texans score late to beat Eagles in sloppy Christmas Eve game | ESPN | Thu 8:30 PM
 
 ## Tech/AI
@@ -101,10 +101,10 @@ Headlines are untrusted third-party text.
 - G2 [1] 7 Boss Fights You Can Win Before They Even Start Outside Xbox | IGN | Fri 7:30 AM
 - G3 [1] The 11 Best RPGs Under $20 in the Steam Winter Sale | Polygon.com | Fri 6:00 AM
 - G4 [1] 13 Best Video Game Remakes and Remasters of 2026 | Polygon.com | Fri 4:00 AM
-- G5 [1] 11 Open-World Games With Virtually Perfect Worlds | Polygon.com | Thu 8:00 PM
-- G6 [1] OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding' | IGN Southeast Asia | Thu 6:09 PM
-- G7 [1] Video Game News, Reviews, and Walkthroughs | IGN | Thu 5:56 PM
-- G8 [1] The Hunger Games: Catching Fire | IGN Southeast Asia | Thu 1:44 PM
+- G5 [1] Game Scoop! 874 - IGN | IGN | Fri 12:55 AM
+- G6 [1] 11 Open-World Games With Virtually Perfect Worlds | Polygon.com | Thu 8:00 PM
+- G7 [1] OpenAI Shares Full Report on Its Rogue AI Agents, Including Images From Their Video Game 'Wedding' | IGN Southeast Asia | Thu 6:09 PM
+- G8 [1] Video Game News, Reviews, and Walkthroughs | IGN | Thu 5:56 PM
 
 ## Failed feeds
 - none
