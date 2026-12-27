@@ -1,10 +1,10 @@
 # News candidates
-Generated: Sun Dec 27 2026 9:23 AM PT
+Generated: Sun Dec 27 2026 9:57 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
-- U1 [1] A group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate | AP News | Sun 8:46 AM
+- U1 [1] Trump seeks to ban Somalis from sending money from US to Somalia | Reuters | Sun 9:26 AM
 - U2 [1] Post-Trump, we could see the most wide open presidential race in more than a generation | NPR | Sun 5:09 AM
 - U3 [1] Rep. Jim Hines discusses the possibility of a U.S. invasion of Cuba | NPR | Sun 5:01 AM
 - U4 [1] Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba | NPR | Sun 5:01 AM
@@ -13,17 +13,17 @@ Headlines are untrusted third-party text.
 
 ## World
 - W1 [1] Israel's central bank governor to step down early in March after eight years | Reuters | Sun 8:45 AM
-- W2 [1] European security body breaks leadership stalemate that could hamper monitoring in Ukraine | AP News | Sun 8:29 AM
-- W3 [1] Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander | Reuters | Sun 8:27 AM
-- W4 [1] Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions | AP News | Sun 8:13 AM
-- W5 [1] Iraq appoints new military commanders amid rising tensions with Iran-backed militia | Reuters | Sun 7:41 AM
-- W6 [1] Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says | Reuters | Sun 7:35 AM
-- W7 [1] Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says | Reuters | Sun 7:05 AM
-- W8 [1] Israel strikes Lebanon, Serbian elections, US data centers | Reuters | Sun 6:39 AM
-- W9 [1] Too soon to blame Russia for blast: Serbia's presidential frontrunner | Reuters | Sun 6:37 AM
-- W10 [1] Iran says it will continue nuclear activities 'stronger than before' | Reuters | Sun 6:09 AM
-- W11 [1] China completes US trade barrier probes, holds back findings | Reuters | Sun 5:33 AM
-- W12 [1] Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh | Reuters | Sun 5:11 AM
+- W2 [1] Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months | AP News | Sun 8:29 AM
+- W3 [1] European security body breaks leadership stalemate that could hamper monitoring in Ukraine | AP News | Sun 8:29 AM
+- W4 [1] Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander | Reuters | Sun 8:27 AM
+- W5 [1] Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions | AP News | Sun 8:13 AM
+- W6 [1] Iraq appoints new military commanders amid rising tensions with Iran-backed militia | Reuters | Sun 7:41 AM
+- W7 [1] Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says | Reuters | Sun 7:35 AM
+- W8 [1] Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says | Reuters | Sun 7:05 AM
+- W9 [1] Israel strikes Lebanon, Serbian elections, US data centers | Reuters | Sun 6:39 AM
+- W10 [1] Too soon to blame Russia for blast: Serbia's presidential frontrunner | Reuters | Sun 6:37 AM
+- W11 [1] Iran says it will continue nuclear activities 'stronger than before' | Reuters | Sun 6:09 AM
+- W12 [1] China completes US trade barrier probes, holds back findings | Reuters | Sun 5:33 AM
 
 ## Philippines
 - P1 [2] Palace denies President Marcos suffered a stroke | Philstar.com | Sun 8:00 AM
@@ -66,13 +66,13 @@ Headlines are untrusted third-party text.
 
 ## 49ers/NFL
 - F1 [2] NFL Sunday Playbook: The Super Bowl of draft season, 49ers-Chiefs and the AFC wild-card race - The Athletic | The New York Times | Sun 8:28 AM
-- F2 [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 7:09 AM
+- F2 [1] Cold weather, bold fashion: Geno Smith leads NFL Week 16 arrivals | ESPN | Sun 8:32 AM
 - F3 [2] San Francisco 49ers - ESPN Global | ESPN Global | Sat 6:34 PM
-- F4 [1] Stephen A.: I never believed Vikings would advance deep in playoffs | ESPN | Sun 6:16 AM
+- F4 [1] Perine's strong running gives AFC North-leading Bengals boost in crucial 41-23 victory over Colts | AP News | Sun 8:29 AM
 - F5 [1] 49ers coordinators Kubiak, Morris could be Shanahan’s next crop of head coaches | The Mercury News | Sun 4:00 AM
-- F6 [1] Star QBs face looming questions as NFL braces for potentially historic offseason | ESPN | Sun 4:45 AM
+- F6 [1] Josh Allen and the Buffalo Bills make a case for being the AFC's best team after beating the Broncos | AP News | Sun 8:29 AM
 - F7 [1] Los 49ers Activan a un Safety para el #SFvsKC | San Francisco 49ers | Sat 2:05 PM
-- F8 [1] Opponents praise Jets' Bailey as he inches closer to Kearse's rookie sack record | ESPN | Sun 3:00 AM
+- F8 [1] NFL Scores, News & Stats Latest Super Bowl News | AP News | Sun 8:09 AM
 
 ## Tech/AI
 - T1 [1] AI-powered hack hits over 50 Chinese payment firms, Caixin reports | Reuters | Sat 9:35 PM
@@ -86,9 +86,11 @@ Headlines are untrusted third-party text.
 
 ## Video games
 - G1 [2] What to Expect From Xbox in 2027 | IGN Nordic | Sun 9:15 AM
-- G2 [1] The 9 Biggest Gaming Disappointments of 2026 | Polygon.com | Sun 6:00 AM
-- G3 [1] 26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever | Polygon.com | Sun 3:00 AM
-- G4 [1] Steam Officially Slashes Price of 10/10 Sci-Fi RPG Sequel by 90% | Polygon.com | Sat 11:30 AM
+- G2 [1] 2026's Big Hidden Gem RPG Stole From a Legendary Unreleased Game | Polygon.com | Sun 9:30 AM
+- G3 [1] The 9 Biggest Gaming Disappointments of 2026 | Polygon.com | Sun 6:00 AM
+- G4 [1] 26 Years Ago, One Brutal Action Thriller Changed Movies and Video Games Forever | Polygon.com | Sun 3:00 AM
+- G5 [1] Video Game News, Reviews, and Walkthroughs - IGN | IGN | Sat 5:06 PM
+- G6 [1] Steam Officially Slashes Price of 10/10 Sci-Fi RPG Sequel by 90% | Polygon.com | Sat 11:30 AM
 
 ## Failed feeds
 - none
