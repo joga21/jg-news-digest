@@ -1,109 +1,113 @@
 # News candidates
-Generated: Wed Dec 30 2026 1:40 PM PT
+Generated: Thu Dec 31 2026 3:16 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
-- U1 [2] Pope calls for urgent U.S.-Cuba talks and respect for Cuban sovereignty | PBS | Wed 5:40 AM
+- U1 [2] Cuba detains and harasses dissenters after US strike, fueling fear of a crackdown | AP News | Wed 12:05 PM
 - U2 [1] Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba | NPR | Wed 4:02 AM
-- U3 [2] In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike | AP News | Tue 7:21 PM
-- U4 [1] Over 1,000 small businesses ask new Democrat-led Congress for tariff relief | NPR | Wed 1:43 AM
-- U5 [1] Cuba detains and harasses dissenters after US strike, rights groups say, fueling fear of a crackdown | AP News | Wed 12:05 PM
-- U6 [1] Colorado's lone GOP congressional win could offer insight for future campaigns | NPR | Wed 1:42 AM
-- U7 [1] World shares stay down after Fed minutes, oil drops as US inventories rise | Reuters | Wed 11:43 AM
-- U8 [1] US judge blocks Kalshi, Coinbase stock perpetuals | Reuters | Wed 10:57 AM
+- U3 [1] Trump hits refined copper imports with 15% import tariff | Reuters | Thu 2:13 AM
+- U4 [1] Five moments that defined the U.S.-Cuba relationship | NPR | Wed 2:45 AM
+- U5 [1] Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress | Reuters | Thu 2:12 AM
+- U6 [1] How the social safety net has shrunk under Trump | NPR | Wed 2:00 AM
+- U7 [1] Trump bans money transfers from US to Somalia, threatening vital lifeline | Reuters | Thu 2:10 AM
+- U8 [1] A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve | NPR | Wed 2:00 AM
 
 ## World
-- W1 [1] Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says | Reuters | Wed 12:19 PM
+- W1 [1] Oil prices up 6% after report that US is weighing new Iran strikes | Reuters | Thu 2:53 AM
 - W2 [2] Turkey says its Russian S-400s have left the country, clearing a key hurdle for F-35 jets | AP News | Wed 4:20 AM
-- W3 [1] Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah | Reuters | Wed 10:58 AM
-- W4 [1] Ukrainian prisoner of war proposes to girlfriend on camera after release | Reuters | Wed 11:21 AM
-- W5 [1] China joins global condemnation of US attack as Trump vows a 'free Cuba' | Reuters | Wed 10:48 AM
-- W6 [1] Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins | AP News | Wed 10:54 AM
-- W7 [1] US working on new round of Russia-Ukraine peace talks in January, Kremlin says | Reuters | Wed 9:11 AM
-- W8 [1] Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce | Reuters | Wed 10:08 AM
-- W9 [1] Democratic lawmakers say Israel should release Palestinian US citizen Hatem Mohtaseb | Reuters | Wed 8:36 AM
-- W10 [1] Pentagon says China has advanced its military capabilities as concerns grow over Taiwan | AP News | Wed 2:47 AM
-- W11 [1] Russian drivers face the price of Ukraine drone strikes | Reuters | Wed 7:57 AM
-- W12 [1] Right-wing violence after Netanyahu-backed rallies echoes dark Israel episodes | Reuters | Wed 7:02 AM
+- W3 [1] China's consumer subsidy boom fades, leaving demand problem unsolved | Reuters | Wed 7:38 PM
+- W4 [1] 'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact | Reuters | Thu 1:21 AM
+- W5 [1] Trump signs legislation to ban Chinese cars through at least 2042 | Reuters | Thu 12:29 AM
+- W6 [1] Iran says new US attack would threaten the whole region | Reuters | Thu 12:59 AM
+- W7 [1] Russia and Ukraine enter 2-day New Year ceasefire and aim to swap more prisoners | AP News | Thu 12:25 AM
+- W8 [1] EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show | Reuters | Wed 11:55 PM
+- W9 [1] Trump's Taiwan comments become backdrop to annual speech by China's Xi | Reuters | Wed 9:42 PM
+- W10 [1] Iran says seven tankers caught fire after hitting naval mines in Hormuz | Reuters | Wed 11:22 PM
+- W11 [1] China joins global condemnation of US attack as Trump vows a 'free Cuba' | Reuters | Wed 9:21 PM
+- W12 [1] China's yuan poised for best year since 2020 as exports, FX inflows fuel gains | Reuters | Wed 8:12 PM
 
 ## Philippines
-- P1 [1] As its cathedral sees rebirth, Philippine baseball seeks renaissance of its own | Inquirer.net | Wed 12:30 PM
-- P2 [1] Marcos to Pinoys: Fulfill Rizal’s aspirations | Philstar.com | Wed 8:00 AM
-- P3 [1] Philippine bans poultry imports from Germany, California | Philstar.com | Wed 8:00 AM
-- P4 [1] Watchdogs urge Marcos Jr. to veto flagged budget items | Philstar.com | Wed 8:00 AM
-- P5 [1] Robinsons Supermarket lone Philippines entry in prestigious global list | Philstar.com | Wed 8:00 AM
-- P6 [1] PPA sets aside P1.13 billion for rehab of Mindanao ports | Philstar.com | Wed 8:00 AM
-- P7 [1] Palace skips comment on Sara Duterte’s ‘still VP’ remark | Inquirer.net | Wed 2:01 AM
-- P8 [1] From ‘private citizen’ to ‘still VP’: Sara Duterte echoes supporters’ false claims | Interaksyon | Wed 12:17 AM
+- P1 [1] Marcos vows livelihood boost, better life for Filipinos in 2027 | Inquirer.net | Thu 2:55 AM
+- P2 [1] Pope Leo, Philippine Church: A look back at 2026 | Philstar.com | Thu 2:03 AM
+- P3 [1] Isko Moreno unveils plans for 35-storey Manila City Hall | Philstar.com | Thu 1:32 AM
+- P4 [1] In welcoming 2027, Sotto vows he won’t be a burden to Marcos | Rappler | Thu 12:05 AM
+- P5 [1] 'No independent plans': Sotto vows not to burden Marcos admin | Philstar.com | Wed 11:38 PM
+- P6 [1] Fact check: Sara Duterte is no longer vice president, despite claiming otherwise | Philstar.com | Wed 9:50 PM
+- P7 [1] Budget red flags, Duterte fallout threaten 2027 growth – ex-BSP deputy governor | Rappler | Wed 8:47 PM
+- P8 [1] VP Sotto hopes 2027 will be kinder to Filipinos | Inquirer.net | Wed 8:09 PM
 
 ## California
-- C1 [1] Powerful winter storm sweeps across California ahead of the new year, in photos | AP News | Wed 1:27 PM
-- C2 [1] Bosques de algas marinas en la costa de San Diego perecen en mares calentados por El Niño: “Es como si talaran una selva tropical” | CalMatters | Tue 2:41 PM
-- C3 [1] Catastrophic rain feared as L.A. New Year’s storm forecast worsens considerably | Los Angeles Times | Wed 12:43 PM
-- C4 [1] Waymo suspends Los Angeles service ahead of severe weather | Los Angeles Times | Wed 12:17 PM
-- C5 [1] California releases first-in-the-nation report on state’s past and future with California Native Americans | California State Portal | CA.gov | Wed 10:54 AM
-- C6 [1] Downtown L.A. party among SoCal New Year's Eve celebrations canceled due to incoming storms | Los Angeles Times | Wed 10:52 AM
-- C7 [1] Pelting Storm Brings Nearly a Months-Worth of Rain in 1 Day to Bay Area, With More to Come | KQED | Wed 8:41 AM
-- C8 [1] Governor Newsom mobilizes 12,020 emergency response personnel ahead of powerful winter storms | California State Portal | CA.gov | Wed 7:38 AM
+- C1 [1] Evacuation orders in effect for hundreds of L.A. fire survivors as major storm descends | Los Angeles Times | Wed 11:07 PM
+- C2 [1] Massive winter storm slams Southern California after bringing blizzard conditions to mountains | AP News | Wed 9:01 PM
+- C3 [1] Southern California woman urges U.S. to secure husband’s release from Israeli military custody | Los Angeles Times | Wed 8:44 PM
+- C4 [1] Powerful storm forces unprecedented postponement of California’s Rose Parade | AP News | Wed 7:38 PM
+- C5 [1] Downtown L.A. celebration nixed, Rose Parade postponed: Storms spur New Year's cancellations | Los Angeles Times | Wed 5:57 PM
+- C6 [1] Blizzard conditions and flooding hit Northern California while rain moves into southern areas | AP News | Wed 5:27 PM
+- C7 [1] L.A. now says Valley golf course isn’t cougar habitat, could clear way for homes on site | Los Angeles Times | Wed 3:46 PM
+- C8 [1] Justice Department sues to block more California laws aimed at reining in federal agents | Los Angeles Times | Wed 3:31 PM
 
 ## Bay Area/Sunnyvale
-- B1 [2] Marin police fatally shoot hit-and-run suspect | The Mercury News | Wed 5:55 AM
-- B2 [1] New details emerge about expansion of Apple tech campus in San Jose | The Mercury News | Wed 1:25 PM
-- B3 [1] Body recovered from swollen Guadalupe River in San Jose | The Mercury News | Wed 11:29 AM
+- B1 [1] San Jose Sea Lions blow late lead, but beat Fleet in OT | The Mercury News | Wed 10:20 PM
+- B2 [1] Use interactive radar to track the Bay Area storm | NBC Bay Area | Wed 5:30 PM
+- B3 [1] Bay Area tech executive can’t sue journalist who published his sealed arrest record, court rules | San Francisco Chronicle | Wed 5:34 PM
 - B4 [1] State awards Sunnyvale a $61,900 traffic safety grant | The Mercury News | Wed 7:00 AM
-- B5 [1] Map shows where rain fell in the Bay Area this week | SFGATE | Wed 11:29 AM
-- B6 [1] What to Do When a Tree Falls on Your Car in the Bay Area | KQED | Wed 9:45 AM
-- B7 [1] A one-of-a-kind jaunt among missiles in the Marin Headlands | The Mercury News | Wed 7:30 AM
-- B8 [1] Ex-CFO of Berkeley skilled nursing home charged with longterm embezzlement | The Mercury News | Wed 7:30 AM
+- B5 [1] 'Like a river': Bay Area restaurant owners spent hours cleaning after storm | SFGATE | Wed 5:34 PM
+- B6 [1] Oakland 19-year-old charged with murder in Christmas night shooting | San Francisco Chronicle | Wed 5:16 PM
+- B7 [1] Storm updates: Tahoe forecast improving; Bay Area cities clean up after flooding | San Francisco Chronicle | Wed 5:15 PM
+- B8 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Wed 4:50 PM
 
 ## Warriors/NBA
-- N1 [6] Anthony Davis to Warriors - ESPN Global | ESPN Global | Wed 10:47 AM
-- N2 [2] Game Recap: Spurs 123, Grizzlies 104 (Dec. 29) | NBA.com | Wed 1:02 AM
-- N3 [1] Steph Curry is still defying age. Draymond Green wasn’t, and the Warriors had to act - The Athletic | The New York Times | Wed 11:14 AM
-- N4 [2] Game Recap: Pacers 120, Clippers 118 (Dec. 29) | NBA.com | Tue 8:17 PM
-- N5 [1] Draymond Green helped build the Warriors’ dynasty. They traded him to keep it alive - The Athletic | The New York Times | Wed 7:11 AM | REPORTED
-- N6 [1] Atlanta Hawks vs. Milwaukee Bucks Tickets Thu, Dec 31, 2026 Atlanta, GA | Ticketmaster | Wed 10:15 AM
-- N7 [1] Bobby Marks: CBA prevents Draymond from going back to Warriors this season | ESPN | Wed 6:52 AM
-- N8 [1] Sacramento Kings offer apology for misspelled 'SpongeBob SquarePants' merch | ESPN | Wed 10:02 AM
+- N1 [2] Warriors eke out win over Rockets after swapping Draymond Green’s locker for Anthony Davis’s | San Francisco Chronicle | Thu 1:15 AM
+- N2 [2] Game Recap: Knicks 115, Jazz 111 (Dec. 30) | NBA.com | Wed 10:32 PM
+- N3 [1] Getting Anthony Davis also cost Warriors Moses Moody, once a piece of their future | San Francisco Chronicle | Thu 12:03 AM
+- N4 [2] Game Recap: Suns 123, 76ers 117 (Dec. 30) | NBA.com | Wed 10:18 PM
+- N5 [1] Fantastic Finish: Warriors escape Rockets in thrilling fashion | NBA.com | Wed 10:45 PM
+- N6 [1] NBA Scores & Daily News NBA Stats, Scores & News Today | AP News | Thu 1:56 AM
+- N7 [1] Warriors, Wizards waiting to finalize the blockbuster Anthony Davis-Draymond Green trade | AP News | Wed 10:20 PM
+- N8 [1] Brooklyn Nets v. New York Knicks Tickets Mon, Feb 01, 2027 Brooklyn, NY | Ticketmaster | Thu 12:23 AM
 
 ## 49ers/NFL
-- F1 [1] 49ers Promote DL Okoronkwo to Active Roster, Sign DL Leo, Move Height to IR | San Francisco 49ers | Wed 1:08 PM
-- F2 [1] Rams QB Stetson Bennett has been suspended two games for... | ESPN | Wed 12:54 PM
-- F3 [1] 49ers Host Watch Party in Downtown San Jose | San Francisco 49ers | Wed 12:12 PM
-- F4 [1] Packers' Zaire Franklin fined by NFL, not suspended for Kyle Monangai leg grab | ESPN | Wed 12:20 PM
-- F5 [1] Ways to Watch and Listen: Eagles vs. 49ers Week 17 | San Francisco 49ers | Wed 11:58 AM
-- F6 [1] Bengals RB Chase Brown set to return for potential AFC North-clincher vs. Ravens | ESPN | Wed 12:13 PM
-- F7 [1] The 49ers are opening the 21-day practice window for rookie WR... | ESPN | Wed 11:41 AM
-- F8 [1] 3 keys to Jaguars' playoff run: Lawrence/Washington bond, pass rush, Cam Little | ESPN | Wed 12:00 PM
+- F1 [2] Inside the San Francisco 49ers 2026 Internship Experience | San Francisco 49ers | Wed 5:08 PM
+- F2 [2] Packers’ Zaire Franklin fined $17,911 for tackle of Bears running back Kyle Monangai | AP News | Wed 2:16 PM
+- F3 [1] 2026 Pro Bowl rosters: Familiar QBs headline list led by 49ers, Bengals - The Athletic | The New York Times | Wed 8:02 PM
+- F4 [1] How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap | ESPN | Wed 7:23 PM
+- F5 [1] 49ers have league-high 10 Pro Bowlers, while Caleb Williams' 1st selection earns him a raise | AP News | Wed 7:07 PM
+- F6 [1] 2027 Pro Bowl roster snubs: 16 NFL players who should, could or would be in | ESPN | Wed 7:00 PM
+- F7 [1] Ten 49ers earn Pro Bowl nods. At 34, first-timer Jake Brendel reflects on unique journey | San Francisco Chronicle | Wed 7:06 PM
+- F8 [1] Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton' | ESPN | Wed 5:05 PM
 
 ## Tech/AI
-- T1 [2] NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal | Reuters | Wed 7:33 AM
-- T2 [2] Hacker stole Gemini 4 AI code in Christmas intrusion, Google says | AP News | Wed 12:08 AM
-- T3 [1] Stocks drop as AI uncertainty mounts | Reuters | Wed 1:01 PM
-- T4 [1] Musk says he cut off Anthropic at SpaceX, Tesla over 'tainted data' dispute | Reuters | Wed 11:48 AM
-- T5 [1] Banks tighten cyber defences amid wave of year-end attacks | Reuters | Wed 10:57 AM
-- T6 [1] Investors eye space as extension of AI infrastructure bets​ | Reuters | Wed 9:45 AM
-- T7 [1] Google says the Gemini hack was material. It hasn’t said why | CNBC | Wed 9:20 AM
-- T8 [1] Microsoft AI chief warns of risks: What you need to know | CNBC | Wed 7:35 AM
+- T1 [2] Judge rejects Google, Meta, TikTok bid to block California youth social media law | Reuters | Wed 7:18 PM
+- T2 [2] NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal | Reuters | Wed 12:44 PM
+- T3 [1] Markets in 2026: Bombs, bonds and bots | Reuters | Thu 1:46 AM
+- T4 [1] Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist | Reuters | Thu 12:23 AM
+- T5 [1] Asian financial firms tighten online controls amid cyber threats over holidays | Reuters | Wed 10:16 PM
+- T6 [1] Stocks drift, dollar stands tall as AI worries loom over 2027 | Reuters | Wed 9:11 PM
+- T7 [1] New Mexico Epstein report exposes missed chances to investigate abuse | Reuters | Wed 9:09 PM
+- T8 [1] After weeks of speculation, NSA identifies vulnerable cryptographic algorithms | Reuters | Wed 8:06 PM
 
 ## Health
-- H1 [1] Kia to recall about 93,000 US vehicles over instrument panel display failure | Reuters | Wed 11:22 AM
-- H2 [1] Pennsylvania measles cases rise to 2,068 this year, health department says | Reuters | Wed 11:18 AM
-- H3 [1] As Mpox Clade Ib Cases Rise in the USA, Treatment With NV-387 Oral Gummies Shows Promise in a Phase II Clinical Trial – Phase IIa Stage Is Successfully Completed With Demonstration of Safety and Tolerability | Reuters | Wed 7:58 AM
-- H4 [1] Measles surges toward 10,000 US cases | AP News | Tue 2:16 PM
+- H1 [1] BMW, Toyota and Mercedes-Benz set to recall over 900,000 vehicles in China over safety risks | Reuters | Thu 2:41 AM
+- H2 [1] Kia to recall about 93,000 US vehicles over instrument panel display failure | Reuters | Wed 11:22 AM
+- H3 [1] Pennsylvania measles cases rise to 2,068 this year, health department says | Reuters | Wed 11:18 AM
+- H4 [1] As Mpox Clade Ib Cases Rise in the USA, Treatment With NV-387 Oral Gummies Shows Promise in a Phase II Clinical Trial – Phase IIa Stage Is Successfully Completed With Demonstration of Safety and Tolerability | Reuters | Wed 7:58 AM
+- H5 [1] FDA review, post-election power shifts to shape US abortion battles in 2027 | Reuters | Wed 3:31 AM
 
 ## Finance
-- M1 [1] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern | Reuters | Wed 12:02 PM
-- M2 [1] US stocks slide for third straight day as Wall Street rounds out final days of trading in 2026 | AP News | Wed 10:34 AM
-- M3 [1] Gold nears one-month low as dollar firms ahead of Fed minutes | Reuters | Wed 7:28 AM
-- M4 [1] Russians trim fir-tree spending ahead of New Year as inflation bites | Reuters | Wed 6:30 AM
-- M5 [1] Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street | AP News | Tue 6:09 PM
+- M1 [1] Fed tightening sets gold for worst year since 2013 | Reuters | Thu 3:08 AM
+- M2 [1] China state investment firms pledge to help stabilise stock market | Reuters | Wed 6:16 PM
+- M3 [1] Australian shares set for smallest annual gain since 2014 as inflation, rate hikes bite | Reuters | Wed 4:20 PM
+- M4 [1] Stocks drop as AI uncertainty mounts | Reuters | Wed 4:03 PM
+- M5 [1] World shares stay down after hawkish Fed minutes, oil drops | Reuters | Wed 2:04 PM
+- M6 [1] Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day | AP News | Wed 1:19 PM
+- M7 [1] Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern | Reuters | Wed 12:50 PM
+- M8 [1] Gold wallows at five-week low on Fed's hawkish tilt, dollar strength | Reuters | Wed 12:03 PM
 
 ## Video games
-- G1 [3] First PlayStation Plus Games for 2027 Confirmed | IGN Southeast Asia | Wed 11:01 AM
+- G1 [3] First PlayStation Plus Games for 2027 Confirmed | IGN | Wed 11:02 PM
 - G2 [2] Metro Author Hits Back as Russia Designates Developer 4A Games an 'Undesirable' Organization | IGN Nordic | Wed 5:05 AM
-- G3 [1] Nintendo News: Latest and Trending | IGN | Wed 11:54 AM
+- G3 [1] The Blood of Dawnwalker’s timer is here to stay, but it could look very different in future games | Polygon.com | Wed 2:47 PM
 - G4 [1] Every Major Delisted Game in 2026 | Polygon.com | Wed 11:00 AM
 - G5 [1] What to Expect from Nintendo in 2027 | IGN | Wed 9:00 AM
 - G6 [1] Resident Evil Has Ruled Horror Gaming for 30 Years by Always Being Ahead of the Curve | IGN | Wed 7:00 AM
