@@ -1,31 +1,31 @@
 # News candidates
-Generated: Fri Jan 1 2027 10:51 AM PT
+Generated: Fri Jan 1 2027 11:43 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
-- U1 [2] Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike | PBS | Fri 8:31 AM
+- U1 [2] Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence | PBS | Fri 6:05 AM
 - U2 [2] EPA head to serve as acting U.S. ambassador to the U.N. | NPR | Fri 1:16 AM
-- U3 [2] Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence | PBS | Fri 6:05 AM
-- U4 [2] Cuba releases opposition activist detained after U.S. strike, placing him under house arrest | PBS | Thu 4:11 PM
+- U3 [2] Cuba releases opposition activist detained after U.S. strike, placing him under house arrest | PBS | Thu 4:11 PM
+- U4 [1] Read what intelligence agencies told Congress about Cuba after U.S. strikes | PBS | Fri 10:18 AM
 - U5 [1] Trump signs a bill to tackle the repair backlog at national parks and forests | AP News | Fri 10:18 AM
-- U6 [1] Trump boosts tariff on autos from Canada to 35% in latest protectionist move | PBS | Fri 6:23 AM
-- U7 [1] Newly elected Democrats face pressure to deliver in Congress — once they find apartments | AP News | Fri 4:17 AM
-- U8 [1] Planning commission approves Trump's DC golf course project despite overwhelming public opposition | AP News | Fri 4:16 AM
+- U6 [1] Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike | PBS | Fri 8:31 AM
+- U7 [1] Trump boosts tariff on autos from Canada to 35% in latest protectionist move | PBS | Fri 6:23 AM
+- U8 [1] Newly elected Democrats face pressure to deliver in Congress — once they find apartments | AP News | Fri 4:17 AM
 
 ## World
-- W1 [2] Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners | AP News | Thu 11:13 PM
-- W2 [1] Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations | AP News | Fri 9:41 AM
+- W1 [1] Iran will meet with regional foreign ministers as tensions rise, and other Mideast news | AP News | Fri 10:22 AM
+- W2 [1] Scenes from 1,000 days of war in Ukraine | Reuters | Fri 12:43 AM
 - W3 [1] China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern | Reuters | Thu 4:15 PM
 - W4 [1] Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot | Reuters | Fri 10:20 AM
-- W5 [1] Scenes from 1,000 days of war in Ukraine | Reuters | Fri 12:43 AM
+- W5 [1] Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners | AP News | Thu 11:13 PM
 - W6 [1] 'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact | Reuters | Thu 12:16 PM
 - W7 [1] Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran | AP News | Fri 10:14 AM
 - W8 [1] Kyiv residents pessimistic about 48-hour ceasefire between Russia and Ukraine | AP News | Thu 11:00 PM
 - W9 [1] EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show | Reuters | Thu 12:10 PM
-- W10 [1] Cuba, Nicaragua depending on China for drone systems, US intelligence says | Reuters | Fri 9:13 AM
+- W10 [1] Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations | AP News | Fri 9:41 AM
 - W11 [1] Russia, Ukraine mark the New Year after trading accusations of breaking their truce | Reuters | Thu 6:45 PM
-- W12 [1] From solar power to alleged spying: Trump strikes threaten China-Cuba ties | Reuters | Thu 11:17 AM
+- W12 [1] Cuba, Nicaragua depending on China for drone systems, US intelligence says | Reuters | Fri 9:24 AM
 
 ## Philippines
 - P1 [1] Philippines lags behind in luring new foreign investments | Philstar.com | Fri 8:00 AM
@@ -39,12 +39,12 @@ Headlines are untrusted third-party text.
 
 ## California
 - C1 [2] California high court rejects governor's request to commute hundreds of death row sentences | AP News | Thu 8:05 PM
-- C2 [1] Trump Administration Sues California Over Laws Curbing Immigration Enforcement | KQED | Fri 10:00 AM
-- C3 [1] New Year's storm batters California with more drenching rains and a blizzard in the mountains | AP News | Fri 8:38 AM
-- C4 [1] L.A. Affairs: After 28 years of marriage, 2 kids and great memories, we did the next best thing | Los Angeles Times | Fri 5:00 AM
-- C5 [1] AI crackdowns and controversial car seat restrictions: Here are California’s new laws | Los Angeles Times | Fri 3:00 AM
-- C6 [1] Amid lax federal oversight, California sued a slate of big companies in 2026 | Los Angeles Times | Fri 3:00 AM
-- C7 [1] How to have the best Sunday in L.A., according to Don ‘Nuge’ Nguyen | Los Angeles Times | Fri 3:00 AM
+- C2 [1] Rose Bowl is postponed until Saturday due to major rainstorm in Southern California | AP News | Fri 11:09 AM
+- C3 [1] Trump Administration Sues California Over Laws Curbing Immigration Enforcement | KQED | Fri 10:00 AM
+- C4 [1] New Year's storm batters California with more drenching rains and a blizzard in the mountains | AP News | Fri 8:38 AM
+- C5 [1] L.A. Affairs: After 28 years of marriage, 2 kids and great memories, we did the next best thing | Los Angeles Times | Fri 5:00 AM
+- C6 [1] AI crackdowns and controversial car seat restrictions: Here are California’s new laws | Los Angeles Times | Fri 3:00 AM
+- C7 [1] Amid lax federal oversight, California sued a slate of big companies in 2026 | Los Angeles Times | Fri 3:00 AM
 - C8 [1] The 11 movies you need to see in L.A. in January | Los Angeles Times | Fri 3:00 AM
 
 ## Bay Area/Sunnyvale
@@ -58,34 +58,34 @@ Headlines are untrusted third-party text.
 - B8 [1] Bay Area, Tahoe storm parade isn’t stopping. Here’s the outlook for next week | San Francisco Chronicle | Fri 4:01 AM
 
 ## Warriors/NBA
-- N1 [2] Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone | AP News | Thu 6:22 PM
-- N2 [2] Game Recap: Nets 129, Kings 105 (Dec. 31) | NBA.com | Thu 6:18 PM
-- N3 [1] Warriors’ Brandon Williams picking up the pace when his team needs it | San Francisco Chronicle | Fri 4:06 AM
-- N4 [2] Game Recap: Magic 135, Pacers 110 (Dec. 31) | NBA.com | Thu 4:38 PM
-- N5 [1] Golden State Warriors 2027 Roster Transactions | ESPN | Thu 7:07 PM
-- N6 [1] NBA Games - All NBA matchups | NBA.com | Fri 8:02 AM
-- N7 [1] The Association: Warriors officially welcome Anthony Davis | NBA.com | Thu 6:26 PM
-- N8 [1] NBA Scores & Daily News NBA Stats, Scores & News Today | AP News | Fri 7:40 AM
+- N1 [2] Anthony Davis timeline: The 10-time All-Star’s path to the Warriors | The Mercury News | Fri 11:37 AM
+- N2 [2] Game Recap: Suns 121, Knicks 102 (Dec. 31) | NBA.com | Thu 10:07 PM
+- N3 [2] Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone | AP News | Thu 6:22 PM
+- N4 [2] Game Recap: Nets 129, Kings 105 (Dec. 31) | NBA.com | Thu 6:18 PM
+- N5 [1] Warriors’ Brandon Williams picking up the pace when his team needs it | San Francisco Chronicle | Fri 4:06 AM
+- N6 [1] NBA Scores & Daily News NBA Stats, Scores & News Today | AP News | Fri 8:48 AM
+- N7 [1] Golden State Warriors 2027 Roster Transactions | ESPN | Thu 7:07 PM
+- N8 [1] NBA Games - All NBA matchups | NBA.com | Fri 8:02 AM
 
 ## 49ers/NFL
-- F1 [1] Christian McCaffrey to miss 49ers’ game against Eagles with kidney issue: Source - The Athletic | The New York Times | Thu 7:35 PM
-- F2 [1] Lions coach Dan Campbell told reporters that RB Jahmyr Gibbs is good to go Sunday against the #Bears. | ESPN | Fri 10:29 AM
-- F3 [1] Will 49ers win Super Bowl? Answer could hinge on Mike Evans’ Achilles | San Francisco Chronicle | Thu 5:01 PM
-- F4 [1] Tennessee Titans to hand out Nissan Stadium replica in final game at stadium | ESPN | Fri 6:28 AM
-- F5 [1] Christian McCaffrey misses practice for the 49ers with a kidney injury | AP News | Thu 4:14 PM
-- F6 [1] Rutgers WR KJ Duff enters NFL draft after 2026 cut short by surgery | ESPN | Fri 6:09 AM
-- F7 [1] DT Will Echoles declares for NFL draft, tells Ole Miss 'I hope I have made y'all proud' | ESPN | Fri 5:20 AM
-- F8 [1] As one Nissan Stadium closes, another opens: Titans' 5 best moments in Nashville | ESPN | Fri 3:02 AM
+- F1 [1] The Chiefs exposed some 49ers vulnerabilities. Another looms on the horizon - The Athletic | The New York Times | Fri 5:20 AM
+- F2 [1] Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach | ESPN | Fri 10:45 AM
+- F3 [1] Christian McCaffrey to miss 49ers’ game against Eagles with kidney issue: Source - The Athletic | The New York Times | Thu 7:35 PM
+- F4 [1] Lions RB Jahmyr Gibbs (ankle) 'good to go' vs. Bears, coach Dan Campbell says | ESPN | Fri 10:39 AM
+- F5 [1] Will 49ers win Super Bowl? Answer could hinge on Mike Evans’ Achilles | San Francisco Chronicle | Thu 5:01 PM
+- F6 [1] Falcons RB Robinson, WR London to play; no injury designation for DE Smith | ESPN | Fri 10:36 AM
+- F7 [1] Christian McCaffrey misses practice for the 49ers with a kidney injury | AP News | Thu 4:14 PM
+- F8 [1] Bears rookie TE Roush's season now over with cut to kidney he played through | ESPN | Fri 10:26 AM
 
 ## Tech/AI
 - T1 [2] Anthropic to audit data practices, vendor ties after privacy incidents | CNBC | Fri 6:21 AM
 - T2 [2] FAA strikes deal for potential stake in AI firm Air Space Intelligence | CNBC | Thu 1:14 PM
-- T3 [1] Anthropic says it ‘unintentionally’ sent chat and location data to a third party | The Verge | Fri 8:56 AM
-- T4 [1] Meet the new tech laws of 2027 | The Verge | Fri 5:00 AM
-- T5 [1] Physical AI’s big year came with warning signs of a possible slowdown | Ars Technica | Fri 4:00 AM
-- T6 [1] New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours | Reuters | Fri 3:43 AM
-- T7 [1] OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 | CNBC | Fri 3:00 AM
-- T8 [1] China calls for strict controls on AI to curb ‘extreme risks’ in new draft law | AP News | Thu 11:03 PM
+- T3 [1] Google raises Pixel 11 prices by up to $350 | The Verge | Fri 10:03 AM
+- T4 [1] Anthropic says it ‘unintentionally’ sent chat and location data to a third party | The Verge | Fri 8:56 AM
+- T5 [1] Italian utility A2A says customer data stolen in AI-assisted cyberattack | Reuters | Fri 6:56 AM
+- T6 [1] Meet the new tech laws of 2027 | The Verge | Fri 5:00 AM
+- T7 [1] Physical AI’s big year came with warning signs of a possible slowdown | Ars Technica | Fri 4:00 AM
+- T8 [1] New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours | Reuters | Fri 3:43 AM
 
 ## Health
 - H1 [1] Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba | Reuters | Thu 1:43 PM
@@ -93,18 +93,17 @@ Headlines are untrusted third-party text.
 ## Finance
 - M1 [1] Indian shares end the week little changed; oil, Fed dent risk appetite | Reuters | Fri 2:28 AM
 - M2 [1] 'Devastating' cyber attack may cause recession in 2027, investor says | Reuters | Fri 12:26 AM
-- M3 [1] US stocks stumble to end 2026, down for fourth straight day | Reuters | Thu 4:46 PM
+- M3 [1] US stocks stumble to end 2026, down for fourth straight day | Reuters | Thu 4:51 PM
 - M4 [1] S&P 500 advances for 2026 despite losses in final four months | Reuters | Thu 3:47 PM
 - M5 [1] Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks | Reuters | Thu 1:55 PM
 - M6 [1] Fed injects $20.5 billion in repo facility ahead of year-end | Reuters | Thu 12:06 PM
-- M7 [1] Traders expect three Fed rate hikes by June as inflation risks rise | Reuters | Thu 11:20 AM
 
 ## Video games
-- G1 [1] Mattel Reveals an Epic Lineup of DC Comics Figures for 2027 | IGN | Fri 9:00 AM
-- G2 [1] Today’s Top Deals: 512GB Switch 2 Memory Card for $70, 77" Sony Bravia 6 OLED TV, and Mac mini M6 | IGN | Fri 8:45 AM
-- G3 [1] The 50 Most Anticipated Games of 2027 | Polygon.com | Fri 3:00 AM
-- G4 [1] The Video Games We Played the Most in 2026 | Polygon.com | Thu 2:00 PM
-- G5 [1] 5 Surprising Truths Hiding in Steam's Best-Selling Games of 2026 | Polygon.com | Thu 11:25 AM
+- G1 [1] Today Only: Snag a 512GB SanDisk Memory Card for Switch 2 for Just $69.99 | IGN Nordic | Fri 10:52 AM
+- G2 [1] Mattel Reveals an Epic Lineup of DC Comics Figures for 2027 | IGN | Fri 9:00 AM
+- G3 [1] Today’s Top Deals: 512GB Switch 2 Memory Card for $70, 77" Sony Bravia 6 OLED TV, and Mac mini M6 | IGN | Fri 8:45 AM
+- G4 [1] The 50 Most Anticipated Games of 2027 | Polygon.com | Fri 3:00 AM
+- G5 [1] The Video Games We Played the Most in 2026 | Polygon.com | Thu 2:00 PM
 
 ## Failed feeds
 - none
