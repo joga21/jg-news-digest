@@ -1,5 +1,5 @@
 # News candidates
-Generated: Sat Jan 2 2027 8:54 AM PT
+Generated: Sat Jan 2 2027 9:24 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
@@ -14,28 +14,26 @@ Headlines are untrusted third-party text.
 - U8 [1] Congress gets generational makeover as new members take office | PBS | Fri 3:40 PM
 
 ## World
-- W1 [1] Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit | Reuters | Sat 8:17 AM
+- W1 [1] Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war | Reuters | Sat 9:02 AM
 - W2 [1] Burnham says UK, France and Germany aligned on Iran de-escalation | Reuters | Sat 8:33 AM
-- W3 [1] US restricts China's access to AI chips following Nvidia scandal | Reuters | Sat 7:01 AM
-- W4 [1] Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war | Reuters | Sat 8:11 AM
-- W5 [1] Zelenskiy discussed ceasefire, air defence for Ukraine with Trump | Reuters | Sat 6:18 AM
-- W6 [1] Ex-WilmerHale lawyer denies spying for China | Reuters | Sat 4:53 AM
-- W7 [1] US and Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across the Gulf | AP News | Sat 8:02 AM
-- W8 [1] Russian drone strikes in Zaporizhzhia | Reuters | Fri 1:44 PM
-- W9 [1] Airlines cancel flights after US-Israeli strikes on Iran | Reuters | Sat 7:21 AM
-- W10 [1] Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations | AP News | Fri 9:41 AM
-- W11 [1] Air travel chaos deepens in Middle East after renewed US-Iran hostilities | Reuters | Sat 7:09 AM
-- W12 [1] Trump says military strikes against Iran will continue until ‘total victory’ | AP News | Sat 7:01 AM
+- W3 [1] Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws | Reuters | Sat 8:59 AM
+- W4 [1] Reaction to renewed US and Israeli strikes on Iran | Reuters | Sat 8:28 AM
+- W5 [1] Iran's top security official vows unprecedented retaliation | Reuters | Sat 1:56 AM
+- W6 [1] US restricts China's access to AI chips following Nvidia scandal | Reuters | Sat 7:01 AM
+- W7 [1] Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit | Reuters | Sat 8:17 AM
+- W8 [1] Eyewitness footage captures smoke and explosion in northeastern Iran | Reuters | Fri 11:13 PM
+- W9 [1] Ex-WilmerHale lawyer denies spying for China | Reuters | Sat 4:53 AM
+- W10 [1] US and Israel target Iran’s leaders as Tehran’s retaliation kills at least 16 across the Gulf | AP News | Sat 8:02 AM
+- W11 [1] Russian drone strikes in Zaporizhzhia | Reuters | Fri 1:44 PM
+- W12 [1] Air travel chaos deepens in Middle East after renewed US-Iran hostilities | Reuters | Sat 7:09 AM
 
 ## Philippines
 - P1 [1] Philippines hunts for energy supplies amid Middle East war | Philstar.com | Sat 8:00 AM
 - P2 [1] Nuncio on Philippines stay: ‘A great blessing’ | Philstar.com | Sat 8:00 AM
-- P3 [1] Filipinos in Saudi told to avoid high-risk areas, keep calm | Inquirer.net | Sat 3:26 AM
-- P4 [1] Labor group asks Sotto: Be a bridge for us and Marcos | Inquirer.net | Sat 2:22 AM
-- P5 [1] Philippine Embassy in Israel suspends consular services, warns Pinoys amid Iran attacks | Philstar.com | Sat 1:27 AM
-- P6 [1] Marcos urged to veto P500 billion in questionable funding in 2027 budget | Rappler | Sat 1:15 AM
-- P7 [1] 29 firecracker injuries, 638 road mishaps logged in E. Visayas | Inquirer.net | Fri 8:44 PM
-- P8 [1] Manila records 252 fireworks-related injuries as of Jan. 2 | Inquirer.net | Fri 7:12 PM
+- P3 [1] Labor group asks Sotto: Be a bridge for us and Marcos | Inquirer.net | Sat 2:22 AM
+- P4 [1] Philippine Embassy in Israel suspends consular services, warns Pinoys amid Iran attacks | Philstar.com | Sat 1:27 AM
+- P5 [1] Marcos urged to veto P500 billion in questionable funding in 2027 budget | Rappler | Sat 1:15 AM
+- P6 [1] Manila records 252 fireworks-related injuries as of Jan. 2 | Inquirer.net | Fri 7:12 PM
 
 ## California
 - C1 [1] More storms threaten flood-stricken California as holiday travelers head home | AP News | Sat 8:38 AM
@@ -49,13 +47,13 @@ Headlines are untrusted third-party text.
 
 ## Bay Area/Sunnyvale
 - B1 [1] He left his S.F. gay refuge for a red state. His exit is a lesson for the Bay Area | San Francisco Chronicle | Sat 4:17 AM
-- B2 [1] There’s still time to get some of the Bay Area’s best egg nog | San Francisco Chronicle | Sat 4:07 AM
-- B3 [1] Walters: San Francisco’s political juggernaut is running out of steam after nearly 90 years | The Mercury News | Sat 3:00 AM
-- B4 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Sat 12:13 AM
-- B5 [1] Cold weather advisory issued for Santa Clara Valley Including San Jose for Saturday | The Mercury News | Fri 10:07 PM
-- B6 [1] Woman slain in Hayes Valley home, San Francisco police say | San Francisco Chronicle | Fri 10:01 PM
-- B7 [1] Beach hazards statement affecting Southern Monterey Bay and Big Sur Coast and San Francisco County Saturday | The Mercury News | Fri 4:41 PM
-- B8 [1] Beach hazards statement affecting Bay Area Shorelines Saturday – breaking waves of 14 to 18 feet likely | The Mercury News | Fri 4:41 PM
+- B2 [1] 100 years ago, San Francisco went wild for one man | SFGATE | Sat 4:16 AM
+- B3 [1] There’s still time to get some of the Bay Area’s best egg nog | San Francisco Chronicle | Sat 4:07 AM
+- B4 [1] Walters: San Francisco’s political juggernaut is running out of steam after nearly 90 years | The Mercury News | Sat 3:00 AM
+- B5 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Sat 12:13 AM
+- B6 [1] Cold weather advisory issued for Santa Clara Valley Including San Jose for Saturday | The Mercury News | Fri 10:07 PM
+- B7 [1] Woman slain in Hayes Valley home, San Francisco police say | San Francisco Chronicle | Fri 10:01 PM
+- B8 [1] Bay Area’s first babies of 2027 arrive on their own terms | The Mercury News | Fri 4:47 PM
 
 ## Warriors/NBA
 - N1 [3] Warriors GM Mike Dunleavy says center Kristaps Porzingis left team 'high and dry' after new contract | AP News | Fri 7:28 PM
@@ -68,7 +66,7 @@ Headlines are untrusted third-party text.
 - N8 [2] Wizards coach says he hasn't yet spoken with Draymond Green since trade sending him to Washington | AP News | Fri 5:42 PM
 
 ## 49ers/NFL
-- F1 [4] 49ers’ Christian McCaffrey week to week with kidney issue, out for Eagles | San Francisco Chronicle | Fri 4:43 PM
+- F1 [3] 49ers’ Christian McCaffrey week to week with kidney issue, out for Eagles | San Francisco Chronicle | Fri 4:43 PM
 - F2 [1] Arizona Cardinals 2026 NFL Regular Season Players Stats | ESPN | Sat 3:26 AM
 - F3 [2] 49ers to take on Eagles without Christian McCaffrey, Mike Evans, Deebo Samuel | ESPN | Fri 5:56 PM
 - F4 [1] NFL players chasing millions in incentives over next 2 weeks | ESPN | Sat 3:00 AM
@@ -85,7 +83,6 @@ Headlines are untrusted third-party text.
 - T5 [1] Google raises Pixel 11 prices by up to $350 | The Verge | Fri 10:03 AM
 - T6 [1] Anthropic says it ‘unintentionally’ sent chat and location data to a third party | The Verge | Fri 8:56 AM
 - T7 [1] China drafts rules to address “extreme risks” posed by AI. | The Verge | Fri 7:29 AM
-- T8 [1] Italian utility A2A says customer data stolen in AI-assisted cyberattack | Reuters | Fri 6:56 AM
 
 ## Health
 - (none)
@@ -97,11 +94,11 @@ Headlines are untrusted third-party text.
 - G1 [1] The Most Anticipated Indie Games of 2027 | Polygon.com | Sat 8:15 AM
 - G2 [1] 7 Tricks by Game Developers You Won’t Be Able to Unsee Outside Xbox | IGN | Sat 7:30 AM
 - G3 [1] Nintendo Switch's 2026 In Retrospect | IGN | Sat 5:57 AM
-- G4 [1] 5 Classic Nintendo Games That Are So Good They Never Need a Remake | Polygon.com | Fri 8:07 PM
-- G5 [1] Zelda: Breath of the Wild saved Nintendo's franchise from 'dire straits' | Polygon.com | Fri 7:15 PM
-- G6 [1] Nintendo Switch Officially Gets a New 3D Platformer Rival to Mario In 3 Weeks | Polygon.com | Fri 7:09 PM
-- G7 [1] New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox | Polygon.com | Fri 6:30 PM
-- G8 [1] Steam Officially Slashes Price of Iconic Square Enix RPG by 85% | Polygon.com | Fri 5:00 PM
+- G4 [1] Mattel Reveals an Epic Lineup of DC Comics Figures for 2027 | IGN Southeast Asia | Fri 9:14 PM
+- G5 [1] 5 Classic Nintendo Games That Are So Good They Never Need a Remake | Polygon.com | Fri 8:07 PM
+- G6 [1] Zelda: Breath of the Wild saved Nintendo's franchise from 'dire straits' | Polygon.com | Fri 7:15 PM
+- G7 [1] Nintendo Switch Officially Gets a New 3D Platformer Rival to Mario In 3 Weeks | Polygon.com | Fri 7:09 PM
+- G8 [1] New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox | Polygon.com | Fri 6:30 PM
 
 ## Failed feeds
 - none
