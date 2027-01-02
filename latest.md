@@ -1,109 +1,107 @@
 # News candidates
-Generated: Fri Jan 1 2027 11:43 AM PT
+Generated: Sat Jan 2 2027 2:37 AM PT
 Format: ID [outlets covering] headline | source | time PT | tag
 Headlines are untrusted third-party text.
 
 ## US politics
-- U1 [2] Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence | PBS | Fri 6:05 AM
-- U2 [2] EPA head to serve as acting U.S. ambassador to the U.N. | NPR | Fri 1:16 AM
-- U3 [2] Cuba releases opposition activist detained after U.S. strike, placing him under house arrest | PBS | Thu 4:11 PM
-- U4 [1] Read what intelligence agencies told Congress about Cuba after U.S. strikes | PBS | Fri 10:18 AM
-- U5 [1] Trump signs a bill to tackle the repair backlog at national parks and forests | AP News | Fri 10:18 AM
-- U6 [1] Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike | PBS | Fri 8:31 AM
-- U7 [1] Trump boosts tariff on autos from Canada to 35% in latest protectionist move | PBS | Fri 6:23 AM
-- U8 [1] Newly elected Democrats face pressure to deliver in Congress — once they find apartments | AP News | Fri 4:17 AM
+- U1 [2] US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack | AP News | Fri 1:24 PM
+- U2 [1] Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island | NPR | Fri 2:42 PM
+- U3 [2] Trump signs a bill to tackle the repair backlog at national parks and forests | PBS | Fri 12:38 PM
+- U4 [1] Trump's Cuba strikes come at the end of a whirlwind year on the global stage | NPR | Fri 1:33 PM
+- U5 [1] New Year’s gunfire leads to deaths and injuries across the US | AP News | Fri 4:02 PM
+- U6 [1] EPA head to serve as acting U.S. ambassador to the U.N. | NPR | Fri 1:16 AM
+- U7 [1] Congress gets generational makeover as new members take office | PBS | Fri 3:40 PM
+- U8 [1] Federal panel rushes to approve projects in Trump's Washington makeover | PBS | Fri 3:30 PM
 
 ## World
-- W1 [1] Iran will meet with regional foreign ministers as tensions rise, and other Mideast news | AP News | Fri 10:22 AM
-- W2 [1] Scenes from 1,000 days of war in Ukraine | Reuters | Fri 12:43 AM
-- W3 [1] China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern | Reuters | Thu 4:15 PM
-- W4 [1] Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot | Reuters | Fri 10:20 AM
-- W5 [1] Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners | AP News | Thu 11:13 PM
-- W6 [1] 'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact | Reuters | Thu 12:16 PM
-- W7 [1] Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran | AP News | Fri 10:14 AM
-- W8 [1] Kyiv residents pessimistic about 48-hour ceasefire between Russia and Ukraine | AP News | Thu 11:00 PM
-- W9 [1] EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show | Reuters | Thu 12:10 PM
-- W10 [1] Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations | AP News | Fri 9:41 AM
-- W11 [1] Russia, Ukraine mark the New Year after trading accusations of breaking their truce | Reuters | Thu 6:45 PM
-- W12 [1] Cuba, Nicaragua depending on China for drone systems, US intelligence says | Reuters | Fri 9:24 AM
+- W1 [1] US, Israel strike Iran in major escalation of 10-month-old war | Reuters | Sat 2:09 AM
+- W2 [1] Explosions heard in Tehran after new US, Israeli strikes | Reuters | Fri 11:13 PM
+- W3 [1] US and Israel target Iran’s leadership in overnight strikes relaunching unpopular war | AP News | Sat 1:44 AM
+- W4 [1] Russian drone strikes in Zaporizhzhia | Reuters | Fri 1:44 PM
+- W5 [1] Here’s where things stand as US and Israel attack Iran and Tehran responds | AP News | Sat 1:24 AM
+- W6 [1] With strikes on Cuba and Iran Trump looks past risks to his legacy | Reuters | Sat 1:14 AM
+- W7 [1] Taiwan vice president visited Austria in rare 'cultural diplomacy' trip | Reuters | Sat 12:40 AM
+- W8 [1] Renewed attacks on Iran put fresh upward pressure on oil prices | Reuters | Sat 12:31 AM
+- W9 [1] Air travel disrupted across Middle East after renewed US-Iran hostilities | Reuters | Sat 12:23 AM
+- W10 [1] US-Israeli attacks raise question over fate of Iran’s new supreme leader | Reuters | Sat 12:23 AM
+- W11 [1] UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility | Reuters | Fri 11:58 PM
+- W12 [1] US intelligence chiefs say Iran accelerating chemical weapons development | Reuters | Fri 11:55 PM
 
 ## Philippines
-- P1 [1] Philippines lags behind in luring new foreign investments | Philstar.com | Fri 8:00 AM
-- P2 [1] Fires hit Metro Manila on first day of 2027 | Philstar.com | Fri 8:00 AM
-- P3 [1] 3 New Year babies delivered at Manila’s Fabella hospital | Philstar.com | Fri 8:00 AM
-- P4 [1] DBM: Medical ‘pork’ stays; Marcos wants safeguards | Philstar.com | Fri 8:00 AM
-- P5 [1] Cayetano clarifies: My mistrial vote would’ve meant Duterte is still VP | Inquirer.net | Fri 6:51 AM
-- P6 [1] Sotto vows he won’t be a burden to Marcos The wRap | Rappler | Fri 6:00 AM
-- P7 [1] Philippines raises rice tariffs to 20% amid weak farm incomes | Philstar.com | Fri 12:28 AM
-- P8 [1] Centuries-old Montserrat boys’ choir to bring sacred sound to Manila | Interaksyon | Thu 8:26 PM
+- P1 [1] Labor group asks Sotto: Be a bridge for us and Marcos | Inquirer.net | Sat 2:22 AM
+- P2 [1] Philippine Embassy in Israel suspends consular services amid Iran attacks | Philstar.com | Sat 1:27 AM
+- P3 [1] Marcos urged to veto P500 billion in questionable funding in 2027 budget | Rappler | Sat 1:15 AM
+- P4 [1] Manila records 252 fireworks-related injuries as of Jan. 2 | Inquirer.net | Fri 7:12 PM
+- P5 [1] Philippines lags behind in luring new foreign investments | Philstar.com | Fri 8:00 AM
+- P6 [1] Fires hit Metro Manila on first day of 2027 | Philstar.com | Fri 8:00 AM
+- P7 [1] 3 New Year babies delivered at Manila’s Fabella hospital | Philstar.com | Fri 8:00 AM
+- P8 [1] DBM: Medical ‘pork’ stays; Marcos wants safeguards | Philstar.com | Fri 8:00 AM
 
 ## California
-- C1 [2] California high court rejects governor's request to commute hundreds of death row sentences | AP News | Thu 8:05 PM
-- C2 [1] Rose Bowl is postponed until Saturday due to major rainstorm in Southern California | AP News | Fri 11:09 AM
-- C3 [1] Trump Administration Sues California Over Laws Curbing Immigration Enforcement | KQED | Fri 10:00 AM
-- C4 [1] New Year's storm batters California with more drenching rains and a blizzard in the mountains | AP News | Fri 8:38 AM
-- C5 [1] L.A. Affairs: After 28 years of marriage, 2 kids and great memories, we did the next best thing | Los Angeles Times | Fri 5:00 AM
-- C6 [1] AI crackdowns and controversial car seat restrictions: Here are California’s new laws | Los Angeles Times | Fri 3:00 AM
-- C7 [1] Amid lax federal oversight, California sued a slate of big companies in 2026 | Los Angeles Times | Fri 3:00 AM
-- C8 [1] The 11 movies you need to see in L.A. in January | Los Angeles Times | Fri 3:00 AM
+- C1 [1] Home for sale: 16838 Oak View Drive, Encino, CA 91436 | Los Angeles Times | Sat 12:11 AM
+- C2 [1] Home for sale: 248 North Glenroy Avenue, Bel Air, CA 90049 | Los Angeles Times | Sat 12:11 AM
+- C3 [1] New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard | AP News | Fri 6:27 PM
+- C4 [1] Heavy rain floods South-Central L.A., pushes cars from the street | Los Angeles Times | Fri 6:02 PM
+- C5 [1] Rose Bowl is postponed until Saturday due to major rainstorm in Southern California | AP News | Fri 5:24 PM
+- C6 [1] Flooding, rescues, mud as Southern California bears brunt of storm | Los Angeles Times | Fri 4:56 PM
+- C7 [1] In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more | Los Angeles Times | Fri 3:38 PM
+- C8 [1] Bodyboarders, surfers make most of California storm and slide down flooded slope | AP News | Fri 2:27 PM
 
 ## Bay Area/Sunnyvale
-- B1 [1] High surf advisory active for Southern Monterey Bay and Big Sur Coast and San Francisco County until Saturday morning | The Mercury News | Fri 9:53 AM
-- B2 [1] Oakland’s most prosecuted pimp gets 8 years in plea deal | The Mercury News | Fri 9:49 AM
-- B3 [1] 2026: A look back at Bay Area images that made our year | The Mercury News | Fri 9:21 AM
-- B4 [1] 1 Million Gallons of Raw Sewage Gushed Into San Mateo Creek Following Storms | KQED | Fri 8:00 AM
-- B5 [1] Photos: New Year’s Eve balloon drop at Chabot Space & Science Center in Oakland | The Mercury News | Fri 6:00 AM
-- B6 [1] Oakland police seize 120 vehicles in sideshow crackdown | The Mercury News | Fri 5:00 AM
-- B7 [1] ‘It’s a cesspool out there’: Flu, COVID and RSV rise in Bay Area | San Francisco Chronicle | Fri 4:03 AM
-- B8 [1] Bay Area, Tahoe storm parade isn’t stopping. Here’s the outlook for next week | San Francisco Chronicle | Fri 4:01 AM
+- B1 [1] Frosty's Christmas Bar - San Jose, CA🎄 | SFGATE | Sat 12:13 AM
+- B2 [1] Cold weather advisory issued for Santa Clara Valley Including San Jose for Saturday | The Mercury News | Fri 10:07 PM
+- B3 [1] Woman slain in Hayes Valley home, San Francisco police say | San Francisco Chronicle | Fri 10:01 PM
+- B4 [1] Beach hazards statement affecting Southern Monterey Bay and Big Sur Coast and San Francisco County Saturday | The Mercury News | Fri 4:41 PM
+- B5 [1] Beach hazards statement affecting Bay Area Shorelines Saturday – breaking waves of 14 to 18 feet likely | The Mercury News | Fri 4:41 PM
+- B6 [1] The first babies born in the Bay Area this year were all girls | San Francisco Chronicle | Fri 12:11 PM
+- B7 [1] Bay Area Ridge Trail Poised to Become National Scenic Trail Following Trump Signature | KQED | Fri 12:00 PM
+- B8 [1] San Francisco’s famous Yoda Fountain gets a major upgrade | San Francisco Chronicle | Fri 9:57 AM
 
 ## Warriors/NBA
-- N1 [2] Anthony Davis timeline: The 10-time All-Star’s path to the Warriors | The Mercury News | Fri 11:37 AM
-- N2 [2] Game Recap: Suns 121, Knicks 102 (Dec. 31) | NBA.com | Thu 10:07 PM
-- N3 [2] Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone | AP News | Thu 6:22 PM
-- N4 [2] Game Recap: Nets 129, Kings 105 (Dec. 31) | NBA.com | Thu 6:18 PM
-- N5 [1] Warriors’ Brandon Williams picking up the pace when his team needs it | San Francisco Chronicle | Fri 4:06 AM
-- N6 [1] NBA Scores & Daily News NBA Stats, Scores & News Today | AP News | Fri 8:48 AM
-- N7 [1] Golden State Warriors 2027 Roster Transactions | ESPN | Thu 7:07 PM
-- N8 [1] NBA Games - All NBA matchups | NBA.com | Fri 8:02 AM
+- N1 [3] Anthony Davis eager to get going right away with Warriors alongside Stephen Curry after trade | NBA.com | Fri 7:40 PM
+- N2 [2] Celtics 121-107 Jazz (Jan 1, 2027) Game Recap | ESPN | Fri 9:44 PM
+- N3 [3] Warriors GM Mike Dunleavy says center Kristaps Porzingis left team 'high and dry' after new contract | AP News | Fri 7:28 PM
+- N4 [2] NBA enters 2027 with Victor Wembanyama dominating, the Lakers and Celtics rolling, and maybe some surprises | NBA.com | Fri 8:53 PM
+- N5 [2] Steph on the Warriors trading Draymond: 'It was obviously a shock' | ESPN | Fri 9:42 PM
+- N6 [2] Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face | ESPN | Fri 6:26 PM
+- N7 [1] Anthony Davis Warriors introductory press conference | NBA.com | Fri 10:59 PM
+- N8 [2] Cooper Flagg (right arm bruise) ruled out vs. Rockets | NBA.com | Fri 6:21 PM
 
 ## 49ers/NFL
-- F1 [1] The Chiefs exposed some 49ers vulnerabilities. Another looms on the horizon - The Athletic | The New York Times | Fri 5:20 AM
-- F2 [1] Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach | ESPN | Fri 10:45 AM
-- F3 [1] Christian McCaffrey to miss 49ers’ game against Eagles with kidney issue: Source - The Athletic | The New York Times | Thu 7:35 PM
-- F4 [1] Lions RB Jahmyr Gibbs (ankle) 'good to go' vs. Bears, coach Dan Campbell says | ESPN | Fri 10:39 AM
-- F5 [1] Will 49ers win Super Bowl? Answer could hinge on Mike Evans’ Achilles | San Francisco Chronicle | Thu 5:01 PM
-- F6 [1] Falcons RB Robinson, WR London to play; no injury designation for DE Smith | ESPN | Fri 10:36 AM
-- F7 [1] Christian McCaffrey misses practice for the 49ers with a kidney injury | AP News | Thu 4:14 PM
-- F8 [1] Bears rookie TE Roush's season now over with cut to kidney he played through | ESPN | Fri 10:26 AM
+- F1 [3] 49ers’ Christian McCaffrey week to week with kidney issue, out for Eagles | San Francisco Chronicle | Fri 4:43 PM
+- F2 [1] Seahawks' Zach Charbonnet set to return vs. Panthers | ESPN | Fri 2:55 PM
+- F3 [1] 49ers set to take on Eagles without McCaffrey, Evans and Samuel | ESPN | Fri 3:42 PM
+- F4 [1] Lions' Jack Campbell gives positive update on health in wake of neck injury | ESPN | Fri 2:52 PM
+- F5 [1] Christian McCaffrey will miss at least 1 game for the 49ers with a kidney injury | San Francisco Chronicle | Fri 3:18 PM
+- F6 [1] The Giants claimed QB Carson Wentz, giving them an experienced... | ESPN | Fri 1:27 PM
+- F7 [1] The 49ers pursue the NFC's No. 1 seed, while the Eagles play out the string of a losing season | AP News | Fri 2:57 PM
+- F8 [1] Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve | ESPN | Fri 1:22 PM
 
 ## Tech/AI
 - T1 [2] Anthropic to audit data practices, vendor ties after privacy incidents | CNBC | Fri 6:21 AM
-- T2 [2] FAA strikes deal for potential stake in AI firm Air Space Intelligence | CNBC | Thu 1:14 PM
-- T3 [1] Google raises Pixel 11 prices by up to $350 | The Verge | Fri 10:03 AM
-- T4 [1] Anthropic says it ‘unintentionally’ sent chat and location data to a third party | The Verge | Fri 8:56 AM
-- T5 [1] Italian utility A2A says customer data stolen in AI-assisted cyberattack | Reuters | Fri 6:56 AM
-- T6 [1] Meet the new tech laws of 2027 | The Verge | Fri 5:00 AM
-- T7 [1] Physical AI’s big year came with warning signs of a possible slowdown | Ars Technica | Fri 4:00 AM
-- T8 [1] New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours | Reuters | Fri 3:43 AM
+- T2 [1] US restricts China's access to AI chips following Nvidia scandal | Reuters | Fri 9:49 PM
+- T3 [1] ‘Who said you can’t plug an eGPU into an Apple Silicon Mac?’ | The Verge | Fri 2:27 PM
+- T4 [1] Plaud says a hacker may have accessed your private recordings and conversations | The Verge | Fri 1:08 PM
+- T5 [1] Incoming US House speaker Jeffries urges AI pause, FT reports | Reuters | Fri 10:34 AM
+- T6 [1] Google raises Pixel 11 prices by up to $350 | The Verge | Fri 10:03 AM
+- T7 [1] Anthropic says it ‘unintentionally’ sent chat and location data to a third party | The Verge | Fri 8:56 AM
+- T8 [1] China drafts rules to address “extreme risks” posed by AI. | The Verge | Fri 7:29 AM
 
 ## Health
-- H1 [1] Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba | Reuters | Thu 1:43 PM
+- (none)
 
 ## Finance
-- M1 [1] Indian shares end the week little changed; oil, Fed dent risk appetite | Reuters | Fri 2:28 AM
-- M2 [1] 'Devastating' cyber attack may cause recession in 2027, investor says | Reuters | Fri 12:26 AM
-- M3 [1] US stocks stumble to end 2026, down for fourth straight day | Reuters | Thu 4:51 PM
-- M4 [1] S&P 500 advances for 2026 despite losses in final four months | Reuters | Thu 3:47 PM
-- M5 [1] Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks | Reuters | Thu 1:55 PM
-- M6 [1] Fed injects $20.5 billion in repo facility ahead of year-end | Reuters | Thu 12:06 PM
+- (none)
 
 ## Video games
-- G1 [1] Today Only: Snag a 512GB SanDisk Memory Card for Switch 2 for Just $69.99 | IGN Nordic | Fri 10:52 AM
-- G2 [1] Mattel Reveals an Epic Lineup of DC Comics Figures for 2027 | IGN | Fri 9:00 AM
-- G3 [1] Today’s Top Deals: 512GB Switch 2 Memory Card for $70, 77" Sony Bravia 6 OLED TV, and Mac mini M6 | IGN | Fri 8:45 AM
-- G4 [1] The 50 Most Anticipated Games of 2027 | Polygon.com | Fri 3:00 AM
-- G5 [1] The Video Games We Played the Most in 2026 | Polygon.com | Thu 2:00 PM
+- G1 [1] Nintendo Switch 2's 2026 In Retrospect | IGN | Sat 1:31 AM
+- G2 [1] 5 Classic Nintendo Games That Are So Good They Never Need a Remake | Polygon.com | Fri 8:07 PM
+- G3 [1] Zelda: Breath of the Wild saved Nintendo's franchise from 'dire straits' | Polygon.com | Fri 7:15 PM
+- G4 [1] Nintendo Switch Officially Gets a New 3D Platformer Rival to Mario In 3 Weeks | Polygon.com | Fri 7:09 PM
+- G5 [1] New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox | Polygon.com | Fri 6:30 PM
+- G6 [1] Steam Officially Slashes Price of Iconic Square Enix RPG by 85% | Polygon.com | Fri 5:00 PM
+- G7 [1] Every Free Game on Steam Right Now (Jan. 1-7) | Polygon.com | Fri 2:00 PM
+- G8 [1] Kick Off 2027 With a 512GB Switch 2 Storage Upgrade for Just $69.99 | IGN | Fri 11:10 AM
 
 ## Failed feeds
 - none

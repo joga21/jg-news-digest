@@ -1,193 +1,229 @@
 {
-  "generated_at": "2027-01-01T19:43:51.172942+00:00",
+  "generated_at": "2027-01-02T10:37:13.323490+00:00",
   "topics": {
     "US politics": [
       {
         "id": "U1",
-        "title": "Cuba signals potential for dialogue after U.S. strikes as Havana sees increased military presence",
-        "source": "PBS",
+        "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+        "source": "AP News",
         "outlets": 2,
-        "published": "2027-01-01T14:05:55+00:00",
+        "published": "2027-01-01T21:24:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFljSkZuU0FNLXdlUmNNalRacVZYb2drbktzZV9mejNvOUVULVFnN3ZxaUIzaUNpUFhVWjRiVU1sZFA5TlhJUnpoWW5FRWt5dUtPRF9JbVlTOVdKTF9ydk9CU1Y4ZTgybU80eXJubFRlaVhRZkRKZ1hZV3h0YS1lQ3h2SVF2MFNzRnlQZGJIYzN6RS1Rb2pVMHFJX2VGYUtQeS0tN01OU09TVk5TZUozaUZhMnJsYi0tRjFxSWJjeGowN1N3ZVFlVGtYdno?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5"
       },
       {
         "id": "U2",
+        "title": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+        "source": "NPR",
+        "outlets": 1,
+        "published": "2027-01-01T22:42:56+00:00",
+        "tag": "",
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island"
+      },
+      {
+        "id": "U3",
+        "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+        "source": "PBS",
+        "outlets": 2,
+        "published": "2027-01-01T20:38:24+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1hQRzhTUENrd1Y0amxPVjA1RWlBLXZSOExGY1ZBdUFiVXB0ZHV3NGRYVXNRV2pvWnNoRlhlbEJBSTNPX19qU05ZX0ZnVlBUZkh0bksyMFlFU3BFd01xSzYtTWNzNExNdmJrc2pVc0lVS1lsTlYtUnU5WkEwbjA3NnR5U25ETXRmMWNVOFB5MU5nSVB2dVJYbTB2eXVzV1hxU0F1bDhMaDdWbnBjVFp3YjkzNA?oc=5"
+      },
+      {
+        "id": "U4",
+        "title": "Trump's Cuba strikes come at the end of a whirlwind year on the global stage",
+        "source": "NPR",
+        "outlets": 1,
+        "published": "2027-01-01T21:33:54+00:00",
+        "tag": "",
+        "link": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage"
+      },
+      {
+        "id": "U5",
+        "title": "New Year\u2019s gunfire leads to deaths and injuries across the US",
+        "source": "AP News",
+        "outlets": 1,
+        "published": "2027-01-02T00:02:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0xwcE9Bc2hLMFc1ZTBFNF84NENKQXRUSXA1Z2FXa25rZWNLbm1IUEI5cU9XclNLS1FvbjZodlFOVDBMNmwzRHV4QVNQdC1zRzc2aUdoVUFhdDBlOFUyc0lYZE43RGFaS29XT2I2cm5kSWZMSGZ1N19SNDJ2TlhrN1lFWC1aQVVxWnhV?oc=5"
+      },
+      {
+        "id": "U6",
         "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
         "source": "NPR",
-        "outlets": 2,
+        "outlets": 1,
         "published": "2027-01-01T09:16:06+00:00",
         "tag": "",
         "link": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n"
       },
       {
-        "id": "U3",
-        "title": "Cuba releases opposition activist detained after U.S. strike, placing him under house arrest",
-        "source": "PBS",
-        "outlets": 2,
-        "published": "2027-01-01T00:11:59+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1NpNmY5aWU2RkNQRWp1UHdjSlhVaFVCOVU0bjl3czIxNS0td0xYcHRyaUhGbHE4c1RiaEhJNWViZFRoXy15M01PbjRWc21NY2JoSzkyNzBkODRkbDVxdUQ4a3ZFV18xa0YwbDltMk80TDBJYkUyQVoxSjZoOGdmMXkwSURPby1VZGloZVdPdkxVVENXVjNZbk0xYktSai05VUljZTk1Vzk3dEZpSzVSa0lOeFBLdHF6WGtlNEtIdEZ1elk?oc=5"
-      },
-      {
-        "id": "U4",
-        "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes",
-        "source": "PBS",
-        "outlets": 1,
-        "published": "2027-01-01T18:18:36+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NWWFFPTXgyWlNJRFZ0SV9rakRwQ3FXQVFCeHpYNWdrdmUyNTdYVUlCQ3N1WV8tOS00Q1VuQ1N1ZUJHc2tlWHkxN3JSNmlySGQ4T1lJbVVCMkN3MURnQk9rM0ZGR3U4NGkwMGZCeVM1VEpQR0Y3Z21yRlNQNDRjV0Vnd1dJdFlpeGwtMWk3T1NhWVZsenpfbkJNOVZVYWpaNno4eHRvdFJpODRsMnZIZHV3?oc=5"
-      },
-      {
-        "id": "U5",
-        "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
-        "source": "AP News",
-        "outlets": 1,
-        "published": "2027-01-01T18:18:00+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHhRQk9lLVJfU2RodGRmQXRGSTdNdzBnR2V3bnp5ZVNXMGlrdXFwZXp2YWdBZ3Y3ZVVZWUR2UV9JZnd6eC1fNXp2N2ZGTUZ4ZENPUWEzSW40dlpnUUFjODdkQS1GczI3VVVVZENmQUVMNkVIMlFQbHI3aDdyZzJDeGE4ZXpIajYxWjk0Qi10aFRjX3lhay1tbkxxMTRYeWxsbnc?oc=5"
-      },
-      {
-        "id": "U6",
-        "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-        "source": "PBS",
-        "outlets": 1,
-        "published": "2027-01-01T16:31:27+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORDJhU0pTWFVLX2lqOHZuRzY1M2oxVHVJb09waUxOTGVUbzFCUXotRW5qQzR4SjZjV2tad1dUekJUZFVUamwxa2d3MWlXOER5MGRMc1FFemw2VnpqcHZnRUFsUXpISXRSSGRKNEQ3VTdXaUJIb184N1VkR2FGQ3ZodTBsQlltckhYRWN0bVh2TERQVlBWSEZqTmEweFVIbWxGXzJOaVZvNUlvVEJtSENkRGpOaGxDdFZXc1E4SER4SWZ5QjlvOXR2UmkzVjJweXNNLVE?oc=5"
-      },
-      {
         "id": "U7",
-        "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+        "title": "Congress gets generational makeover as new members take office",
         "source": "PBS",
         "outlets": 1,
-        "published": "2027-01-01T14:23:29+00:00",
+        "published": "2027-01-01T23:40:29+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmNfbnd3eG1TMmhwSzdTd0NCZWRENjUtYmxHaVBySmoxckF6bFhXa0dublZNcWRXNXlsZmxMQUpGUXVFaWRRMzdYT053eFRxLU9hX2RFbGZHSHFoMUttZ1FDXzZCT0JoVnAzTGRteU5iOHpmNVEyWWtjUkI3NUJPblhuOEsyYTJ4QnFxWmRJcEVLXzRhM0xlQWxxUXNRU0xwUjZUaVpoN2dDYk9MemFB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2w2aDEwVEQ2RjRqeE1OUFQtdkYxX0lQS1Jaa0J0eUoxN2Y3RXVXb2JFX3VhMFNzTWRVdGZJOXJQSHFKU251RkVQQ2lNNVc3M3VZaXdlUWhOTHBISnZHZk5fNlRrbmNnaXJMODM3ekphbzFCQkFwbEN1eHB3UTd6NFlGWG9wZGpmR1ZVcEwxZERDZFF6amNxV1BlNmk?oc=5"
       },
       {
         "id": "U8",
-        "title": "Newly elected Democrats face pressure to deliver in Congress \u2014 once they find apartments",
-        "source": "AP News",
+        "title": "Federal panel rushes to approve projects in Trump's Washington makeover",
+        "source": "PBS",
         "outlets": 1,
-        "published": "2027-01-01T12:17:11+00:00",
+        "published": "2027-01-01T23:30:12+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDJZdko3QXZ5YnNLWjczRloxZWJ2YlAtYTdUc3ZpdDJ5c1pjZVV0Z0xtT2dkelFuQm1pMEMxN2tUTHAzNGYxVXZRMnMwYnEtVGV3TlpWdnRfaS1CMlQ0UVladnJTdl9HdHRhME15VmprV2stN2tWZ2xLSThEYkp3T09MVDgxYlpIOFNsUGwyTmRvcjdK?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2R5a0FFR2hxWUVOLU9pTGNnRU9yaEFKRndzY1F3dmM0UElOcXJDWHdKdUduSVFfd2VTbHk0bXRPdWpTakpnT1plaE9rdWRJT1NOTVVHZTFVRmllYzVTekp4N3FjT25RS1RKbThVVTdkTDRkSlowOE1vd0hickxiVGtRTEs2VWVmanRtdW95SmU5Z3FEQ2V1ekNaenA1UXk1OWNLU0xCSQ?oc=5"
       }
     ],
     "World": [
       {
         "id": "W1",
-        "title": "Iran will meet with regional foreign ministers as tensions rise, and other Mideast news",
-        "source": "AP News",
+        "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+        "source": "Reuters",
         "outlets": 1,
-        "published": "2027-01-01T18:22:00+00:00",
+        "published": "2027-01-02T10:09:07+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
       },
       {
         "id": "W2",
-        "title": "Scenes from 1,000 days of war in Ukraine",
+        "title": "Explosions heard in Tehran after new US, Israeli strikes",
         "source": "Reuters",
         "outlets": 1,
-        "published": "2027-01-01T08:43:19+00:00",
+        "published": "2027-01-02T07:13:07+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdzJQV2lrV05fMnkzaHQzRnVibkV3cXZYNm1jbHNSUW5iY3dfOG5ydnNMNExzcUJJRXVpdmxNYmR5T2JWMFNHTUY3VDMxb2xFOHRxalJOTXh6MFlGLTFtRndfSWsxaGhOS0FrY0FlbHBxTmE0SFFpeXEtV2w1dWV4eHFWdHRMMmxqQTNSQXl5b1VGNUEtV1V5MUxWcW9acVZfa0F2LWpYeTV2anFFeWhsS2tFSEwyYVJsLWVxSHBwcWdYZXB2RkFnSk9iY0dzajFBOVNHLWl5WVdCaXFJREN3dDVGbHZnQVlBTW96NTNfVW0xX3BWbEpvNWdlcDdfVkhZYnM4cGxIaE5LTUk3Yk5CVw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPdnREeXgxVHdTeUxrZTQzVGtzbEtxRVljSGwyR2wwaU1Sc05zajRWM1hyNnhGRXljd3h6MlgyaUxRN1dZNUo5SGRRcUlNMkhaVXVia191eUMtZkZTLWNrWnhfZGtsNmM?oc=5"
       },
       {
         "id": "W3",
-        "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-        "source": "Reuters",
+        "title": "US and Israel target Iran\u2019s leadership in overnight strikes relaunching unpopular war",
+        "source": "AP News",
         "outlets": 1,
-        "published": "2027-01-01T00:15:14+00:00",
+        "published": "2027-01-02T09:44:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5"
       },
       {
         "id": "W4",
-        "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+        "title": "Russian drone strikes in Zaporizhzhia",
         "source": "Reuters",
         "outlets": 1,
-        "published": "2027-01-01T18:20:27+00:00",
+        "published": "2027-01-01T21:44:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEZtRVlxT05YSXNyNTZjZ3ZGc0JCTWUyUFBEb1VEWDFpazdGbDNNNnh3QUd2U2N4SkRoeWZORFlYdTZFSmNSOUdQYXlnMXpwbXhvbE1hRHBCZFhfd3BNNHdvNFFGRXdqd3NmU1NLWE9Ea1ZqdzNFbER3Vm5jUEVCX285MlB1QTN0dHNtazJzaEViR1RNdDBVX2JfSQ?oc=5"
       },
       {
         "id": "W5",
-        "title": "Russia and Ukraine enter 2-day New Year\u2019s ceasefire and swap hundreds more prisoners",
+        "title": "Here\u2019s where things stand as US and Israel attack Iran and Tehran responds",
         "source": "AP News",
         "outlets": 1,
-        "published": "2027-01-01T07:13:00+00:00",
+        "published": "2027-01-02T09:24:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5"
       },
       {
         "id": "W6",
-        "title": "'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact",
+        "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
         "source": "Reuters",
         "outlets": 1,
-        "published": "2026-12-31T20:16:45+00:00",
+        "published": "2027-01-02T09:14:16+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5"
       },
       {
         "id": "W7",
-        "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
-        "source": "AP News",
+        "title": "Taiwan vice president visited Austria in rare 'cultural diplomacy' trip",
+        "source": "Reuters",
         "outlets": 1,
-        "published": "2027-01-01T18:14:00+00:00",
+        "published": "2027-01-02T08:40:32+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5"
       },
       {
         "id": "W8",
-        "title": "Kyiv residents pessimistic about 48-hour ceasefire between Russia and Ukraine",
-        "source": "AP News",
+        "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+        "source": "Reuters",
         "outlets": 1,
-        "published": "2027-01-01T07:00:00+00:00",
+        "published": "2027-01-02T08:31:56+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRjd5a1lfMkw2ZnJsZllqVGd2QVBoRnZ6NHV3dUdUY000UTBYWjIxaG5RRnFpU1JIaW5BTTkxRFQwNWZPa2VNbV9tVndTLVZWVVVNdjdYSWg4ZEVJV2VHYlU4bTVXd0c1aGt6U2pXckE1RzJYRlpab2NTQmNEODlseGNzOEJldHdwRk1UR0ZvTFdGcnZWRVJkVkJMZDBFN0Jtb3I5V2cxMmhiSFhlUXVseFgxQWlnUG9nMGFBc21JamIyd1gzVUZ0cnc3Qm1NSm12?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5"
       },
       {
         "id": "W9",
-        "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show",
+        "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
         "source": "Reuters",
         "outlets": 1,
-        "published": "2026-12-31T20:10:27+00:00",
+        "published": "2027-01-02T08:23:25+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5"
       },
       {
         "id": "W10",
-        "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
-        "source": "AP News",
+        "title": "US-Israeli attacks raise question over fate of Iran\u2019s new supreme leader",
+        "source": "Reuters",
         "outlets": 1,
-        "published": "2027-01-01T17:41:00+00:00",
+        "published": "2027-01-02T08:23:20+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5"
       },
       {
         "id": "W11",
-        "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
+        "title": "UN watchdog IAEA says Iran confirms attacks on Fordow nuclear facility",
         "source": "Reuters",
         "outlets": 1,
-        "published": "2027-01-01T02:45:08+00:00",
+        "published": "2027-01-02T07:58:45+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5"
       },
       {
         "id": "W12",
-        "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+        "title": "US intelligence chiefs say Iran accelerating chemical weapons development",
         "source": "Reuters",
         "outlets": 1,
-        "published": "2027-01-01T17:24:20+00:00",
+        "published": "2027-01-02T07:55:38+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5"
       }
     ],
     "Philippines": [
       {
         "id": "P1",
+        "title": "Labor group asks Sotto: Be a bridge for us and Marcos",
+        "source": "Inquirer.net",
+        "outlets": 1,
+        "published": "2027-01-02T10:22:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDJ6YzA2ZFpKZFQ3QTdHTVFBUUxTcURaTGRiZ3ZnbTduRGd2V01QdGhVekhJQVRudGFXLWlHeHlZd2F5RF9aeVZwYTczbVBRQ0t0ZGxYeG1laGtRMmVhYWtFOVFaNm1QM2EwRjZCaHRyQ1FKeDdvOFc2MVpaLUMzb1FnX0Fmc2hhcm83T3Y1ZTgwSjJT0gGaAUFVX3lxTE5ubWlOTWpvX25RWDZXaGQ5dk1vWHB1YWhGcll1TWNfc1JUekpFVV9CYmVxMV8zQTJadFBKVC1HYnJrNEp4ajkzSmY3NHlnbDdwU3JCUlZZcFpxWG1qVW5tZVVhUXlBejJCN1FIbTM4MTdKcDdCN0VkQml4ZkFCdFU4dTd1N1J1aHdOQzYxdlhzNUQwMi1HUnZMTlE?oc=5"
+      },
+      {
+        "id": "P2",
+        "title": "Philippine Embassy in Israel suspends consular services amid Iran attacks",
+        "source": "Philstar.com",
+        "outlets": 1,
+        "published": "2027-01-02T09:27:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEZCRDJsd2M2YVloWlZlOEJYX0dXMjBkTXBnUGdrN1hrQXNrb2RGR0IySUFwMEl3a3FJRWY5V0J5WFZjRkt4U2l1OHJIV3ZCNGZDQU9mMVhCampKbGQ3QVFDNFdyOEdEVmNXVUxmU2FTVElPLTR1Tmo2UkFIaWw5UGxXcjNvdGZiN1p0VndTSS03N0pBdzg3T01PdzJEZ0p3N2VoVm1kbGl6VlI5RGNrNFdyZDRZWF9KN2Eya3QzMWRCUdIByAFBVV95cUxPNFBpQUNMUDVKY1lNWVJUMTFRVFIwbmZkTEk3TVVTVlNqTzUwcHNBSXA0MUlzSHBRaHdUREhGUTBCaC1kbXNZSjB2cVFZUFVSekxXSzRqOVdkSl9maWtrRmdzVmE0endNOE83QW9PdHh4eFhBS25HOEFuWTN5NWYzTVRnU0h2MTBoVjdwNEwyVWhKNkR1eDBDZW11Q28xQXhYMkluYlNvUjBBRTMyTGczMWdzdFhmUlpVVlYydWtuM0dBV0NtLXFaVw?oc=5"
+      },
+      {
+        "id": "P3",
+        "title": "Marcos urged to veto P500 billion in questionable funding in 2027 budget",
+        "source": "Rappler",
+        "outlets": 1,
+        "published": "2027-01-02T09:15:34+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2FRa3FKTzRadDhfcV9FVnFabUtOUGpkN3g5aG9GM3BXUkxpeUJwaThhQVZ4NmRWbzVHU09mXzRPYWxiR1Y4Q1pULUJ4M25odnVLRVJLMHZHZkMwemtrSklnX0p2cUwzX0I5VTRIS3hGZUpxemZoYk8zby0wZjBzY2ZPTWpTbzJy?oc=5"
+      },
+      {
+        "id": "P4",
+        "title": "Manila records 252 fireworks-related injuries as of Jan. 2",
+        "source": "Inquirer.net",
+        "outlets": 1,
+        "published": "2027-01-02T03:12:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2lGbE01YWQ3SklHSUl2MVE1ZGxCaEw0SjB5UWRwWERjRklUWFNkamhNaDl5WG9tbUZKRFBYMWdvdllIN2tvaC1tM0N1X2licDBWVmJScmY4RkoxczJTa1JKMHU1bUZIMlFNUWpEQnVqY0l4MnczdFZEeXdmUUhzYjhLTHJIRzUtZFNta3ZPSG4tblYyNXRWWXVIbw?oc=5"
+      },
+      {
+        "id": "P5",
         "title": "Philippines lags behind in luring new foreign investments",
         "source": "Philstar.com",
         "outlets": 1,
@@ -196,7 +232,7 @@
         "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnR3X0lhR3JEb2xydVFNNlBmWWhESmY3YnJ1RGkyM0c2bTFGbnA3NHNVX2dGMFFVQVlHSTA5MVZ4aVNqYjVfTWNtQWpkd0RTMENfUzRzZnM3OG5nWk53aXBCTUM1TlAzU0JDcjREWDRkVzk3NUFQbWhoc2Q4SXV6SHFEeWhGZmlQeFJKLU0tYWVDSTQzWVBpLUU1ZzktQkFxYkVkN2FVcE05QknSAbIBQVVfeXFMT3BQUDVCVmxTVkthOEw5MU9mb1Zjb2c1bXl4YVhNNU9lSUpyaXpkZklMRDAzZ19xdEhGbVdiM1d2TXJhZzhsQTlFQTNKUGFDTkJlWUlSWkt6cFVhcVA5MUNfMEdxcnk4RmszOVVUTVE1M0dzM2xLUGQ5WVNkQ3hnUDhiMWdpb2NQY1dFanVVckNxY0dEMENHUENFMWwtOW0zREQ0aWtudmp5VW1iVHNhT3V0UQ?oc=5"
       },
       {
-        "id": "P2",
+        "id": "P6",
         "title": "Fires hit Metro Manila on first day of 2027",
         "source": "Philstar.com",
         "outlets": 1,
@@ -205,7 +241,7 @@
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3pWeG5Ec0g0VjVMZ2lKbkpqZElUbG9sVTNHSTZTZU9XMk1hQ0Z5YXVySUhVdElRaUdVbTVhdGhXNGFudTEwSnVBV0ZQMmt0dF9UVjE1S2JwOXJrZHNqU1A5ODJjVFpqdXNwLUZ2b1Fnd1loMXlURDFNdnE0Mll4QmpJNUtYTlBtczdpMG1yaXItQdIBmAFBVV95cUxPRGpURDUwVFgtaFlGUzNvQ2N6OWtwWElIWEQ2NmZmYTh0ZElHVmxTb2NET1RITWJSc3RNM0ZGaDZzaDl3WDJiWGpNb3pZRzV6OExWQ3ZRaS1ULW5ZMDhHdDhKeUtWMWthcWJQTXljVHZZTWRkS1Q2aFEtelBNNElnUVRybkE3V2tRajh6N3Q5bFhTVnZDejhDXw?oc=5"
       },
       {
-        "id": "P3",
+        "id": "P7",
         "title": "3 New Year babies delivered at Manila\u2019s Fabella hospital",
         "source": "Philstar.com",
         "outlets": 1,
@@ -214,345 +250,309 @@
         "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTVNRXd4cnZIcjgxWnh6Q0RpWTNCZUNCMlEwNG41LUVMd3k5N09odENMVmpOU19GaVlDRWcxQTk0dlprNnQzbmNhRUJpdTZxbEpRdi13LUExWU8yXzFudDY1S2xWYnFFc21jS2cxYjV0Tm5JbTVpNmNQYWNOWkZVUjdGdnZDS0h0NWhmUE5jaVNpZHpIVlBGVDBzT1pWbW1CeF9NQkh5V0g3d9IBsAFBVV95cUxOd29Oa2pFNE0ySGhPMzVjQ2otMzctaEJudkZzX1RtRjd6TDVYZ3JrdUktRnFyMEVKNE81RDBSM3o2VlFrTU9DYWNCemJjby1yUlBMQ1I1NC10a0hCTkVpcVE1aHQ5dWo4US1yT1ZEWnJIdU1Gdi1qZnJCQ3Zfb2RyeXVjZ1RsWjNuQm13VnNrdGhtdVRiQ3lQdExSZy1hT3hQMmJLSVBCSDl6RHlldURXSQ?oc=5"
       },
       {
-        "id": "P4",
+        "id": "P8",
         "title": "DBM: Medical \u2018pork\u2019 stays; Marcos wants safeguards",
         "source": "Philstar.com",
         "outlets": 1,
         "published": "2027-01-01T16:00:00+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHZpNU82Z0NHaEZ5Q2U1LVdCRUpFZmJpRUNZQ2ZHQmZ2aC1VcTc2WWduWnhkWTYweE9IUDNIWU4zQ1R2bWMxVFpBSFo2OE9MR1ZyYzNvanFDdDVacTZvOTlEY2c5ZE0tbjBNY2RXVkFvTWlpWkdLM2Ywd2VTdldZbHZKbnE4WlhZWkJMS1FKRGFJT283MVk5VWd6VEMxLV8xM1E?oc=5"
-      },
-      {
-        "id": "P5",
-        "title": "Cayetano clarifies: My mistrial vote would\u2019ve meant Duterte is still VP",
-        "source": "Inquirer.net",
-        "outlets": 1,
-        "published": "2027-01-01T14:51:00+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQemVIUjh1bllCSHpQeWFGdlRxbXdBNkw3VnM0WmZFS3ZLRlFhWkJJOVJ3OVBFLW1DX1RjVGJadTRhZ2NuUDJncTg0MzZ2bFpZYjZzYVpfbElaR19MUktfVzUzRFZNcFpvM3B0dEhZN0VzZU1YYXVsRmVxRHB4dHVEd25Odl91cmlOTTZjNlgwSWRtWjRtXzd1YktnaHpGcFYzTlhYa1BWUWxvdknSAbABQVVfeXFMT2lZbVFpWEFpbGxSdkMxM0JUc25CRkxmbGl1M3BpekRRYXNobzJhbjNlT2RSNkpBVkZKcEFsZ252WUI2dXJVLU0yN3A1UGo0QWdKSmhxR1VQTVhoQUNDbHF2NUg0YV9GRTBnYUhEVXktNXh2cm4tdkJUbFRrRWtxQnVKVE1WV2ZxUmE0N0R3cU95VlZua0djdDBCRXZnNmU3SnFQZlh1ajFXQnhiMnhOVUY?oc=5"
-      },
-      {
-        "id": "P6",
-        "title": "Sotto vows he won\u2019t be a burden to Marcos | The wRap",
-        "source": "Rappler",
-        "outlets": 1,
-        "published": "2027-01-01T14:00:00+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RSDB5ZDFvSVNqaDhtQzV1enAzMk9iVGZmc3N0eXVEYzVfV2dGbkFQLTNqUS1DdUpmME41aS0taklKeWhfZXNmUDNNdXYtZF9SRElOcXJUNW81Qm5LUVRKV2h5Nzh4aDg?oc=5"
-      },
-      {
-        "id": "P7",
-        "title": "Philippines raises rice tariffs to 20% amid weak farm incomes",
-        "source": "Philstar.com",
-        "outlets": 1,
-        "published": "2027-01-01T08:28:00+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzFwUUs0WG5kc0J4UjVPQ2tUaWpMVGZoLUI2cnNOcmhyVG9JdlZyOTlEcU83V1BTYVFPUkotaTVVMlZfSFU3MGVxMGJqNk1TbEwzNGFpc2JXdmFlM1dOcXI5NFQwTlVjVlowTXNjWUhDNG5Qem5kb1lZRl84MnNzMm8tRE95T0pNWGJfaWpZSXZIMTFFUVVHNXBPalNGdWwxTGl2cnFzZGY0d2FYbi1MeXFVOGpuWFQ3M05KaDk4Z9IBxgFBVV95cUxQeXdRQUwyVkw2VS1YS2E3UDBpYkU0SzBsNWpDdk02R19zZnRTY3NoYUFOcjZleWJkLTNzQV80cTd0ZHpzNkZCeXh4eVNhRWd0cDlUZ1ZLQWhONFFwM1dYN29IVEZITUhsZHk3bktWdk9ZX2VlUFBqTzVBZGtybEU1Z2lEbkFRUmVhNkFLR1c5Q2JxN2VIcklaNDRpVzFOVVhETVdpaGVrUDVLSkhITHRYbEpkMTF1LWI5VlczSUhubS0wdmUwbWc?oc=5"
-      },
-      {
-        "id": "P8",
-        "title": "Centuries-old Montserrat boys\u2019 choir to bring sacred sound to Manila",
-        "source": "Interaksyon",
-        "outlets": 1,
-        "published": "2027-01-01T04:26:09+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ1ZMX1A4NWg0ckhteFZuNmJFX3RLUU1Jb25zZWtQckJPUEM3OF9tSm5qNkdRMS1CS1MtbUFwNVdldTltNENvZHNqU1lJOEZ2WEcyc1lkRzE4VW5LcTlkQ3N0VnA5S0p2QUk5dVpJa1ZXR2JPcmtTTlVVVkdackZIcFRsTlo2TF9RR3pDcktYSjhTVldSUThaOU0yLWw3Nk5rVXlDT1hDM0E4WWpjTDhQRVNkaHhWUmtvS0pMYWtjNXBwbHFVQ0RWcWxOaEJiTDZYbWNz0gHYAUFVX3lxTFBHMTZ3Q0NrVERoelo4bXMwT2hDWTA5T2I3cGlGWl8ySmRIQzRuRXl6ZGkxdkxmbk9MYVZmWDBHX1FxM3JROWhBQjZiYTJOUXRBbGtoSVBTaVg0eUJYRmdUUmJqRXFfeFJCWUxObms4Wjh3VFJ2cEx1ZU9nNDV0T2VHMGdSX1AzWktOczhKVDNUX3Q0aFZiQWRBS3I2dG9yWEthSGhPTnRSWllxZHBFZ3lydWFqTURuanRWTXpWZGp1cW5mZjdGSnI5Ui0zQ2JDMGUxM1kxZm5lYQ?oc=5"
       }
     ],
     "California": [
       {
         "id": "C1",
-        "title": "California high court rejects governor's request to commute hundreds of death row sentences",
-        "source": "AP News",
-        "outlets": 2,
-        "published": "2027-01-01T04:05:00+00:00",
+        "title": "Home for sale: 16838 Oak View Drive, Encino, CA 91436",
+        "source": "Los Angeles Times",
+        "outlets": 1,
+        "published": "2027-01-02T08:11:38+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVUhzb1ZvaUJpdVc4WElHb3FpTjJWUTdqX3RkSUllNndWdUZaTERBZUlyR0FYRXhzUFhScVZuM2ZtdDBiUFdhUjFkMFo5UVhCZ2ZYeVNjU2tmcVlCT0M3R2ctY2c4VjFkeHdNeGs0U1pEVkNzdlY0U2ZXbzNONWJZYmFIN0VwTzhFbDJ1aWhlNm9yejZDTElpa3VNWVJDZw?oc=5"
       },
       {
         "id": "C2",
-        "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
-        "source": "AP News",
+        "title": "Home for sale: 248 North Glenroy Avenue, Bel Air, CA 90049",
+        "source": "Los Angeles Times",
         "outlets": 1,
-        "published": "2027-01-01T19:09:00+00:00",
+        "published": "2027-01-02T08:11:38+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHJWQnFGejY3eWtnQmhrdDFZZmRMWFZZVlpHazdZendGSjRkT0lma2lBdjdES3JLdkxWWXA0c3oxcDJrNUZKRXUzSnF5bjZJc2RtRlNvWjFIQkNPSGtvOGV1TTV4RnJobmJZdUFWc056aFJVVkZiVktHR3dheE1SS1BKVENzWGFGXzF0Q2pkdHhYaVRFZ3plVjZCYVpRYVdwYWxkUw?oc=5"
       },
       {
         "id": "C3",
-        "title": "Trump Administration Sues California Over Laws Curbing Immigration Enforcement",
-        "source": "KQED",
-        "outlets": 1,
-        "published": "2027-01-01T18:00:00+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWh3a2dGb3FnblFPa3g0S2lkc2o4WFRSYnJGQmxrbWI0OFItY0dTZDYyeGhaeVFJZHNVQXZldk1UOWpqcWJDcWVwSkNXMjFBTk1mYjE3bmFkbDhkV0NBVFd6UThpYnEyVnVyOVpzY0lmMy1rMUZxdjBWZG40dV91Z0ZLX3d0Y3VfVUllaFFkb1lWU3oyMkxCaEgxbHNXZ251bEdoNmZhRmc2MDZDNnhwUXJVMA?oc=5"
-      },
-      {
-        "id": "C4",
-        "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+        "title": "New Year\u2019s storm batters California with flash floods, tornadoes and a mountain blizzard",
         "source": "AP News",
         "outlets": 1,
-        "published": "2027-01-01T16:38:00+00:00",
+        "published": "2027-01-02T02:27:00+00:00",
         "tag": "",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5"
       },
       {
-        "id": "C5",
-        "title": "L.A. Affairs: After 28 years of marriage, 2 kids and great memories, we did the next best thing",
+        "id": "C4",
+        "title": "Heavy rain floods South-Central L.A., pushes cars from the street",
         "source": "Los Angeles Times",
         "outlets": 1,
-        "published": "2027-01-01T13:00:00+00:00",
+        "published": "2027-01-02T02:02:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPakowbnRJM0NvWENDX2ZXSVdqY2I3VlFzckJiRjVwMmttbnpJcXdYblNhWTVpZTRjZ3VNZEI4b0haNFFFVVQwbW9Dbkl2Y1dsUU01bmY0YlpaZEZQQXprNnVUeS1WNDJNY2RidWQwSUpORlVNS25mTTVNMTgteGpBaGNab2NRUHJ4azBGRlVVVHZaSDM0UHRIbkZtWkw4dDNCOF9PNHlUZUF0X0o1SHFhU0pPTVFYOGg3SW5XdUhzYmFJUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UUTg5aXpJTHJzNWpYWmFiUFVNN3ZmMzdTNkN0TDdEelJLeGtWMkV5SGpBZ1JzakJrRHVCcDk0ZE5IejNiUU0zNmRpQlNoXzFmcTNnanMyTGY4UHMtYjFvRHRNRkVIZ2Z6OUdtajhMYTdBUQ?oc=5"
+      },
+      {
+        "id": "C5",
+        "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
+        "source": "AP News",
+        "outlets": 1,
+        "published": "2027-01-02T01:24:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5"
       },
       {
         "id": "C6",
-        "title": "AI crackdowns and controversial car seat restrictions: Here are California\u2019s new laws",
+        "title": "Flooding, rescues, mud as Southern California bears brunt of storm",
         "source": "Los Angeles Times",
         "outlets": 1,
-        "published": "2027-01-01T11:00:00+00:00",
+        "published": "2027-01-02T00:56:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbm1LTU84ZjdObTRXMXJtVjdfcDNpT1JQYWJfcnQ1OVBsMnVrU0RJWFFDblZteVRxMVhwRFcxc1BLR3NfTWIzOU1RNDBqWFFwZEwxME1rMlhyY1ZOTHRZVnlPQWl6cnZXT0Q5Nk4tbGNiR0xZUG9pMEh6ZGRZdnc1b25DQ0oxOUhmUGU1YUNndU5heXFHb3VLc2psYlJPSWZGZktzTV9GbjBJSWN6MHE3OFFXNWVtZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPTUctSjktRHQ0bEIyM2FLaHpjVXVyWWJNR3dFRlFmSG1FT3VtTUFkOGhRX1B3U09TWU93N04yQTV3OXc3bkhwbTNHc1RPd3Fxa2E0X0FXSGZENzk3b3pUeFVHNUJGUnVaVUkyNm5tRldESHoyaUd6RTc4Zi1WYnc?oc=5"
       },
       {
         "id": "C7",
-        "title": "Amid lax federal oversight, California sued a slate of big companies in 2026",
+        "title": "In outgoing move, Newsom commutes 167 death sentences, implores California Supreme Court for more",
         "source": "Los Angeles Times",
         "outlets": 1,
-        "published": "2027-01-01T11:00:00+00:00",
+        "published": "2027-01-01T23:38:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXIzOHVseWc3NmtOSnV2cTBQTi1WRVpwM1BfZ1lDazY3R0RQTEhjZF9DNnZNSXkzS2JWZ1dTbE9TR2hMYUF1NzdnX0xwTVBDUVowbGVHR19XNnRJRVVzVGxqLWZvdkpMd1FmSThYd3ZLQUhCdFI0UTZGc0ZwZ1hCWGpyMHpWNVBCS1dKSGROUmlYd0RzNVh4WWZsSU01TGppdU8zeVlxemM0cjZCeWRSVkhybGd2Szg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJDRXVSTXRGbmxpVVNZc2VtMDV5ME5Fa2R3N1Z1R2ZkczVBMmxnU3R2ZTJwMnVPeFNyUk4xVkJ5SW5YbXRWNXlyVnFGbmN4MXNEMW1UUTdwd2VXQkxfMkxSLXlBSTFZQVdRczNXVjBxWm1XYUFfbTFkb0lCc3BzT0l0TkoyLW9LdzNyRElNUzJtMlhYdFA2YUVtV200TTNWQS1oVXhtajhMREJXRWdrSTZBMUpPTWc0?oc=5"
       },
       {
         "id": "C8",
-        "title": "The 11 movies you need to see in L.A. in January",
-        "source": "Los Angeles Times",
+        "title": "Bodyboarders, surfers make most of California storm and slide down flooded slope",
+        "source": "AP News",
         "outlets": 1,
-        "published": "2027-01-01T11:00:00+00:00",
+        "published": "2027-01-01T22:27:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0J6akd3OTZwczh4bHNpS29TX08zNTB3UTFFX0Mxb183cHZoazREQ1o4NHp1N1JZUDlDeUEzb2Jra1pDbjQycS1HREprS04xOXo5cTlpN0oyTl9uY1FSU0U3aE4yUVBya0RkcHk2WXNfYXFyWXE5cTAxbmZUN01SV2EwQ3JzNVNvM2FXQkg0Q0lGOGdJVU5VUmZiMm5SSmZVR19TblpzMklKdm53c0NWajlQSXE5eWlmdzExMl9oNWpMNkRxQ2ZEMkliMXAzVjA?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWkZkTFJXb0FUczBuR0xka05rcm45alRFMkgwa3g5WVBFZ3pwSDl3TGppX01sY3p4ZGIxaU5kWkFQeEdWc1B0UmlLcHp0MU5xdm1HeWF0djBKQ1h6dzc1ZGdrVzk1V0J5MmpvRkhIRFgwWTJRVFg0bzVNVk4zNkVMTFgyaENLODZuZlpXZENEYkdRTGh6TjBwbXhUVE1rdTBWVG9Lb0g2T0xJcldlbE9IMTU5dnJ4ZHlhN2hQS1JVa0l4MElZVURodHJaM3IzUHZnaW00?oc=5"
       }
     ],
     "Bay Area/Sunnyvale": [
       {
         "id": "B1",
-        "title": "High surf advisory active for Southern Monterey Bay and Big Sur Coast and San Francisco County until Saturday morning",
-        "source": "The Mercury News",
+        "title": "Frosty's Christmas Bar - San Jose, CA\ud83c\udf84",
+        "source": "SFGATE",
         "outlets": 1,
-        "published": "2027-01-01T17:53:58+00:00",
+        "published": "2027-01-02T08:13:08+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVU90WXlCLVpWWXpzZURqVl9rbFhSTnByOV81WGktOHpnLVR2LTJHa184emVzQWdkeE94cTdIekdiSVhNVW1YRmJhVUtoTnltWjRZNWZ0M0JfOVZVSDM4R3Z5aEVFbDNtcnBLa0tiVG5RemVtazlERXJOandsTHB2dWhUSlVmN1hMbm1yb0h6elBKTHc1aHRUSnlUUTBWdm5acmhqcUpWTU1FTll0aThLYmwtNEJYeGtzZEppSm9JS2NQV3QzMDFVZTdMQzVzc3lfTWFBcTl6Q2c2czcxVWJMUUZsU3J0cERSS3dabXd3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3podVNETXhjektzVTBFVVV4alE1elJIQm1GZlhTU2Faalh2VjRJWUdnbG8tRVR2V0NvZFZFNGRhNEQzczBoUEVKT3BGdE9zQW04a19rSXJXQ2UtWEJwZ2VCOUdiRXkxb01sNUtwV21vQkN4eHpTNXdMalVfWGo3dVBHTHE1a3czTklPS09xbWJCeUY5Ul8yQW1Zc0lfSjBtX3hUY2oyX3VsSnh0?oc=5"
       },
       {
         "id": "B2",
-        "title": "Oakland\u2019s most prosecuted pimp gets 8 years in plea deal",
+        "title": "Cold weather advisory issued for Santa Clara Valley Including San Jose for Saturday",
         "source": "The Mercury News",
         "outlets": 1,
-        "published": "2027-01-01T17:49:18+00:00",
+        "published": "2027-01-02T06:07:16+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMG9JYjhzR2RZWVNzR0taOE9oZktGckZKVWZaVFRCZWRKSUVmSmhCY2o1Y2ZVa2VHcVBCenBKUWJYY3JDSUFaSXFENlZvQTc1V2VvRHp5SUdza1M5X3FaQkNZNVY1UmNIenc5dWpFei1hU1ppMG5RSkZEODFKUXMwYWpOSmVvYk14eTc0YU4tY1ZJU3pZNnpHVS1obw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzBoeF90Um1aMmwzNWZiRHlnWFNzYWFjRjQ0d1lMalJCNGF1V0cwVWF5WGRab1Qyd2xMUnBjUVZsWmRfWUU4SE04d0FDRWg4YzltV2pQejNBS2RSbWJJdlpSVU5RRklqaW5qemtVdEJHTmtweU9DejJueGd3TldEOVQ1MVduOFVrMzNmcVRBalFiTFdKNE9jQ2s5dUZXNW5lMloxSTZSSzRfY2JWeVJYUWN3T01QV3VITFQ2SHdkQUs?oc=5"
       },
       {
         "id": "B3",
-        "title": "2026: A look back at Bay Area images that made our year",
-        "source": "The Mercury News",
+        "title": "Woman slain in Hayes Valley home, San Francisco police say",
+        "source": "San Francisco Chronicle",
         "outlets": 1,
-        "published": "2027-01-01T17:21:25+00:00",
+        "published": "2027-01-02T06:01:54+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNE5odFgtamNnNnpob0VLTm9JOXJ4N19qbXFnajhCdWwySEVTM2JwOVJmNVFQRmpicEhoRUtKM2dVY2RHZzBRMzQzbVZsUUNETjJiMW5Lb3J2X0ZoY2JLMDhZd1JNU1JJaVRqYWlwZ0IyLWk0bmxmbXlhalF6ejRVUy1lX2JXX1RIZkhXb3dfYXJ1SEZDUWN1RFR3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHBuYVk3b3JpWjRfczF3VFZ0QnlEOHF4a0FkU2xBaE1iSjZSN05GWm5NNnc1YUJYWW9reUhjcnkwejBfT01uZ1gteDlpaEwzU2lzd0Uta0pYRkZEc1ZEZmFvbUhPdFNPbDk3V2t1WFVWN3hnYWlOOHd0SXRDX25Eakd4N2xaZw?oc=5"
       },
       {
         "id": "B4",
-        "title": "1 Million Gallons of Raw Sewage Gushed Into San Mateo Creek Following Storms",
-        "source": "KQED",
+        "title": "Beach hazards statement affecting Southern Monterey Bay and Big Sur Coast and San Francisco County Saturday",
+        "source": "The Mercury News",
         "outlets": 1,
-        "published": "2027-01-01T16:00:00+00:00",
+        "published": "2027-01-02T00:41:43+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlpLTGpvYXlRcHg5NDBYMTVxMXNqWnBlSHBtMlhjN2Y2OW5xVkRocFlZTG9sSUlaNmNxbkcwSldBVEpwYWRXcWotck5qN3d4QWZFNjZ3ZDk4UnhBM0pLbmtyYjEwSHZEOW53NHF1VldLY1duQVFGdGtxN2VGa1JnemtIUGVOX0NhYldTMi1HS3IyNUg4TE1RNEZuNDdZQkxwQ0VQV1RSaUZsa3ZROFdoVw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMDNlTWNiMzN6TWxlbUpOMmlBM3dORzFTYVNuTHUybjRhVHlxYldiczJ4VlI0T1B4bE96VS12MzQ4MmhKTlNDZGNtakg0TmVJQ0Iya0IxNk45NHdya1Q5bXZqdVNrVkRZd3c4QlZ3dkIyTEE4NkdvSjRyTUxKSks1RHQ1ck5wT3pjSWR1UlFVSEdIcHVHTXZFaHJwTkNydjZVdTQzbndESV9ITnNEQUUwYmhOdFFJeFNPSjhsVnBfM3lhWF9oeURDamNoU05tYWVkVklSdnBKX3dyeHkwemw1bQ?oc=5"
       },
       {
         "id": "B5",
-        "title": "Photos: New Year\u2019s Eve balloon drop at Chabot Space & Science Center in Oakland",
+        "title": "Beach hazards statement affecting Bay Area Shorelines Saturday \u2013 breaking waves of 14 to 18 feet likely",
         "source": "The Mercury News",
         "outlets": 1,
-        "published": "2027-01-01T14:00:35+00:00",
+        "published": "2027-01-02T00:41:41+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhaWWV4WTNjYTVSYU8tblFLMmk0YmFNbEp5bWZtb0txTE5lWUlFcVNKbkR3Z3NkdGw3aE5OZ1JmYWpRM0FMWHZnWXV1S2tyVnhCT1J5dGdCUl8wOWVHM0VCTjBXNzB6eHRCNTVrWTBKMEpNWVd3RG5TRlVMdXZuZmRsOWJ3NEsydENRcEc5UV9vNnBVNGhFVHBCNXlFTjNDNFZnMFNuaFk4LTQ0YlVKWUswbnhpdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ2pheFBISS1BM1Q1em85eUpmN3M2XzgwUnFOOHlsRmx2Y0hTWkFBU2lDNXo1UXJQemlSRWtGVDJhTUhhMmJFMWs4YnFvTm9fX0RrMVgyRUdfeFQyMnFWbGVDR2NLMHZIU3FJdXZBZ3RSVUMySkVkZVo4MUdVdUxXMWUyMUQyQXVuTGUxZXZmcG03RExMTnBFWmVrS0ptek5PeGQ4WGpGbWVzMEdFWGctX2cxVkpwcVc2Nk5wazJHdU9EYlhTMWYtMDFWdmNCczJaWFdVLTJFbkc?oc=5"
       },
       {
         "id": "B6",
-        "title": "Oakland police seize 120 vehicles in sideshow crackdown",
-        "source": "The Mercury News",
+        "title": "The first babies born in the Bay Area this year were all girls",
+        "source": "San Francisco Chronicle",
         "outlets": 1,
-        "published": "2027-01-01T13:00:16+00:00",
+        "published": "2027-01-01T20:11:53+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXFONUQwMUFQS1FiXzc2YU05a0ZfM3ZkNXBzNF9JRDA4OXBXV2xHUHBWWWRNNjZJSkpPRXpBR0c1ZUFUT0xhMkN5dDkyamxJMGdfTkNGZnVhMWZPdmUtNEV5RGJyVzdyRGNPQTdqTzZKT296R3lGQUlORFJQUW9qSnZqZlF4QWE3Tm16Y0VGTG11M3VVY2dCb2lEdw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ21mNENoSzdpSW9PVi1kT05uOEtYcFVBLTJaUTNwS1AzNnpDc2hzY3BJaWpja2ptWWFRRGRFSERQSWFXNHo2U0Rna1RwNnBHSUlUMWtydHEyd3RJRVRRS2pDbW5YQ2xYbklaMklscW9Sd25rQWdmSk9SbjFiVE9MYkdSR19SN1hV?oc=5"
       },
       {
         "id": "B7",
-        "title": "\u2018It\u2019s a cesspool out there\u2019: Flu, COVID and RSV rise in Bay Area",
-        "source": "San Francisco Chronicle",
+        "title": "Bay Area Ridge Trail Poised to Become National Scenic Trail Following Trump Signature",
+        "source": "KQED",
         "outlets": 1,
-        "published": "2027-01-01T12:03:52+00:00",
+        "published": "2027-01-01T20:00:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTB1UXM4eWFobTBPQ2pXdjNLM0E1S0pkQzQwcTBpck9NMS1NYUkzbzBET3JuVXFjOGF6OXJsZ2duNzJTWC1NRUFtNnpYODJ2YXZsRWI5ekVDWHpOZHdDSVVCTEFaLVRXZ1NOeUdBRnF3YzNvM3c2UExvTDNsMHBDT2VjVQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEVXUUFxQ3doWmh1MkJmOF9JUUppTzdfc1kxQXRqbXhaMWZOcFN3ZDlabE8xUnJtY0NTR2M3YlJTSEU0TG03ZG40aWtrUDJmbGFyT1poUFhoRWZ1NHFnY3FVa1dOMXc4VWRhTklSWENSaWVPanVNT21FUUEtUkpYa2tFbFB6MjVZeUZtczVYaElNWGZjYW9xTl83eDhmcXFSWkxiaWhwVjV2ZnBuSVRUZzdOcHllYnQ2UGQ2LQ?oc=5"
       },
       {
         "id": "B8",
-        "title": "Bay Area, Tahoe storm parade isn\u2019t stopping. Here\u2019s the outlook for next week",
+        "title": "San Francisco\u2019s famous Yoda Fountain gets a major upgrade",
         "source": "San Francisco Chronicle",
         "outlets": 1,
-        "published": "2027-01-01T12:01:19+00:00",
+        "published": "2027-01-01T17:57:36+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjVFM2dOTjdXZkhDS2tDcm1UZjJpR213Q3AyUmxCaWhWM2tYNmk0Mk5halNaTy1kUW90NngtajlfVjQ1VVdmMTA0NHlCN2s1cUtXdjZhanJjSU5vX2l5Q1Y4ZVFYMWI3cUFBUlVCejBLRWhyaUhiZjlNNEZ4RnJwNXlDTmlNQjFEczdYbFRYaDZrNmNRVXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWpNYkZlUHQ4cDladmFjUVVDR3lTVmJva3hnamozSjFBNGRYZWRYVVRKVms2S2l1THhQNkdMQXhlQ3BxdDNmdF9udHdrdmdWMXBDNDFTdndBZnVOaFZGQnA0QnJ1U3ZGc1BXbW50Y1E2Q3hZSjBzSlUwVDNMYUxac2dMcXhwdjhqTVlYclo4TzN1NEhlY2FN?oc=5"
       }
     ],
     "Warriors/NBA": [
       {
         "id": "N1",
-        "title": "Anthony Davis timeline: The 10-time All-Star\u2019s path to the Warriors",
-        "source": "The Mercury News",
-        "outlets": 2,
-        "published": "2027-01-01T19:37:02+00:00",
+        "title": "Anthony Davis eager to get going right away with Warriors alongside Stephen Curry after trade",
+        "source": "NBA.com",
+        "outlets": 3,
+        "published": "2027-01-02T03:40:54+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLWdreUF6OHNpYmVaWVVYMmxjQmtuVTM3SjRRazNPWDNDT0ZnWTQyUmZfZzR0MkxWMk52OXJueVBZdmxlRm9iTGtCOFlmb3oyZmxkVTgxNFN3R2I1YUMyMmJSdm9QOE84S2taRWFEQmdrdTdCTTB4ejVySG9mMThQbkJpemNLamNScWRaNUxMV2dwZk1HeWdNVUNzUHhwWHdjRG44RWpJSDQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU1liS3R3a0RoajhNY0lnTjJGZHZMZ25aVk5mRHRZekVGbmlxc1phaUxxZ1RPcjROMkpBUFFIblo2X2V5MTNIM2xGbHZRQkI3SzRySlBscWlVQW9oaEhNZ0Y2RzJoMFRldGNxUXBicnFtOWJqM2VlZzdlSVEtQmtWM1dmLWlHandwQkFZ?oc=5"
       },
       {
         "id": "N2",
-        "title": "Game Recap: Suns 121, Knicks 102 (Dec. 31)",
-        "source": "NBA.com",
+        "title": "Celtics 121-107 Jazz (Jan 1, 2027) Game Recap",
+        "source": "ESPN",
         "outlets": 2,
-        "published": "2027-01-01T06:07:14+00:00",
+        "published": "2027-01-02T05:44:32+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6LXJoNjlRb1ZsYXg4LXRCZGlfclVUVnU0T0NlQ3JPLXFhRXUzOTNjSDJyR25PbzNQc3BIazVHNS1YSXlNU0U3T1RHd2ZrWGtuQm91M1dkX2RDUWViR1Nwc3FOZTdnT1Z6VXh5Q25ldzcyR0tFaDd5cQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ycHdJRVJpRzdrdGUxM2toeUplR1RyM3hrQUdFUTdwVG5YdFZqQmRZRnhlc2taTmUyVWV1eFVFVUlNdnhNUWdYc0hMNzFIM0tBdHhrMGlPazVWSXc?oc=5"
       },
       {
         "id": "N3",
-        "title": "Anthony Davis trade from Wizards to Warriors goes through after league approval, Draymond Green gone",
+        "title": "Warriors GM Mike Dunleavy says center Kristaps Porzingis left team 'high and dry' after new contract",
         "source": "AP News",
-        "outlets": 2,
-        "published": "2027-01-01T02:22:00+00:00",
+        "outlets": 3,
+        "published": "2027-01-02T03:28:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWd3TFRZYzBQN2h2c0lrSXF1QUp5X0pzNkRlRE9FQ0s5QUl3bXFsQ0ZJVnFVWmhVTDFsdWkwWFNoX3U2QTFpR0l5T3FBcmhCMkpHeU1EQTgtVG9oYVBBYmtzLW5zR1lOYzdQXzNWMlVHdVp1ZEdlMzZEM2dPQWMyODlNazdMUmFsMGFSTlZBNXRzSkhkbUxhQnhCem9GQ1I4VWxoaTRsRGNYTV8tZUppNg?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFlQems2VnkwY3RQcDBkWlZIMlc5WDhtbWV2cEZ5dWFSZVhoaXYwZVFBel9ZVm9sMy1tdGlZUW5NT2liODN2aWFnVTRtNmRWcmpPQWVzWVJHUG5Ldk9SdGYxVTNRVFNLSko1ZzJUaThhaC03dVVDdmdDWlF4bEtraGdHdmRpdGRrbEZmZWlaczZxeGYtVE9aeHJPbXk?oc=5"
       },
       {
         "id": "N4",
-        "title": "Game Recap: Nets 129, Kings 105 (Dec. 31)",
+        "title": "NBA enters 2027 with Victor Wembanyama dominating, the Lakers and Celtics rolling, and maybe some surprises",
         "source": "NBA.com",
         "outlets": 2,
-        "published": "2027-01-01T02:18:51+00:00",
+        "published": "2027-01-02T04:53:09+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oTW5ybEQxczQyRmhWMVNBYUQyd0FlWXhfaFZ4QlowVkkwWDl1Slk4QllQVkUzMkZpQk9VMWxmQ0lUMHRnVWkwd2MtVTlxRUQ2ZWJPSkZzOXVZNVY0MUpuWUdTV3FDU25vdnlnYWY5TDJ2U3FnOGxv?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZDl3N0g1OVNMb3JWRHNyam9Wck85NFIzV2hoNWRKMjFSYUl2YVZ2a0FidThvWnpNWUphZzBMTnhZcnBzdlRHdlJNdVVibzJkUTJORnNLWlR1djBjbFJOc25xUU9zU0lQME1RdXZRTHNuNG1aTHBmQUpOSThPOG8?oc=5"
       },
       {
         "id": "N5",
-        "title": "Warriors\u2019 Brandon Williams picking up the pace when his team needs it",
-        "source": "San Francisco Chronicle",
-        "outlets": 1,
-        "published": "2027-01-01T12:06:49+00:00",
+        "title": "Steph on the Warriors trading Draymond: 'It was obviously a shock'",
+        "source": "ESPN",
+        "outlets": 2,
+        "published": "2027-01-02T05:42:47+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEhaR3ItdHYzV00wQ191ZjFDeENaQmpFVFl4YUk0RmNUS1Y3Sl9SZ2JNaDk4TDhBNlYxdU9Jbnl4cGJSb2VLMHliS3FDazk1dXJFYTZlMmtxUjI2SDAwbzNMaWV6c2NPYnZxZGFYUjNQYTlSU3lrMXVKb0pxc0FpTVlFcmo4alF6dFU0SDNwQ0FnOGxwVDM4Zlp3?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM21tMldjeHpibnJBUm5qOXFTZlp0clFPT2w2MzY1S0UyZXhQRkR4MU9ISnhZeDdySldzSS1wckxjZ3V2NHFqR19KNGp3bWxDTHJEX3ozWmIyOEdrQnBNampVYnhuS1p4WV9sY3NidmloM1BTaGhwYjQyamhZWlpDLWRCYw?oc=5"
       },
       {
         "id": "N6",
-        "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
-        "source": "AP News",
-        "outlets": 1,
-        "published": "2027-01-01T16:48:06+00:00",
+        "title": "Nuggets' Kris Dunn suspended 1 game for 'forcibly' hitting Rudy Gobert in face",
+        "source": "ESPN",
+        "outlets": 2,
+        "published": "2027-01-02T02:26:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkdTS18xcUZsUTR1dEk3MVZvVXJWYjFicGhEMHZGYld3dUswQnhmREZGOXZ0eFFHbkNFT3FXSGMxVGM3U0VkYnA2dUhnaFJzQXJvck5mRC1jX2o3V3V6MUJZYWgxOTNOcldsWFppZGR5M3BkZ3M1eFluMG5hcTJ3LXdpenl1QlJSamFB?oc=5"
       },
       {
         "id": "N7",
-        "title": "Golden State Warriors 2027 Roster Transactions",
-        "source": "ESPN",
+        "title": "Anthony Davis Warriors introductory press conference",
+        "source": "NBA.com",
         "outlets": 1,
-        "published": "2027-01-01T03:07:15+00:00",
+        "published": "2027-01-02T06:59:07+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ibTJMdTItemJBQ18waG1tY0NqUk0xN3R3MFZzMFBCLV8zaE9TY3Z4c1hSc0RQVTVCN2hNQW1mQ0t3enZ1VFRYUDl1ejQ0bE9zZHJVMVNqN3JMYWUzR3VFSVZ2OHpwa0s1Snk3enZTU2FnUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzhsSTd0NUpEWjJtNVBvTFMtNmFVZUJqT0trVFlVN0JWMVFxMFlvdTdqM05GcFJEQ1BrcE1YdThaVkQ4TVF3OWJTSkxtdVJJTHpWX3NBcC1tRUJ3Y3k2VVhBSUNRMldPRmR6a2x4bDRkaW1tSnh2VkVpMmx1dWhheElFRHoxeFlrSmlUQmc5OA?oc=5"
       },
       {
         "id": "N8",
-        "title": "NBA Games - All NBA matchups",
+        "title": "Cooper Flagg (right arm bruise) ruled out vs. Rockets",
         "source": "NBA.com",
-        "outlets": 1,
-        "published": "2027-01-01T16:02:55+00:00",
+        "outlets": 2,
+        "published": "2027-01-02T02:21:51+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OQS1NQV9NdTYyUVpubk1zVEZOZzMyd0VLY201Ykh0dWRXTGtpa19EN0ZudGd2YWl4NnJUMkZGVUhlR1FXa2lGMmQ4RWx6R2wycXNv?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9haUxoUkpYMzh3RHF0bU5MWnpfdzRrWldLdzdMMy1HcnNPYTdrc0prc3ExMmpZcDYxNTdxOWZaeWEtTGlXUUpCOXZrTkh5djExYUlPaTR0SWdtZ1FBSms5T2QxY1cxRXd2MWVCb2tzNExUbTJLVFJCcXhLWkVJeW8?oc=5"
       }
     ],
     "49ers/NFL": [
       {
         "id": "F1",
-        "title": "The Chiefs exposed some 49ers vulnerabilities. Another looms on the horizon - The Athletic",
-        "source": "The New York Times",
-        "outlets": 1,
-        "published": "2027-01-01T13:20:19+00:00",
+        "title": "49ers\u2019 Christian McCaffrey week to week with kidney issue, out for Eagles",
+        "source": "San Francisco Chronicle",
+        "outlets": 3,
+        "published": "2027-01-02T00:43:20+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONTRWT1N4d0RpS0d2bHltQVJTcTRlbVF3d3NWSW9RbVp5bWllYnVrWWkwY2NzRFpLU3JXSkJCdm9YWUpMT19UZkhSRnZGMHg2ZVAwV0FWYzJwckF2eWhudnlyenVLd0VlYWVpNnE2cDBjMHIybWJ6RS0xZU80M0lJbHdnaExuSUJLTmVpX1hKNmRWRzBhcGdyS2JyNjNqdE12QzVpSFRYa3dxV0VjdkFOLQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd3pHMkZTYkdhTlNMQzZxUVVfU3pZM3Z2TjRPYk53WDBhdXozS0Fqc3hRRVctNXFSbkxzVzAwNkNBdjliQjg2MnhhRDNtb1gxVWFrcGdieXV4d3dBWnFxcTg4U2twS01GWVVzbkV1czRGZktQZWJEaEdqY1dJU0RtZW00YnRVQlhFcTNSZjh1aFdWN1QzLVhoRkRYM3dxaGV3ckFPQmJVMA?oc=5"
       },
       {
         "id": "F2",
-        "title": "Bills won't have DJ Moore, Dawson Knox vs. Dolphins with No. 1 seed in reach",
+        "title": "Seahawks' Zach Charbonnet set to return vs. Panthers",
         "source": "ESPN",
         "outlets": 1,
-        "published": "2027-01-01T18:45:00+00:00",
+        "published": "2027-01-01T22:55:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaE1LUnZaTm9hX1k2YlJGM3lMY0VFOFJTd2p3VHk2VFYzbVFaLW5mOUlSVkx2NGh0bnAwbWgtaW5GeWtuRkZKbHZnYzRUZC05NnZOVU4xMkFRX1ZKZU1iLUxWcWFCNFpCM1dBZTM1X0xpMFQ5cjAxanJnRnh0T3lvdWMxZUxHcklocXc?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc0ZFNkRobm8zUnhBV3hEMFlpV3ZWTFZoLWtlTHlFa2xhZFh1SEhzYUltN2JfRnhMY183ZUJMMmxHa0FTNXhUVGhLdGFNNGZmdU9nR0tkcmVId2tUcDlQZ3BDcVhzODVhdGVBTmhKNl96LUl3ZUJkZ3BUdVVsNlg1X2tZd1FTdW9WdWxUWUtNOVVsQTMyQnp3?oc=5"
       },
       {
         "id": "F3",
-        "title": "Christian McCaffrey to miss 49ers\u2019 game against Eagles with kidney issue: Source - The Athletic",
-        "source": "The New York Times",
+        "title": "49ers set to take on Eagles without McCaffrey, Evans and Samuel",
+        "source": "ESPN",
         "outlets": 1,
-        "published": "2027-01-01T03:35:16+00:00",
+        "published": "2027-01-01T23:42:35+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVURKU09WWTV0cXYtNEdjR1g4Vmhrdks1S1BBZ190R3FXS2t2YzNpNko5UWFHajRKZHpiT2RfdVBPSnd6ZkxDQ2tRQjVOYjllTkhvLTRVd2cwdjJEd3hQWDVnVHVGeEFmLUhrcnNQcnRJZ1pKZUZMRHJESVJEQWFRejZqeVYtaW9VbTM0bHRjOHVCYzZKOUxzVTFJd3JlZ1k?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMkg3Zkhrd2pFc2VkUjgxWXZWNVNwWEY2aUstWTFIaFVpVUtfTUV2RUhmUTl4cW5DUFFqY1doeWxCek03TEJaLU5JNkpscGVYSWZET3dvaEE5d3NfWGUxWnJHMllYR3lZQzVUWjJscndCaDVSMXN2dmV6T3pCQkhwUjNRNG1SM0JtdnVvbnhheWc0VEZK?oc=5"
       },
       {
         "id": "F4",
-        "title": "Lions RB Jahmyr Gibbs (ankle) 'good to go' vs. Bears, coach Dan Campbell says",
+        "title": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
         "source": "ESPN",
         "outlets": 1,
-        "published": "2027-01-01T18:39:00+00:00",
+        "published": "2027-01-01T22:52:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLVlyOXZ1ZnJBU1l3SUlEdHRHWGFCaGljN2RoTUhHZGgxWmtXN1hUeGR6VnZ1S3d1NWdjR3d2ZWhqNkRsX2RZQWxuVVBmbE0tZ1h5Vm1DZ0UwSHlRdFVtMEpFVWpSZ21ISDFseXplTHJPUmZUeTlKdk5pWjR6Wnk4T0UwdF8ySXpibFRhbXJhT3pPWlVkOVZhUUU4VHJKZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzF5UU04V2F0MEd4a2FhSzJfY25IRlBfOW1DTzBnTFJDOHA2NVBDSTQtRVBwTzhNVXoyS0Eyc1ZKN1hnMmJWSUd3TkdZVFRDTkVxZ0lockdFZlN3dHNLSHJGMTNqelU4cXJwTFVOUzNzSDcxeG5Jb3hXWWFySmRVSWg4eFpKSXNqSlVwQ3JKVUJwS1VSOEMzaQ?oc=5"
       },
       {
         "id": "F5",
-        "title": "Will 49ers win Super Bowl? Answer could hinge on Mike Evans\u2019 Achilles",
+        "title": "Christian McCaffrey will miss at least 1 game for the 49ers with a kidney injury",
         "source": "San Francisco Chronicle",
         "outlets": 1,
-        "published": "2027-01-01T01:01:45+00:00",
+        "published": "2027-01-01T23:18:18+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1JPOFpLS0JfSUt3WWFJak80V21fTlVVTFB3SmwzSi1GRlE4Q0JfYUZHbjN2ck5KSGRneE9Wd2pibl82M2xrcFdzME5TNlAxX0JBemNUMTU1MjlGNzJJQVdHVkxZMU9QR1AwRUdrbG4tMDBFdm9NMS1tdko0ZHZmNjRyLWFVRlMyTHMzTE1nUzk3dDh6dUtUb0tSQjRoSzk4dWVOQ2FEUnNEZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb293dDNVR2pPUVVlM1dTb0JlaEFEMElMdlZlRlJxcm9KcXA0eGpQS0d0S01NTVNDZlI1aThYNGd0QjZKeG16T29BdnRnVk5XbDQxcGdfbWt6RXZabGtDc1h3YkhkdXVQS01OZmdZVzl0UlNLYnQwdDRkSHV5OFg4bXpCUVpkMTZNOG5fWDE4bkphWC1jSFJJQ2h4YzMtbVlqdnFUU01wZWM?oc=5"
       },
       {
         "id": "F6",
-        "title": "Falcons RB Robinson, WR London to play; no injury designation for DE Smith",
+        "title": "The Giants claimed QB Carson Wentz, giving them an experienced...",
         "source": "ESPN",
         "outlets": 1,
-        "published": "2027-01-01T18:36:00+00:00",
+        "published": "2027-01-01T21:27:41+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGpCcERNNWYtQXd0YjBCVVdhWHJiOXR6NjVReGtWbE5va2NEM25jTk5EbHhZT2Jxalc1NTBqNDF3QXhUaWdvLXJtOWFYUU80RXQ0RDlwQ0U0dUxISWFxZXFzYW1ZODN6b1VjdFExV3cwX2dUOFdUb3Y5UDVxTXR6WUNpVUdOdTFidXdISUxKSEhrZ1JHVnBYeWpFdHRkUEE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hRmdYcG50b3daYWc0N19xb0tza05aTTFlQmt1ekZRc25samJuU0RFdDU5enlvTk9OWUNDUklrSGJ1bmhHT093ck1lZGR3djhkb0d5Q3lNNm54bGplSUJRTjUzWVU0S3JjV0E?oc=5"
       },
       {
         "id": "F7",
-        "title": "Christian McCaffrey misses practice for the 49ers with a kidney injury",
+        "title": "The 49ers pursue the NFC's No. 1 seed, while the Eagles play out the string of a losing season",
         "source": "AP News",
         "outlets": 1,
-        "published": "2027-01-01T00:14:00+00:00",
+        "published": "2027-01-01T22:57:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd19TYXdFQ3NLUkE4SmJSbGVXVV9Zbld2alFoT0xNcklQUEZRZGVPUEI2bGZrdnBxNUR5QkkwOG9YbVcxMm14eG84cHlReUtUMGlaSHpwc1h1eTVGd0RXd0hhaFlSZDhmYi0yWkJWUEpUYndPTkhHVDZZcWMzQXp5MkdEZEUzZFRTdTJSUHhn?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXZkbGdzT1RTcHI5SC1xcjYxSEdQSDRNR0JMYTNiVHE3T2owNUpFR2FDV3YzSFUzRmdqWk85ZkxxcjZBRXBNWmt0eDhFTW1DM0ZQTDZKR3ZVLW1yWW9sMWF6Q3JEUkNyY1kwRzZpVnBsTGZfR1g2SzdxSkhWazVEcS04dXE5cUU?oc=5"
       },
       {
         "id": "F8",
-        "title": "Bears rookie TE Roush's season now over with cut to kidney he played through",
+        "title": "Giants claim QB Carson Wentz off waivers, send J.J. McCarthy to injured reserve",
         "source": "ESPN",
         "outlets": 1,
-        "published": "2027-01-01T18:26:00+00:00",
+        "published": "2027-01-01T21:22:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWlubE5GSlBvNmVTM1IwSUNQWGpZOWdsSUpwZzFXY0NDN2lCdmtYTUxIZ1pKOXJFZEk0UU5xTXhDRW55d3g4SnQwQ3lmTDVCV0UxOWo5TThwd1NXNE43aWh3VlFPSEMzVDNWZDdIT09QeGZuRlF0LTRfeHI0alhMMUJUbE5pV19weUV1Z1FXZ2l1WTBMQW5PaDdFdXBGZw?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTA4Smc2dUVqLUtRb1I2NmdiRi1lTkRMQmEzcnhiZVg2c0hWZ3VCY29ySTRySzlMTWFBaVdhSDhSQXJ3a3I0RXQwRnVfTXJGdGV6cm9vZFpGRG95R3p6R3B2RU96T25Ic25nMmI1a3laaTVQUm4wREZPelhUX013cVVDMzlFLWRDUU1lUEViSHdKdnVRd3FldQ?oc=5"
       }
     ],
     "Tech/AI": [
@@ -567,15 +567,42 @@
       },
       {
         "id": "T2",
-        "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-        "source": "CNBC",
-        "outlets": 2,
-        "published": "2026-12-31T21:14:28+00:00",
+        "title": "US restricts China's access to AI chips following Nvidia scandal",
+        "source": "Reuters",
+        "outlets": 1,
+        "published": "2027-01-02T05:49:06+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5"
       },
       {
         "id": "T3",
+        "title": "\u2018Who said you can\u2019t plug an eGPU into an Apple Silicon Mac?\u2019",
+        "source": "The Verge",
+        "outlets": 1,
+        "published": "2027-01-01T22:27:02+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTZMeDJQWms3SmVnN1BvVVN0b29YMlZPOVZYWlFhemlTMHRsVW9DdTBLb0ZWSzEyN05Oa0JKa2NUdFdWYnZkWjBQMmFuUEI5d2lYZlVkODlTQTQ0RGp0SFZxQWVhR2NIeV9OUXE5Qml0TmpkR1Z3WWpObHp1V0ZuN1JEVloxc2U0cmNfbQ?oc=5"
+      },
+      {
+        "id": "T4",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "source": "The Verge",
+        "outlets": 1,
+        "published": "2027-01-01T21:08:35+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdllwWE1mNWhtU2V0R0VvRVIxc25zRDM1dnpFMjBHc0lCTVpkaG9VVHlYdTZITzB5MFBJXzllYm1faE8zWWs3ZXNuMzlPQTdlamFUa0Y0YnpMakRjMDJnVkRGVEhVR0ZYZ2p5Sk42TXRCSHhQWTlWNmNxbmVNbUkxUUZWeXBGQXUt?oc=5"
+      },
+      {
+        "id": "T5",
+        "title": "Incoming US House speaker Jeffries urges AI pause, FT reports",
+        "source": "Reuters",
+        "outlets": 1,
+        "published": "2027-01-01T18:34:52+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5"
+      },
+      {
+        "id": "T6",
         "title": "Google raises Pixel 11 prices by up to $350",
         "source": "The Verge",
         "outlets": 1,
@@ -584,7 +611,7 @@
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5"
       },
       {
-        "id": "T4",
+        "id": "T7",
         "title": "Anthropic says it \u2018unintentionally\u2019 sent chat and location data to a third party",
         "source": "The Verge",
         "outlets": 1,
@@ -593,154 +620,89 @@
         "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5"
       },
       {
-        "id": "T5",
-        "title": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2027-01-01T14:56:15+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5"
-      },
-      {
-        "id": "T6",
-        "title": "Meet the new tech laws of 2027",
+        "id": "T8",
+        "title": "China drafts rules to address \u201cextreme risks\u201d posed by AI.",
         "source": "The Verge",
         "outlets": 1,
-        "published": "2027-01-01T13:00:00+00:00",
+        "published": "2027-01-01T15:29:56+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ueG1KcDg2THdLUFB5Z2RxanNYdGhZR2U3Z0NUcmM1cVVPMUhPZGVKVDFoRGIwYktWXzVlbVBVZVlLcjB4eERqeVpYOGFtak42dHNReVB4WUZUMW5ya1VTVEYybUlJX2JyYTN4YWptMlE?oc=5"
-      },
-      {
-        "id": "T7",
-        "title": "Physical AI\u2019s big year came with warning signs of a possible slowdown",
-        "source": "Ars Technica",
-        "outlets": 1,
-        "published": "2027-01-01T12:00:59+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2U1LWpFdjhNc21ZaHdIeldwbGxpc3RHcF9qY2Q1aHc5NjN5RENDUmlBZzdVZ3NnTUFHeldobXJWaVcwaUFPaXY5NzlnRDhPSkt5bjZyY1l5MUtOMzF2QWI4bXpwdEFMN1l0eXlsTmJ0X3V2aTYxampyWllmZGtFOWQ1cTl0V1V6Z255Zy1qUlpkSXdXN0dXdFBNMGZFZklTcGNCQjBxQVBXcDQ?oc=5"
-      },
-      {
-        "id": "T8",
-        "title": "New York\u2019s AI safety law takes effect, requiring developers to report critical incidents within 72 hours",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2027-01-01T11:43:52+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQW1Jekd0cVJPamd1QUlNLUcxdnN0Q1hCc2FvaXFVUmZWZzVyQXMxVFc2c0NCNmluZ1NHRjFfZWVzUlJQemlFR05VOENsN0lXLVFiRDROdzhoTFMtRHg1aFI1Ny1Hd0JQS3dKSzl0YzBvdFFIVlpLbnRHTmstVmJaWmdlRV80Zldoc2laU0xvUXFJUEpGMTA4X0RYLTBVaHBpeTBJV01JU3NWcXhPSERUMFdrMVh3QQ?oc=5"
       }
     ],
-    "Health": [
-      {
-        "id": "H1",
-        "title": "Nigeria recalls UN ambassador over reported remarks on US strikes on Cuba",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2026-12-31T21:43:44+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5"
-      }
-    ],
-    "Finance": [
-      {
-        "id": "M1",
-        "title": "Indian shares end the week little changed; oil, Fed dent risk appetite",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2027-01-01T10:28:34+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5"
-      },
-      {
-        "id": "M2",
-        "title": "'Devastating' cyber attack may cause recession in 2027, investor says",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2027-01-01T08:26:15+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5bHJXZFVxOUc2bWNNdEprM1A3WG5xYUlmVmIyQlhHa2QwSWt0QlJvTXdfcXlYY1pXT0U0UmVxNWxtbk14TXBLaF9GSjJHcnVFY1YyZkNuYm04RU5PNy1MMUViR3NZS1E?oc=5"
-      },
-      {
-        "id": "M3",
-        "title": "US stocks stumble to end 2026, down for fourth straight day",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2027-01-01T00:51:57+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXeU1PSEtFSEJUakN4VlRVZlREd0FXU3YzbzRZVTZTYjc1WDIzb1VEZnczQVM3X3BOWXVFVkUybEVtRHNOeGo0YTBjSWFsck5BRHd6Unl4SldWMk1CWGhwSXRSTXJmeUk?oc=5"
-      },
-      {
-        "id": "M4",
-        "title": "S&P 500 advances for 2026 despite losses in final four months",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2026-12-31T23:47:38+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5"
-      },
-      {
-        "id": "M5",
-        "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2026-12-31T21:55:20+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5"
-      },
-      {
-        "id": "M6",
-        "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
-        "source": "Reuters",
-        "outlets": 1,
-        "published": "2026-12-31T20:06:49+00:00",
-        "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5"
-      }
-    ],
+    "Health": [],
+    "Finance": [],
     "Video games": [
       {
         "id": "G1",
-        "title": "Today Only: Snag a 512GB SanDisk Memory Card for Switch 2 for Just $69.99",
-        "source": "IGN Nordic",
+        "title": "Nintendo Switch 2's 2026 In Retrospect",
+        "source": "IGN",
         "outlets": 1,
-        "published": "2027-01-01T18:52:55+00:00",
+        "published": "2027-01-02T09:31:59+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHpGLUg3MUdlUFVuNFBraWhJZ2dJTWpOYWhab0dVa2lRWVNHcGtMNXBLWUNXZEJtUHEzcFk5bWhZaXZPblRnUWF4ZWppdDNUUlJhYmVmc1lOaVA4Tm5lRUdBMTl1aXJjZ0x5b2VTZVRQRTFMdGJ0ZGdjd2FuemlLVjlab0cxRXVqT1lMeXVvdEYtdXFIdkNaSFVWRjNtRFUzakYtQzRQdFY?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWm5FMHlXeG5qVjh5aHhJSWFqNG9jaEJoeU8zVVlvLVh2X0hfWGRoSGNRdGs5TEM2S1pubXhpOTI5NFR2RUxPVEZ4a2xqWkxoOVlpZ09qWlNUTEJCZGYtOWF5NjVHWTg3VmpsMmZvYi1qVDB2bWJrdUJNZUJHSlRqYUdWWjNKY1d2NUhMRnJoU1pSbkVoV3U0?oc=5"
       },
       {
         "id": "G2",
-        "title": "Mattel Reveals an Epic Lineup of DC Comics Figures for 2027",
-        "source": "IGN",
+        "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+        "source": "Polygon.com",
         "outlets": 1,
-        "published": "2027-01-01T17:00:00+00:00",
+        "published": "2027-01-02T04:07:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeG9yaGc0NklfUnpScHFpUTItQjdqdW0tZGJGS2p6Sm4zWXozaGx0X0hfaVdaem05Vm5CRTBpN3JXckJfcjdYWWJzSlJyeVFrQWZ2MWJIT1c4Ml9FZ3l0MTE4bUl1NERGTjJGQUVESnluaVFHMjRQMTNSdXNGTzlIVUNhNHhuM2pkYzVHVHlfVkpOUQ?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EN2RDTlMyXzMyRWZDWWx3QjFvNGJoMXd2QUh2UWFNOWpyMlhMNVZVWnlhZTltT3FaWUlrZHFENFBHVlFCNV9jNFkxcDc0Ykh5MXlvM2FwRVUwTGk0a3JMX2NXSEdPZ3VVQVE?oc=5"
       },
       {
         "id": "G3",
-        "title": "Today\u2019s Top Deals: 512GB Switch 2 Memory Card for $70, 77\" Sony Bravia 6 OLED TV, and Mac mini M6",
-        "source": "IGN",
+        "title": "Zelda: Breath of the Wild saved Nintendo's franchise from 'dire straits'",
+        "source": "Polygon.com",
         "outlets": 1,
-        "published": "2027-01-01T16:45:00+00:00",
+        "published": "2027-01-02T03:15:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nd0UzTWNuNnc3MHNRNFkxQ1owU3ZLVUFmR2N3ZWZqNldlN2ZuQXpyLWV1ZXN6UUpiLUFmY3pFaHZwR2NXSEQxcjU3YUVCOEpUXzNuUmgzNXZwQlhrQkhuQ1FIYTg1SXFCRVE?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLWtBOE5OVW9oZGlZTnpQRWtpSEN4aV84eVEzaW0wR0tNcFhjRVZNOTJ1dm96LU5CcUFnTjlUUVN6T3dZUXlUR3loS0UyREJGcG41cVpaRHRweTZhRkVBbHJBWG83bTRnYnc1YVdUaFdMWFNEcXNleGstUWlMbE5zaWhn?oc=5"
       },
       {
         "id": "G4",
-        "title": "The 50 Most Anticipated Games of 2027",
+        "title": "Nintendo Switch Officially Gets a New 3D Platformer Rival to Mario In 3 Weeks",
         "source": "Polygon.com",
         "outlets": 1,
-        "published": "2027-01-01T11:00:21+00:00",
+        "published": "2027-01-02T03:09:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PSUNlbnpaN2lIdVJCc0wzTm5kRHlVbkdOMlVENG1lOU85N0hydmNKWE5aaHI2SzdGMFluNWhLSFc0cjN5NmNKTFA2NUxGeUx1RWU5YmhyMDZMUHdPZXNJZVpR?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hR2JDaGRtV0ZRVjRuNGw5Vlg0RFpsRmpvVk9CRUg4NmtRR0pEaWg2aWNKcnRhNWNLR3owZVVuaExVeURDZ2lJZGJKZXd5RzVEVXJTRDZLQk1aTGVxTmw3TzhGYm43SV9TUTdJR3Zn?oc=5"
       },
       {
         "id": "G5",
-        "title": "The Video Games We Played the Most in 2026",
+        "title": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
         "source": "Polygon.com",
         "outlets": 1,
-        "published": "2026-12-31T22:00:21+00:00",
+        "published": "2027-01-02T02:30:00+00:00",
         "tag": "",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qVDhEbDJOOURRc2NLR1J6Y09yM2U4T3lrNWZDYmdkNHAtRTVPTDNIYzkzbVVNUTl0WVJQSFZDVHBlcGkxVExEcV9wdGNYVXJMbWRUcjBBeEUwanhTZllpNlFLR2ZmZEtBem5j?oc=5"
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMGdaUE0zQkp2R3Z3UnJ1NkgzWG1xRmNud3pMQ1l0T0RPR3liVlNLNDNZLXdPOWJFQnlLUnpvc0VleVhGX21ISFFra2s1RlZ2aFNTaHVMTHFTZzdWS2ZnTXlMVjZJM016Y0E?oc=5"
+      },
+      {
+        "id": "G6",
+        "title": "Steam Officially Slashes Price of Iconic Square Enix RPG by 85%",
+        "source": "Polygon.com",
+        "outlets": 1,
+        "published": "2027-01-02T01:00:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWldxd1kxcWh2MkxxaWZNaEVhU1dUWHFHMWt0R1BEUE5RWWwyN1czMFA2eWw1ZmVoR09CRjFwZXE0UUdCbTVEX0NfYmprWHJ4eDY5SE1wWkUwVVlIbV95UGlObTVWbVZJUTFlcTRTazhJclZhTGotRXNzc3Rxd1RtRWZR?oc=5"
+      },
+      {
+        "id": "G7",
+        "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
+        "source": "Polygon.com",
+        "outlets": 1,
+        "published": "2027-01-01T22:00:21+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Kdzg5SDBaTzg5MDJCOUNfcExRSGxBVmE1T3Y4NmFPbEhybjQ5YXhUbHRpZGNnandkOEZCQWw0a0dVUGpROWtYQXpKOFQ0X2E2X1pxN242d3VOcHNlel9xNFpoOE9qQ09DdWtXUzNqT1IzRVczaDB6RQ?oc=5"
+      },
+      {
+        "id": "G8",
+        "title": "Kick Off 2027 With a 512GB Switch 2 Storage Upgrade for Just $69.99",
+        "source": "IGN",
+        "outlets": 1,
+        "published": "2027-01-01T19:10:00+00:00",
+        "tag": "",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRVc2RVRWR21ENFJQbU1DSUlENENxaW9majFJN2hHbWJ2Yy1BRVYwWjRPTG45VlZDY1ZtZDRKYTBhR0lnSEg4REtrTU84UTdUTTVwNmc4ZjB5bGJFQWFUMHhTWFByalpMTW1GOXNSZ3lsXzZhNlFvSGZKY0hzOENxVw?oc=5"
       }
     ]
   },
@@ -750,21 +712,21 @@
       "topic": "US politics",
       "feed": "(Congress OR \"White House\" OR Senate OR \"House Republicans\" OR \"House Democrats\"",
       "entries": 100,
-      "kept": 27,
+      "kept": 14,
       "drops": {
         "undated": 0,
         "old": 0,
         "require": 56,
         "blocked": 0,
-        "exclude": 16,
+        "exclude": 29,
         "classify": 1
       },
       "dropped_samples": [
-        "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-        "Historic election gains put new faces in power as Congress convenes",
-        "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran"
+        "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+        "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran str",
+        "WATCH LIVE: Trump speaks after new U.S.-Israel strikes on Iran"
       ],
-      "newest_entry": "2027-01-01T19:09:00+00:00"
+      "newest_entry": "2027-01-02T10:09:07+00:00"
     },
     {
       "topic": "US politics",
@@ -773,64 +735,74 @@
       "kept": 3,
       "drops": {
         "undated": 0,
-        "old": 6,
-        "require": 1,
+        "old": 7,
+        "require": 0,
         "blocked": 0,
         "exclude": 0,
         "classify": 0
       },
       "dropped_samples": [],
-      "newest_entry": "2027-01-01T09:16:06+00:00"
+      "newest_entry": "2027-01-01T22:42:56+00:00"
     },
     {
       "topic": "World",
       "feed": "(Israel OR Gaza OR Hamas OR Iran OR Hezbollah) (site:apnews.com OR site:reuters.",
       "entries": 100,
-      "kept": 21,
+      "kept": 33,
       "drops": {
         "undated": 0,
         "old": 0,
-        "require": 79,
+        "require": 64,
         "blocked": 0,
-        "exclude": 0,
-        "classify": 0
+        "exclude": 2,
+        "classify": 1
       },
-      "dropped_samples": [],
-      "newest_entry": "2027-01-01T19:29:59+00:00"
+      "dropped_samples": [
+        "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
+        "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+        "North Korean economy supported by Russia and China ties, but gains are uneven"
+      ],
+      "newest_entry": "2027-01-02T10:09:07+00:00"
     },
     {
       "topic": "World",
       "feed": "(Russia OR Ukraine OR Putin OR Kremlin) (site:apnews.com OR site:reuters.com)",
       "entries": 100,
-      "kept": 15,
+      "kept": 32,
       "drops": {
         "undated": 0,
-        "old": 9,
-        "require": 75,
+        "old": 0,
+        "require": 62,
         "blocked": 0,
-        "exclude": 0,
-        "classify": 1
+        "exclude": 2,
+        "classify": 4
       },
       "dropped_samples": [
-        "Russia"
+        "North Korean economy supported by Russia and China ties, but gains are uneven",
+        "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
+        "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba"
       ],
-      "newest_entry": "2027-01-01T19:09:00+00:00"
+      "newest_entry": "2027-01-02T10:09:07+00:00"
     },
     {
       "topic": "World",
       "feed": "(China OR Beijing OR Taiwan OR \"Xi Jinping\") (site:apnews.com OR site:reuters.co",
       "entries": 100,
-      "kept": 18,
+      "kept": 32,
       "drops": {
         "undated": 0,
         "old": 0,
-        "require": 82,
+        "require": 65,
         "blocked": 0,
-        "exclude": 0,
+        "exclude": 3,
         "classify": 0
       },
-      "dropped_samples": [],
-      "newest_entry": "2027-01-01T17:24:20+00:00"
+      "dropped_samples": [
+        "North Korean economy supported by Russia and China ties, but gains are uneven",
+        "Democrats preparing war powers resolutions to halt Trump in Iran, Cuba",
+        "China Overseas Property Holdings Ltd (2669.HK) | Stock Price & Latest News"
+      ],
+      "newest_entry": "2027-01-02T10:09:07+00:00"
     },
     {
       "topic": "Philippines",
@@ -839,16 +811,14 @@
       "kept": 10,
       "drops": {
         "undated": 0,
-        "old": 3,
-        "require": 86,
+        "old": 1,
+        "require": 89,
         "blocked": 0,
         "exclude": 0,
-        "classify": 1
+        "classify": 0
       },
-      "dropped_samples": [
-        "Why Philippine literary institutions still ignore early digital archives"
-      ],
-      "newest_entry": "2027-01-01T18:01:00+00:00"
+      "dropped_samples": [],
+      "newest_entry": "2027-01-02T10:22:00+00:00"
     },
     {
       "topic": "California",
@@ -857,18 +827,16 @@
       "kept": 23,
       "drops": {
         "undated": 0,
-        "old": 6,
-        "require": 68,
+        "old": 0,
+        "require": 76,
         "blocked": 0,
         "exclude": 0,
-        "classify": 3
+        "classify": 1
       },
       "dropped_samples": [
-        "Tornadoes, flooding, mudslides, wind: Why forecasters are so alarmed by this L.A. storm",
-        "Commentary: Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions",
-        "Why restraining orders fail in L.A. County: Deputies are often unable to serve paperwork"
+        "Commentary: Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions"
       ],
-      "newest_entry": "2027-01-01T19:09:00+00:00"
+      "newest_entry": "2027-01-02T10:34:27+00:00"
     },
     {
       "topic": "California",
@@ -890,127 +858,124 @@
       "topic": "Bay Area/Sunnyvale",
       "feed": "(Sunnyvale OR \"Bay Area\" OR \"Santa Clara County\" OR \"San Jose\" OR \"San Francisco",
       "entries": 100,
-      "kept": 16,
+      "kept": 22,
       "drops": {
         "undated": 0,
         "old": 0,
-        "require": 83,
+        "require": 76,
         "blocked": 0,
         "exclude": 0,
-        "classify": 1
+        "classify": 2
       },
       "dropped_samples": [
-        "High surf advisory for Bay Area Shorelines until Saturday morning \u2013 breaking waves of 18 t"
+        "High surf advisory for Bay Area Shorelines until Saturday morning \u2013 breaking waves of 18 t",
+        "HUNK-O-MANIA SAN JOSE"
       ],
-      "newest_entry": "2027-01-01T19:37:02+00:00"
+      "newest_entry": "2027-01-02T08:13:08+00:00"
     },
     {
       "topic": "Bay Area/Sunnyvale",
       "feed": "Sunnyvale (site:mercurynews.com OR site:sfchronicle.com OR site:kqed.org OR site",
-      "entries": 12,
+      "entries": 8,
       "kept": 1,
       "drops": {
         "undated": 0,
-        "old": 0,
-        "require": 9,
+        "old": 1,
+        "require": 6,
         "blocked": 0,
-        "exclude": 2,
+        "exclude": 0,
         "classify": 0
       },
-      "dropped_samples": [
-        "Carolyn Futagaki Obituary - Sunnyvale",
-        "Lorraine Marie Rifredi Obituary - San Jose (1936-2026)"
-      ],
-      "newest_entry": "2027-01-01T17:46:02+00:00"
+      "dropped_samples": [],
+      "newest_entry": "2027-01-02T08:10:20+00:00"
     },
     {
       "topic": "Warriors/NBA",
       "feed": "\"Golden State Warriors\" OR Warriors (site:espn.com OR site:apnews.com OR site:nb",
-      "entries": 100,
-      "kept": 20,
+      "entries": 99,
+      "kept": 35,
       "drops": {
         "undated": 0,
-        "old": 4,
-        "require": 67,
+        "old": 8,
+        "require": 53,
         "blocked": 0,
         "exclude": 1,
-        "classify": 8
+        "classify": 2
       },
       "dropped_samples": [
-        "Sources: Warriors lose Podziemski for at least 2 weeks due to oblique strain",
-        "Golden State Warriors guard Brandin Podziemski is expected to...",
-        "Warriors"
+        "Merrimack Warriors vs. Manhattan Jaspers: Game Highlights",
+        "Game Preview: Warriors vs. Brooklyn Nets - 1/2/27",
+        "Warriors vs. Lakers (Feb 18, 2027) Pregame"
       ],
-      "newest_entry": "2027-01-01T19:37:02+00:00"
+      "newest_entry": "2027-01-02T06:59:07+00:00"
     },
     {
       "topic": "Warriors/NBA",
       "feed": "NBA (site:apnews.com OR site:espn.com OR site:nba.com)",
       "entries": 100,
-      "kept": 25,
+      "kept": 26,
       "drops": {
         "undated": 0,
-        "old": 10,
-        "require": 52,
+        "old": 14,
+        "require": 54,
         "blocked": 0,
         "exclude": 0,
-        "classify": 13
+        "classify": 6
       },
       "dropped_samples": [
+        "NBA schedule analysis: Each team's January outlook",
         "Fantasy adds, NBA bets to make for Friday: Bet Naji Marshall to score for Mavs",
-        "Miami Heat vs Oklahoma City Thunder Dec 31, 2026 Play-by-Play",
-        "Pelicans vs. Lakers: Injury Report, Game Preview 12/31/2026"
+        "76ers at Bucks: New Year's Day Game Preview and Injury Report"
       ],
-      "newest_entry": "2027-01-01T19:09:00+00:00"
+      "newest_entry": "2027-01-02T10:06:09+00:00"
     },
     {
       "topic": "49ers/NFL",
       "feed": "49ers (site:espn.com OR site:apnews.com OR site:nfl.com OR site:49ers.com OR sit",
       "entries": 100,
-      "kept": 4,
+      "kept": 10,
       "drops": {
         "undated": 0,
-        "old": 0,
-        "require": 91,
+        "old": 1,
+        "require": 87,
         "blocked": 0,
         "exclude": 0,
-        "classify": 5
+        "classify": 2
       },
       "dropped_samples": [
-        "Sources: 49ers expected to be without Christian McCaffrey (kidney) vs. Eagles",
-        "Report: Kidney issue keeps 49ers' McCaffrey out of New Year's Eve practice; Sunday status ",
-        "Niners RB Christian McCaffrey (kidney) expected to miss Week 17 vs. Eagles"
+        "49ers-Eagles roundtable: With NFC\u2019s top seed at stake, what are the Niners\u2019 biggest issues",
+        "NFL spread, straight-up picks: 49ers, Bills, Bengals top Week 17 confidence rankings"
       ],
-      "newest_entry": "2027-01-01T18:39:00+00:00"
+      "newest_entry": "2027-01-02T06:01:54+00:00"
     },
     {
       "topic": "49ers/NFL",
       "feed": "NFL (site:apnews.com OR site:espn.com)",
       "entries": 100,
-      "kept": 30,
+      "kept": 25,
       "drops": {
         "undated": 0,
-        "old": 1,
-        "require": 63,
+        "old": 2,
+        "require": 69,
         "blocked": 0,
         "exclude": 0,
-        "classify": 6
+        "classify": 4
       },
       "dropped_samples": [
         "NFL Week 17 preview: Picks, predictions, schedule, betting odds, key stats",
         "WR CeeDee Lamb not expected to clear protocol ahead of Giants game, coach says",
         "'Doesn't get any better than this:' Bears-Lions roundtable: Key matchup, best bet, health "
       ],
-      "newest_entry": "2027-01-01T19:09:00+00:00"
+      "newest_entry": "2027-01-02T09:44:00+00:00"
     },
     {
       "topic": "Tech/AI",
       "feed": "(AI OR \"artificial intelligence\" OR Apple OR Google OR Microsoft OR Nvidia OR Op",
       "entries": 100,
-      "kept": 23,
+      "kept": 14,
       "drops": {
         "undated": 0,
-        "old": 76,
+        "old": 85,
         "require": 0,
         "blocked": 0,
         "exclude": 0,
@@ -1019,7 +984,7 @@
       "dropped_samples": [
         "PODCAST: British tobacco ban, Canada tariffs and AI hacking"
       ],
-      "newest_entry": "2027-01-01T18:03:32+00:00"
+      "newest_entry": "2027-01-02T05:49:06+00:00"
     },
     {
       "topic": "Tech/AI",
@@ -1040,18 +1005,18 @@
     {
       "topic": "Health",
       "feed": "(recall OR \"FDA approves\" OR \"CDC\") (site:apnews.com OR site:reuters.com)",
-      "entries": 100,
-      "kept": 1,
+      "entries": 17,
+      "kept": 0,
       "drops": {
         "undated": 0,
         "old": 0,
-        "require": 99,
+        "require": 17,
         "blocked": 0,
         "exclude": 0,
         "classify": 0
       },
       "dropped_samples": [],
-      "newest_entry": "2027-01-01T16:38:55+00:00"
+      "newest_entry": "2027-01-02T10:14:14+00:00"
     },
     {
       "topic": "Health",
@@ -1073,17 +1038,21 @@
       "topic": "Finance",
       "feed": "(\"Federal Reserve\" OR inflation OR \"jobs report\" OR \"stock market\" OR \"mortgage ",
       "entries": 100,
-      "kept": 7,
+      "kept": 0,
       "drops": {
         "undated": 0,
-        "old": 2,
-        "require": 91,
+        "old": 0,
+        "require": 95,
         "blocked": 0,
-        "exclude": 0,
+        "exclude": 5,
         "classify": 0
       },
-      "dropped_samples": [],
-      "newest_entry": "2027-01-01T19:09:00+00:00"
+      "dropped_samples": [
+        "Alpha Architect High Inflation and Deflation ETF (HIDE.O) | Stock Price & Latest News",
+        "VanEck EM Focus Inflation Bond ETF (EMIL.N) | Stock Price & Latest News",
+        "VanEck EM Focus Inflation Bond ETF (EMIL.N) | Stock Price & Latest News"
+      ],
+      "newest_entry": "2027-01-02T10:34:27+00:00"
     },
     {
       "topic": "Finance",
@@ -1105,21 +1074,21 @@
       "topic": "Video games",
       "feed": "(\"video game\" OR Nintendo OR PlayStation OR Xbox OR Steam) (site:theverge.com OR",
       "entries": 100,
-      "kept": 5,
+      "kept": 12,
       "drops": {
         "undated": 0,
-        "old": 1,
-        "require": 88,
-        "blocked": 1,
+        "old": 0,
+        "require": 83,
+        "blocked": 0,
         "exclude": 0,
-        "classify": 4
+        "classify": 5
       },
       "dropped_samples": [
-        "Steam\u2019s 10/10 City-Builder Officially Gets a Limited-Time 70% Off Deal",
         "Gaming Features",
+        "Gaming",
         "PlayStation 5"
       ],
-      "newest_entry": "2027-01-01T18:52:55+00:00"
+      "newest_entry": "2027-01-02T10:02:33+00:00"
     },
     {
       "topic": "Video games",
@@ -1139,85 +1108,81 @@
     }
   ],
   "links": {
-    "U1": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRFljSkZuU0FNLXdlUmNNalRacVZYb2drbktzZV9mejNvOUVULVFnN3ZxaUIzaUNpUFhVWjRiVU1sZFA5TlhJUnpoWW5FRWt5dUtPRF9JbVlTOVdKTF9ydk9CU1Y4ZTgybU80eXJubFRlaVhRZkRKZ1hZV3h0YS1lQ3h2SVF2MFNzRnlQZGJIYzN6RS1Rb2pVMHFJX2VGYUtQeS0tN01OU09TVk5TZUozaUZhMnJsYi0tRjFxSWJjeGowN1N3ZVFlVGtYdno?oc=5",
-    "U2": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
-    "U3": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV1NpNmY5aWU2RkNQRWp1UHdjSlhVaFVCOVU0bjl3czIxNS0td0xYcHRyaUhGbHE4c1RiaEhJNWViZFRoXy15M01PbjRWc21NY2JoSzkyNzBkODRkbDVxdUQ4a3ZFV18xa0YwbDltMk80TDBJYkUyQVoxSjZoOGdmMXkwSURPby1VZGloZVdPdkxVVENXVjNZbk0xYktSai05VUljZTk1Vzk3dEZpSzVSa0lOeFBLdHF6WGtlNEtIdEZ1elk?oc=5",
-    "U4": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NWWFFPTXgyWlNJRFZ0SV9rakRwQ3FXQVFCeHpYNWdrdmUyNTdYVUlCQ3N1WV8tOS00Q1VuQ1N1ZUJHc2tlWHkxN3JSNmlySGQ4T1lJbVVCMkN3MURnQk9rM0ZGR3U4NGkwMGZCeVM1VEpQR0Y3Z21yRlNQNDRjV0Vnd1dJdFlpeGwtMWk3T1NhWVZsenpfbkJNOVZVYWpaNno4eHRvdFJpODRsMnZIZHV3?oc=5",
-    "U5": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMHhRQk9lLVJfU2RodGRmQXRGSTdNdzBnR2V3bnp5ZVNXMGlrdXFwZXp2YWdBZ3Y3ZVVZWUR2UV9JZnd6eC1fNXp2N2ZGTUZ4ZENPUWEzSW40dlpnUUFjODdkQS1GczI3VVVVZENmQUVMNkVIMlFQbHI3aDdyZzJDeGE4ZXpIajYxWjk0Qi10aFRjX3lhay1tbkxxMTRYeWxsbnc?oc=5",
-    "U6": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORDJhU0pTWFVLX2lqOHZuRzY1M2oxVHVJb09waUxOTGVUbzFCUXotRW5qQzR4SjZjV2tad1dUekJUZFVUamwxa2d3MWlXOER5MGRMc1FFemw2VnpqcHZnRUFsUXpISXRSSGRKNEQ3VTdXaUJIb184N1VkR2FGQ3ZodTBsQlltckhYRWN0bVh2TERQVlBWSEZqTmEweFVIbWxGXzJOaVZvNUlvVEJtSENkRGpOaGxDdFZXc1E4SER4SWZ5QjlvOXR2UmkzVjJweXNNLVE?oc=5",
-    "U7": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRmNfbnd3eG1TMmhwSzdTd0NCZWRENjUtYmxHaVBySmoxckF6bFhXa0dublZNcWRXNXlsZmxMQUpGUXVFaWRRMzdYT053eFRxLU9hX2RFbGZHSHFoMUttZ1FDXzZCT0JoVnAzTGRteU5iOHpmNVEyWWtjUkI3NUJPblhuOEsyYTJ4QnFxWmRJcEVLXzRhM0xlQWxxUXNRU0xwUjZUaVpoN2dDYk9MemFB?oc=5",
-    "U8": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDJZdko3QXZ5YnNLWjczRloxZWJ2YlAtYTdUc3ZpdDJ5c1pjZVV0Z0xtT2dkelFuQm1pMEMxN2tUTHAzNGYxVXZRMnMwYnEtVGV3TlpWdnRfaS1CMlQ0UVladnJTdl9HdHRhME15VmprV2stN2tWZ2xLSThEYkp3T09MVDgxYlpIOFNsUGwyTmRvcjdK?oc=5",
-    "W1": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUUJDcWU3WC0xVjUySVdLUlZ6MUlGbFdCdXEtMGtJNGs2RGpWU00xdmM5Y0NSSnMyUm00TzNBOWlkWVNiWm02YlYzekxOUjhxVXFvUnFCOEJEVkdVXzZnNW9HQS14TVNFWW5QOXFmbnJzZ3N3aXRhd0ktMDVhc1VxZmdrcEI0NU9IelFkMnMtMFA?oc=5",
-    "W2": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPdzJQV2lrV05fMnkzaHQzRnVibkV3cXZYNm1jbHNSUW5iY3dfOG5ydnNMNExzcUJJRXVpdmxNYmR5T2JWMFNHTUY3VDMxb2xFOHRxalJOTXh6MFlGLTFtRndfSWsxaGhOS0FrY0FlbHBxTmE0SFFpeXEtV2w1dWV4eHFWdHRMMmxqQTNSQXl5b1VGNUEtV1V5MUxWcW9acVZfa0F2LWpYeTV2anFFeWhsS2tFSEwyYVJsLWVxSHBwcWdYZXB2RkFnSk9iY0dzajFBOVNHLWl5WVdCaXFJREN3dDVGbHZnQVlBTW96NTNfVW0xX3BWbEpvNWdlcDdfVkhZYnM4cGxIaE5LTUk3Yk5CVw?oc=5",
-    "W3": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-    "W4": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-    "W5": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-    "W6": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5",
-    "W7": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkk1MUlLT3RkajZqOEtBWlFSb2VZUmdackJjVldrMEV2Ti1oM2c4Z2xKRnU0RDZXQVFudElWdXJQeUZQTkNFQUdQUVlNY0ZwNWM5amM0S1Q2X24xU0JEVEFtbXZfV0t6THoxdVNBOGZnQ2ZUa0pmaUloQ0Y5b1EtX1daMUVWd2FKRm04a3dwT0d6RGF0bUxvaQ?oc=5",
-    "W8": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRjd5a1lfMkw2ZnJsZllqVGd2QVBoRnZ6NHV3dUdUY000UTBYWjIxaG5RRnFpU1JIaW5BTTkxRFQwNWZPa2VNbV9tVndTLVZWVVVNdjdYSWg4ZEVJV2VHYlU4bTVXd0c1aGt6U2pXckE1RzJYRlpab2NTQmNEODlseGNzOEJldHdwRk1UR0ZvTFdGcnZWRVJkVkJMZDBFN0Jtb3I5V2cxMmhiSFhlUXVseFgxQWlnUG9nMGFBc21JamIyd1gzVUZ0cnc3Qm1NSm12?oc=5",
-    "W9": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
-    "W10": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEc1TXZoSDM2OG5rY19icDBsQXhTdVJBVVpTa2ROTnp2NTl6d1JySDQtMjFuckxPdzVPMUtuUkRaNFQ0NlY0aWpNNTh4WmVYY3dKUXdOMURjenZZbWE2ZU5ERUNaQ0RGOUhnTFdmTGNyNTNvRzJrY2pnRGRmNVdDTFBvanBteXdhNVk3UG5lblQwTTcybXhQWkt0b3pnRTF6N25lQQ?oc=5",
-    "W11": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-    "W12": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-    "P1": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnR3X0lhR3JEb2xydVFNNlBmWWhESmY3YnJ1RGkyM0c2bTFGbnA3NHNVX2dGMFFVQVlHSTA5MVZ4aVNqYjVfTWNtQWpkd0RTMENfUzRzZnM3OG5nWk53aXBCTUM1TlAzU0JDcjREWDRkVzk3NUFQbWhoc2Q4SXV6SHFEeWhGZmlQeFJKLU0tYWVDSTQzWVBpLUU1ZzktQkFxYkVkN2FVcE05QknSAbIBQVVfeXFMT3BQUDVCVmxTVkthOEw5MU9mb1Zjb2c1bXl4YVhNNU9lSUpyaXpkZklMRDAzZ19xdEhGbVdiM1d2TXJhZzhsQTlFQTNKUGFDTkJlWUlSWkt6cFVhcVA5MUNfMEdxcnk4RmszOVVUTVE1M0dzM2xLUGQ5WVNkQ3hnUDhiMWdpb2NQY1dFanVVckNxY0dEMENHUENFMWwtOW0zREQ0aWtudmp5VW1iVHNhT3V0UQ?oc=5",
-    "P2": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3pWeG5Ec0g0VjVMZ2lKbkpqZElUbG9sVTNHSTZTZU9XMk1hQ0Z5YXVySUhVdElRaUdVbTVhdGhXNGFudTEwSnVBV0ZQMmt0dF9UVjE1S2JwOXJrZHNqU1A5ODJjVFpqdXNwLUZ2b1Fnd1loMXlURDFNdnE0Mll4QmpJNUtYTlBtczdpMG1yaXItQdIBmAFBVV95cUxPRGpURDUwVFgtaFlGUzNvQ2N6OWtwWElIWEQ2NmZmYTh0ZElHVmxTb2NET1RITWJSc3RNM0ZGaDZzaDl3WDJiWGpNb3pZRzV6OExWQ3ZRaS1ULW5ZMDhHdDhKeUtWMWthcWJQTXljVHZZTWRkS1Q2aFEtelBNNElnUVRybkE3V2tRajh6N3Q5bFhTVnZDejhDXw?oc=5",
-    "P3": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTVNRXd4cnZIcjgxWnh6Q0RpWTNCZUNCMlEwNG41LUVMd3k5N09odENMVmpOU19GaVlDRWcxQTk0dlprNnQzbmNhRUJpdTZxbEpRdi13LUExWU8yXzFudDY1S2xWYnFFc21jS2cxYjV0Tm5JbTVpNmNQYWNOWkZVUjdGdnZDS0h0NWhmUE5jaVNpZHpIVlBGVDBzT1pWbW1CeF9NQkh5V0g3d9IBsAFBVV95cUxOd29Oa2pFNE0ySGhPMzVjQ2otMzctaEJudkZzX1RtRjd6TDVYZ3JrdUktRnFyMEVKNE81RDBSM3o2VlFrTU9DYWNCemJjby1yUlBMQ1I1NC10a0hCTkVpcVE1aHQ5dWo4US1yT1ZEWnJIdU1Gdi1qZnJCQ3Zfb2RyeXVjZ1RsWjNuQm13VnNrdGhtdVRiQ3lQdExSZy1hT3hQMmJLSVBCSDl6RHlldURXSQ?oc=5",
-    "P4": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHZpNU82Z0NHaEZ5Q2U1LVdCRUpFZmJpRUNZQ2ZHQmZ2aC1VcTc2WWduWnhkWTYweE9IUDNIWU4zQ1R2bWMxVFpBSFo2OE9MR1ZyYzNvanFDdDVacTZvOTlEY2c5ZE0tbjBNY2RXVkFvTWlpWkdLM2Ywd2VTdldZbHZKbnE4WlhZWkJMS1FKRGFJT283MVk5VWd6VEMxLV8xM1E?oc=5",
-    "P5": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQemVIUjh1bllCSHpQeWFGdlRxbXdBNkw3VnM0WmZFS3ZLRlFhWkJJOVJ3OVBFLW1DX1RjVGJadTRhZ2NuUDJncTg0MzZ2bFpZYjZzYVpfbElaR19MUktfVzUzRFZNcFpvM3B0dEhZN0VzZU1YYXVsRmVxRHB4dHVEd25Odl91cmlOTTZjNlgwSWRtWjRtXzd1YktnaHpGcFYzTlhYa1BWUWxvdknSAbABQVVfeXFMT2lZbVFpWEFpbGxSdkMxM0JUc25CRkxmbGl1M3BpekRRYXNobzJhbjNlT2RSNkpBVkZKcEFsZ252WUI2dXJVLU0yN3A1UGo0QWdKSmhxR1VQTVhoQUNDbHF2NUg0YV9GRTBnYUhEVXktNXh2cm4tdkJUbFRrRWtxQnVKVE1WV2ZxUmE0N0R3cU95VlZua0djdDBCRXZnNmU3SnFQZlh1ajFXQnhiMnhOVUY?oc=5",
-    "P6": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RSDB5ZDFvSVNqaDhtQzV1enAzMk9iVGZmc3N0eXVEYzVfV2dGbkFQLTNqUS1DdUpmME41aS0taklKeWhfZXNmUDNNdXYtZF9SRElOcXJUNW81Qm5LUVRKV2h5Nzh4aDg?oc=5",
-    "P7": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPXzFwUUs0WG5kc0J4UjVPQ2tUaWpMVGZoLUI2cnNOcmhyVG9JdlZyOTlEcU83V1BTYVFPUkotaTVVMlZfSFU3MGVxMGJqNk1TbEwzNGFpc2JXdmFlM1dOcXI5NFQwTlVjVlowTXNjWUhDNG5Qem5kb1lZRl84MnNzMm8tRE95T0pNWGJfaWpZSXZIMTFFUVVHNXBPalNGdWwxTGl2cnFzZGY0d2FYbi1MeXFVOGpuWFQ3M05KaDk4Z9IBxgFBVV95cUxQeXdRQUwyVkw2VS1YS2E3UDBpYkU0SzBsNWpDdk02R19zZnRTY3NoYUFOcjZleWJkLTNzQV80cTd0ZHpzNkZCeXh4eVNhRWd0cDlUZ1ZLQWhONFFwM1dYN29IVEZITUhsZHk3bktWdk9ZX2VlUFBqTzVBZGtybEU1Z2lEbkFRUmVhNkFLR1c5Q2JxN2VIcklaNDRpVzFOVVhETVdpaGVrUDVLSkhITHRYbEpkMTF1LWI5VlczSUhubS0wdmUwbWc?oc=5",
-    "P8": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ1ZMX1A4NWg0ckhteFZuNmJFX3RLUU1Jb25zZWtQckJPUEM3OF9tSm5qNkdRMS1CS1MtbUFwNVdldTltNENvZHNqU1lJOEZ2WEcyc1lkRzE4VW5LcTlkQ3N0VnA5S0p2QUk5dVpJa1ZXR2JPcmtTTlVVVkdackZIcFRsTlo2TF9RR3pDcktYSjhTVldSUThaOU0yLWw3Nk5rVXlDT1hDM0E4WWpjTDhQRVNkaHhWUmtvS0pMYWtjNXBwbHFVQ0RWcWxOaEJiTDZYbWNz0gHYAUFVX3lxTFBHMTZ3Q0NrVERoelo4bXMwT2hDWTA5T2I3cGlGWl8ySmRIQzRuRXl6ZGkxdkxmbk9MYVZmWDBHX1FxM3JROWhBQjZiYTJOUXRBbGtoSVBTaVg0eUJYRmdUUmJqRXFfeFJCWUxObms4Wjh3VFJ2cEx1ZU9nNDV0T2VHMGdSX1AzWktOczhKVDNUX3Q0aFZiQWRBS3I2dG9yWEthSGhPTnRSWllxZHBFZ3lydWFqTURuanRWTXpWZGp1cW5mZjdGSnI5Ui0zQ2JDMGUxM1kxZm5lYQ?oc=5",
-    "C1": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5",
-    "C2": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
-    "C3": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNWh3a2dGb3FnblFPa3g0S2lkc2o4WFRSYnJGQmxrbWI0OFItY0dTZDYyeGhaeVFJZHNVQXZldk1UOWpqcWJDcWVwSkNXMjFBTk1mYjE3bmFkbDhkV0NBVFd6UThpYnEyVnVyOVpzY0lmMy1rMUZxdjBWZG40dV91Z0ZLX3d0Y3VfVUllaFFkb1lWU3oyMkxCaEgxbHNXZ251bEdoNmZhRmc2MDZDNnhwUXJVMA?oc=5",
-    "C4": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
-    "C5": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPakowbnRJM0NvWENDX2ZXSVdqY2I3VlFzckJiRjVwMmttbnpJcXdYblNhWTVpZTRjZ3VNZEI4b0haNFFFVVQwbW9Dbkl2Y1dsUU01bmY0YlpaZEZQQXprNnVUeS1WNDJNY2RidWQwSUpORlVNS25mTTVNMTgteGpBaGNab2NRUHJ4azBGRlVVVHZaSDM0UHRIbkZtWkw4dDNCOF9PNHlUZUF0X0o1SHFhU0pPTVFYOGg3SW5XdUhzYmFJUQ?oc=5",
-    "C6": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbm1LTU84ZjdObTRXMXJtVjdfcDNpT1JQYWJfcnQ1OVBsMnVrU0RJWFFDblZteVRxMVhwRFcxc1BLR3NfTWIzOU1RNDBqWFFwZEwxME1rMlhyY1ZOTHRZVnlPQWl6cnZXT0Q5Nk4tbGNiR0xZUG9pMEh6ZGRZdnc1b25DQ0oxOUhmUGU1YUNndU5heXFHb3VLc2psYlJPSWZGZktzTV9GbjBJSWN6MHE3OFFXNWVtZw?oc=5",
-    "C7": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXIzOHVseWc3NmtOSnV2cTBQTi1WRVpwM1BfZ1lDazY3R0RQTEhjZF9DNnZNSXkzS2JWZ1dTbE9TR2hMYUF1NzdnX0xwTVBDUVowbGVHR19XNnRJRVVzVGxqLWZvdkpMd1FmSThYd3ZLQUhCdFI0UTZGc0ZwZ1hCWGpyMHpWNVBCS1dKSGROUmlYd0RzNVh4WWZsSU01TGppdU8zeVlxemM0cjZCeWRSVkhybGd2Szg?oc=5",
-    "C8": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0J6akd3OTZwczh4bHNpS29TX08zNTB3UTFFX0Mxb183cHZoazREQ1o4NHp1N1JZUDlDeUEzb2Jra1pDbjQycS1HREprS04xOXo5cTlpN0oyTl9uY1FSU0U3aE4yUVBya0RkcHk2WXNfYXFyWXE5cTAxbmZUN01SV2EwQ3JzNVNvM2FXQkg0Q0lGOGdJVU5VUmZiMm5SSmZVR19TblpzMklKdm53c0NWajlQSXE5eWlmdzExMl9oNWpMNkRxQ2ZEMkliMXAzVjA?oc=5",
-    "B1": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVU90WXlCLVpWWXpzZURqVl9rbFhSTnByOV81WGktOHpnLVR2LTJHa184emVzQWdkeE94cTdIekdiSVhNVW1YRmJhVUtoTnltWjRZNWZ0M0JfOVZVSDM4R3Z5aEVFbDNtcnBLa0tiVG5RemVtazlERXJOandsTHB2dWhUSlVmN1hMbm1yb0h6elBKTHc1aHRUSnlUUTBWdm5acmhqcUpWTU1FTll0aThLYmwtNEJYeGtzZEppSm9JS2NQV3QzMDFVZTdMQzVzc3lfTWFBcTl6Q2c2czcxVWJMUUZsU3J0cERSS3dabXd3?oc=5",
-    "B2": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMG9JYjhzR2RZWVNzR0taOE9oZktGckZKVWZaVFRCZWRKSUVmSmhCY2o1Y2ZVa2VHcVBCenBKUWJYY3JDSUFaSXFENlZvQTc1V2VvRHp5SUdza1M5X3FaQkNZNVY1UmNIenc5dWpFei1hU1ppMG5RSkZEODFKUXMwYWpOSmVvYk14eTc0YU4tY1ZJU3pZNnpHVS1obw?oc=5",
-    "B3": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNE5odFgtamNnNnpob0VLTm9JOXJ4N19qbXFnajhCdWwySEVTM2JwOVJmNVFQRmpicEhoRUtKM2dVY2RHZzBRMzQzbVZsUUNETjJiMW5Lb3J2X0ZoY2JLMDhZd1JNU1JJaVRqYWlwZ0IyLWk0bmxmbXlhalF6ejRVUy1lX2JXX1RIZkhXb3dfYXJ1SEZDUWN1RFR3?oc=5",
-    "B4": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSlpLTGpvYXlRcHg5NDBYMTVxMXNqWnBlSHBtMlhjN2Y2OW5xVkRocFlZTG9sSUlaNmNxbkcwSldBVEpwYWRXcWotck5qN3d4QWZFNjZ3ZDk4UnhBM0pLbmtyYjEwSHZEOW53NHF1VldLY1duQVFGdGtxN2VGa1JnemtIUGVOX0NhYldTMi1HS3IyNUg4TE1RNEZuNDdZQkxwQ0VQV1RSaUZsa3ZROFdoVw?oc=5",
-    "B5": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlhaWWV4WTNjYTVSYU8tblFLMmk0YmFNbEp5bWZtb0txTE5lWUlFcVNKbkR3Z3NkdGw3aE5OZ1JmYWpRM0FMWHZnWXV1S2tyVnhCT1J5dGdCUl8wOWVHM0VCTjBXNzB6eHRCNTVrWTBKMEpNWVd3RG5TRlVMdXZuZmRsOWJ3NEsydENRcEc5UV9vNnBVNGhFVHBCNXlFTjNDNFZnMFNuaFk4LTQ0YlVKWUswbnhpdw?oc=5",
-    "B6": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXFONUQwMUFQS1FiXzc2YU05a0ZfM3ZkNXBzNF9JRDA4OXBXV2xHUHBWWWRNNjZJSkpPRXpBR0c1ZUFUT0xhMkN5dDkyamxJMGdfTkNGZnVhMWZPdmUtNEV5RGJyVzdyRGNPQTdqTzZKT296R3lGQUlORFJQUW9qSnZqZlF4QWE3Tm16Y0VGTG11M3VVY2dCb2lEdw?oc=5",
-    "B7": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOTB1UXM4eWFobTBPQ2pXdjNLM0E1S0pkQzQwcTBpck9NMS1NYUkzbzBET3JuVXFjOGF6OXJsZ2duNzJTWC1NRUFtNnpYODJ2YXZsRWI5ekVDWHpOZHdDSVVCTEFaLVRXZ1NOeUdBRnF3YzNvM3c2UExvTDNsMHBDT2VjVQ?oc=5",
-    "B8": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjVFM2dOTjdXZkhDS2tDcm1UZjJpR213Q3AyUmxCaWhWM2tYNmk0Mk5halNaTy1kUW90NngtajlfVjQ1VVdmMTA0NHlCN2s1cUtXdjZhanJjSU5vX2l5Q1Y4ZVFYMWI3cUFBUlVCejBLRWhyaUhiZjlNNEZ4RnJwNXlDTmlNQjFEczdYbFRYaDZrNmNRVXc?oc=5",
-    "N1": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLWdreUF6OHNpYmVaWVVYMmxjQmtuVTM3SjRRazNPWDNDT0ZnWTQyUmZfZzR0MkxWMk52OXJueVBZdmxlRm9iTGtCOFlmb3oyZmxkVTgxNFN3R2I1YUMyMmJSdm9QOE84S2taRWFEQmdrdTdCTTB4ejVySG9mMThQbkJpemNLamNScWRaNUxMV2dwZk1HeWdNVUNzUHhwWHdjRG44RWpJSDQ?oc=5",
-    "N2": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6LXJoNjlRb1ZsYXg4LXRCZGlfclVUVnU0T0NlQ3JPLXFhRXUzOTNjSDJyR25PbzNQc3BIazVHNS1YSXlNU0U3T1RHd2ZrWGtuQm91M1dkX2RDUWViR1Nwc3FOZTdnT1Z6VXh5Q25ldzcyR0tFaDd5cQ?oc=5",
-    "N3": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWd3TFRZYzBQN2h2c0lrSXF1QUp5X0pzNkRlRE9FQ0s5QUl3bXFsQ0ZJVnFVWmhVTDFsdWkwWFNoX3U2QTFpR0l5T3FBcmhCMkpHeU1EQTgtVG9oYVBBYmtzLW5zR1lOYzdQXzNWMlVHdVp1ZEdlMzZEM2dPQWMyODlNazdMUmFsMGFSTlZBNXRzSkhkbUxhQnhCem9GQ1I4VWxoaTRsRGNYTV8tZUppNg?oc=5",
-    "N4": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oTW5ybEQxczQyRmhWMVNBYUQyd0FlWXhfaFZ4QlowVkkwWDl1Slk4QllQVkUzMkZpQk9VMWxmQ0lUMHRnVWkwd2MtVTlxRUQ2ZWJPSkZzOXVZNVY0MUpuWUdTV3FDU25vdnlnYWY5TDJ2U3FnOGxv?oc=5",
-    "N5": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEhaR3ItdHYzV00wQ191ZjFDeENaQmpFVFl4YUk0RmNUS1Y3Sl9SZ2JNaDk4TDhBNlYxdU9Jbnl4cGJSb2VLMHliS3FDazk1dXJFYTZlMmtxUjI2SDAwbzNMaWV6c2NPYnZxZGFYUjNQYTlSU3lrMXVKb0pxc0FpTVlFcmo4alF6dFU0SDNwQ0FnOGxwVDM4Zlp3?oc=5",
-    "N6": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-    "N7": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ibTJMdTItemJBQ18waG1tY0NqUk0xN3R3MFZzMFBCLV8zaE9TY3Z4c1hSc0RQVTVCN2hNQW1mQ0t3enZ1VFRYUDl1ejQ0bE9zZHJVMVNqN3JMYWUzR3VFSVZ2OHpwa0s1Snk3enZTU2FnUQ?oc=5",
-    "N8": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9OQS1NQV9NdTYyUVpubk1zVEZOZzMyd0VLY201Ykh0dWRXTGtpa19EN0ZudGd2YWl4NnJUMkZGVUhlR1FXa2lGMmQ4RWx6R2wycXNv?oc=5",
-    "F1": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONTRWT1N4d0RpS0d2bHltQVJTcTRlbVF3d3NWSW9RbVp5bWllYnVrWWkwY2NzRFpLU3JXSkJCdm9YWUpMT19UZkhSRnZGMHg2ZVAwV0FWYzJwckF2eWhudnlyenVLd0VlYWVpNnE2cDBjMHIybWJ6RS0xZU80M0lJbHdnaExuSUJLTmVpX1hKNmRWRzBhcGdyS2JyNjNqdE12QzVpSFRYa3dxV0VjdkFOLQ?oc=5",
-    "F2": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaE1LUnZaTm9hX1k2YlJGM3lMY0VFOFJTd2p3VHk2VFYzbVFaLW5mOUlSVkx2NGh0bnAwbWgtaW5GeWtuRkZKbHZnYzRUZC05NnZOVU4xMkFRX1ZKZU1iLUxWcWFCNFpCM1dBZTM1X0xpMFQ5cjAxanJnRnh0T3lvdWMxZUxHcklocXc?oc=5",
-    "F3": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVURKU09WWTV0cXYtNEdjR1g4Vmhrdks1S1BBZ190R3FXS2t2YzNpNko5UWFHajRKZHpiT2RfdVBPSnd6ZkxDQ2tRQjVOYjllTkhvLTRVd2cwdjJEd3hQWDVnVHVGeEFmLUhrcnNQcnRJZ1pKZUZMRHJESVJEQWFRejZqeVYtaW9VbTM0bHRjOHVCYzZKOUxzVTFJd3JlZ1k?oc=5",
-    "F4": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLVlyOXZ1ZnJBU1l3SUlEdHRHWGFCaGljN2RoTUhHZGgxWmtXN1hUeGR6VnZ1S3d1NWdjR3d2ZWhqNkRsX2RZQWxuVVBmbE0tZ1h5Vm1DZ0UwSHlRdFVtMEpFVWpSZ21ISDFseXplTHJPUmZUeTlKdk5pWjR6Wnk4T0UwdF8ySXpibFRhbXJhT3pPWlVkOVZhUUU4VHJKZw?oc=5",
-    "F5": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1JPOFpLS0JfSUt3WWFJak80V21fTlVVTFB3SmwzSi1GRlE4Q0JfYUZHbjN2ck5KSGRneE9Wd2pibl82M2xrcFdzME5TNlAxX0JBemNUMTU1MjlGNzJJQVdHVkxZMU9QR1AwRUdrbG4tMDBFdm9NMS1tdko0ZHZmNjRyLWFVRlMyTHMzTE1nUzk3dDh6dUtUb0tSQjRoSzk4dWVOQ2FEUnNEZw?oc=5",
-    "F6": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbGpCcERNNWYtQXd0YjBCVVdhWHJiOXR6NjVReGtWbE5va2NEM25jTk5EbHhZT2Jxalc1NTBqNDF3QXhUaWdvLXJtOWFYUU80RXQ0RDlwQ0U0dUxISWFxZXFzYW1ZODN6b1VjdFExV3cwX2dUOFdUb3Y5UDVxTXR6WUNpVUdOdTFidXdISUxKSEhrZ1JHVnBYeWpFdHRkUEE?oc=5",
-    "F7": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd19TYXdFQ3NLUkE4SmJSbGVXVV9Zbld2alFoT0xNcklQUEZRZGVPUEI2bGZrdnBxNUR5QkkwOG9YbVcxMm14eG84cHlReUtUMGlaSHpwc1h1eTVGd0RXd0hhaFlSZDhmYi0yWkJWUEpUYndPTkhHVDZZcWMzQXp5MkdEZEUzZFRTdTJSUHhn?oc=5",
-    "F8": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWlubE5GSlBvNmVTM1IwSUNQWGpZOWdsSUpwZzFXY0NDN2lCdmtYTUxIZ1pKOXJFZEk0UU5xTXhDRW55d3g4SnQwQ3lmTDVCV0UxOWo5TThwd1NXNE43aWh3VlFPSEMzVDNWZDdIT09QeGZuRlF0LTRfeHI0alhMMUJUbE5pV19weUV1Z1FXZ2l1WTBMQW5PaDdFdXBGZw?oc=5",
+    "U1": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5",
+    "U2": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+    "U3": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM1hQRzhTUENrd1Y0amxPVjA1RWlBLXZSOExGY1ZBdUFiVXB0ZHV3NGRYVXNRV2pvWnNoRlhlbEJBSTNPX19qU05ZX0ZnVlBUZkh0bksyMFlFU3BFd01xSzYtTWNzNExNdmJrc2pVc0lVS1lsTlYtUnU5WkEwbjA3NnR5U25ETXRmMWNVOFB5MU5nSVB2dVJYbTB2eXVzV1hxU0F1bDhMaDdWbnBjVFp3YjkzNA?oc=5",
+    "U4": "https://www.npr.org/2027/01/01/nx-s1-6096525/trumps-cuba-strikes-come-at-the-end-of-a-whirlwind-year-on-the-global-stage",
+    "U5": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQY0xwcE9Bc2hLMFc1ZTBFNF84NENKQXRUSXA1Z2FXa25rZWNLbm1IUEI5cU9XclNLS1FvbjZodlFOVDBMNmwzRHV4QVNQdC1zRzc2aUdoVUFhdDBlOFUyc0lYZE43RGFaS29XT2I2cm5kSWZMSGZ1N19SNDJ2TlhrN1lFWC1aQVVxWnhV?oc=5",
+    "U6": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+    "U7": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM2w2aDEwVEQ2RjRqeE1OUFQtdkYxX0lQS1Jaa0J0eUoxN2Y3RXVXb2JFX3VhMFNzTWRVdGZJOXJQSHFKU251RkVQQ2lNNVc3M3VZaXdlUWhOTHBISnZHZk5fNlRrbmNnaXJMODM3ekphbzFCQkFwbEN1eHB3UTd6NFlGWG9wZGpmR1ZVcEwxZERDZFF6amNxV1BlNmk?oc=5",
+    "U8": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQ2R5a0FFR2hxWUVOLU9pTGNnRU9yaEFKRndzY1F3dmM0UElOcXJDWHdKdUduSVFfd2VTbHk0bXRPdWpTakpnT1plaE9rdWRJT1NOTVVHZTFVRmllYzVTekp4N3FjT25RS1RKbThVVTdkTDRkSlowOE1vd0hickxiVGtRTEs2VWVmanRtdW95SmU5Z3FEQ2V1ekNaenA1UXk1OWNLU0xCSQ?oc=5",
+    "W1": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+    "W2": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPdnREeXgxVHdTeUxrZTQzVGtzbEtxRVljSGwyR2wwaU1Sc05zajRWM1hyNnhGRXljd3h6MlgyaUxRN1dZNUo5SGRRcUlNMkhaVXVia191eUMtZkZTLWNrWnhfZGtsNmM?oc=5",
+    "W3": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNejVTRW9YMWZWN19KNVVqRDhQUHZuay0tQmhkaG9Nd2dTeEJuSlhUX0NXbzJRd1N0X2hQSm1qajUtWXg3SkktQkxOYmp0dmdVeGRTYmJKR1VFZ1JiakJjcDJwZ0t1NTh6MEZFODVZMjhOM1BXcWxNUmFqdXI1TXEzd3hJSHJySUJEam5NWXB4ay1tb2c?oc=5",
+    "W4": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVEZtRVlxT05YSXNyNTZjZ3ZGc0JCTWUyUFBEb1VEWDFpazdGbDNNNnh3QUd2U2N4SkRoeWZORFlYdTZFSmNSOUdQYXlnMXpwbXhvbE1hRHBCZFhfd3BNNHdvNFFGRXdqd3NmU1NLWE9Ea1ZqdzNFbER3Vm5jUEVCX285MlB1QTN0dHNtazJzaEViR1RNdDBVX2JfSQ?oc=5",
+    "W5": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+    "W6": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+    "W7": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
+    "W8": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+    "W9": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+    "W10": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnpzX1Y2UTV2Ym9mWFB0RVlIVEstbUFXNVZCdnh4ZjJCdE9yVWEtYXNjUmlxODFLazB4QjhKckUwQTdGVXA1TDNxMzNuWDdsTUNkbm5iSU9BanRpTTVSdUdxS29BTXJkMDVZSjk1YVZHZUVnNGMtRjU0VFZCOUU1cWU5bjN4eS1WU21XMVVPVnVseUI3LVNMMWU5TWtYQWQ3SE8xRVA1NVI5Ym54amZUdzg3c2U3RDN1WENqbTlB?oc=5",
+    "W11": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+    "W12": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+    "P1": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDJ6YzA2ZFpKZFQ3QTdHTVFBUUxTcURaTGRiZ3ZnbTduRGd2V01QdGhVekhJQVRudGFXLWlHeHlZd2F5RF9aeVZwYTczbVBRQ0t0ZGxYeG1laGtRMmVhYWtFOVFaNm1QM2EwRjZCaHRyQ1FKeDdvOFc2MVpaLUMzb1FnX0Fmc2hhcm83T3Y1ZTgwSjJT0gGaAUFVX3lxTE5ubWlOTWpvX25RWDZXaGQ5dk1vWHB1YWhGcll1TWNfc1JUekpFVV9CYmVxMV8zQTJadFBKVC1HYnJrNEp4ajkzSmY3NHlnbDdwU3JCUlZZcFpxWG1qVW5tZVVhUXlBejJCN1FIbTM4MTdKcDdCN0VkQml4ZkFCdFU4dTd1N1J1aHdOQzYxdlhzNUQwMi1HUnZMTlE?oc=5",
+    "P2": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONEZCRDJsd2M2YVloWlZlOEJYX0dXMjBkTXBnUGdrN1hrQXNrb2RGR0IySUFwMEl3a3FJRWY5V0J5WFZjRkt4U2l1OHJIV3ZCNGZDQU9mMVhCampKbGQ3QVFDNFdyOEdEVmNXVUxmU2FTVElPLTR1Tmo2UkFIaWw5UGxXcjNvdGZiN1p0VndTSS03N0pBdzg3T01PdzJEZ0p3N2VoVm1kbGl6VlI5RGNrNFdyZDRZWF9KN2Eya3QzMWRCUdIByAFBVV95cUxPNFBpQUNMUDVKY1lNWVJUMTFRVFIwbmZkTEk3TVVTVlNqTzUwcHNBSXA0MUlzSHBRaHdUREhGUTBCaC1kbXNZSjB2cVFZUFVSekxXSzRqOVdkSl9maWtrRmdzVmE0endNOE83QW9PdHh4eFhBS25HOEFuWTN5NWYzTVRnU0h2MTBoVjdwNEwyVWhKNkR1eDBDZW11Q28xQXhYMkluYlNvUjBBRTMyTGczMWdzdFhmUlpVVlYydWtuM0dBV0NtLXFaVw?oc=5",
+    "P3": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNb2FRa3FKTzRadDhfcV9FVnFabUtOUGpkN3g5aG9GM3BXUkxpeUJwaThhQVZ4NmRWbzVHU09mXzRPYWxiR1Y4Q1pULUJ4M25odnVLRVJLMHZHZkMwemtrSklnX0p2cUwzX0I5VTRIS3hGZUpxemZoYk8zby0wZjBzY2ZPTWpTbzJy?oc=5",
+    "P4": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS2lGbE01YWQ3SklHSUl2MVE1ZGxCaEw0SjB5UWRwWERjRklUWFNkamhNaDl5WG9tbUZKRFBYMWdvdllIN2tvaC1tM0N1X2licDBWVmJScmY4RkoxczJTa1JKMHU1bUZIMlFNUWpEQnVqY0l4MnczdFZEeXdmUUhzYjhLTHJIRzUtZFNta3ZPSG4tblYyNXRWWXVIbw?oc=5",
+    "P5": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMnR3X0lhR3JEb2xydVFNNlBmWWhESmY3YnJ1RGkyM0c2bTFGbnA3NHNVX2dGMFFVQVlHSTA5MVZ4aVNqYjVfTWNtQWpkd0RTMENfUzRzZnM3OG5nWk53aXBCTUM1TlAzU0JDcjREWDRkVzk3NUFQbWhoc2Q4SXV6SHFEeWhGZmlQeFJKLU0tYWVDSTQzWVBpLUU1ZzktQkFxYkVkN2FVcE05QknSAbIBQVVfeXFMT3BQUDVCVmxTVkthOEw5MU9mb1Zjb2c1bXl4YVhNNU9lSUpyaXpkZklMRDAzZ19xdEhGbVdiM1d2TXJhZzhsQTlFQTNKUGFDTkJlWUlSWkt6cFVhcVA5MUNfMEdxcnk4RmszOVVUTVE1M0dzM2xLUGQ5WVNkQ3hnUDhiMWdpb2NQY1dFanVVckNxY0dEMENHUENFMWwtOW0zREQ0aWtudmp5VW1iVHNhT3V0UQ?oc=5",
+    "P6": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPM3pWeG5Ec0g0VjVMZ2lKbkpqZElUbG9sVTNHSTZTZU9XMk1hQ0Z5YXVySUhVdElRaUdVbTVhdGhXNGFudTEwSnVBV0ZQMmt0dF9UVjE1S2JwOXJrZHNqU1A5ODJjVFpqdXNwLUZ2b1Fnd1loMXlURDFNdnE0Mll4QmpJNUtYTlBtczdpMG1yaXItQdIBmAFBVV95cUxPRGpURDUwVFgtaFlGUzNvQ2N6OWtwWElIWEQ2NmZmYTh0ZElHVmxTb2NET1RITWJSc3RNM0ZGaDZzaDl3WDJiWGpNb3pZRzV6OExWQ3ZRaS1ULW5ZMDhHdDhKeUtWMWthcWJQTXljVHZZTWRkS1Q2aFEtelBNNElnUVRybkE3V2tRajh6N3Q5bFhTVnZDejhDXw?oc=5",
+    "P7": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMTVNRXd4cnZIcjgxWnh6Q0RpWTNCZUNCMlEwNG41LUVMd3k5N09odENMVmpOU19GaVlDRWcxQTk0dlprNnQzbmNhRUJpdTZxbEpRdi13LUExWU8yXzFudDY1S2xWYnFFc21jS2cxYjV0Tm5JbTVpNmNQYWNOWkZVUjdGdnZDS0h0NWhmUE5jaVNpZHpIVlBGVDBzT1pWbW1CeF9NQkh5V0g3d9IBsAFBVV95cUxOd29Oa2pFNE0ySGhPMzVjQ2otMzctaEJudkZzX1RtRjd6TDVYZ3JrdUktRnFyMEVKNE81RDBSM3o2VlFrTU9DYWNCemJjby1yUlBMQ1I1NC10a0hCTkVpcVE1aHQ5dWo4US1yT1ZEWnJIdU1Gdi1qZnJCQ3Zfb2RyeXVjZ1RsWjNuQm13VnNrdGhtdVRiQ3lQdExSZy1hT3hQMmJLSVBCSDl6RHlldURXSQ?oc=5",
+    "P8": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHZpNU82Z0NHaEZ5Q2U1LVdCRUpFZmJpRUNZQ2ZHQmZ2aC1VcTc2WWduWnhkWTYweE9IUDNIWU4zQ1R2bWMxVFpBSFo2OE9MR1ZyYzNvanFDdDVacTZvOTlEY2c5ZE0tbjBNY2RXVkFvTWlpWkdLM2Ywd2VTdldZbHZKbnE4WlhZWkJMS1FKRGFJT283MVk5VWd6VEMxLV8xM1E?oc=5",
+    "C1": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVUhzb1ZvaUJpdVc4WElHb3FpTjJWUTdqX3RkSUllNndWdUZaTERBZUlyR0FYRXhzUFhScVZuM2ZtdDBiUFdhUjFkMFo5UVhCZ2ZYeVNjU2tmcVlCT0M3R2ctY2c4VjFkeHdNeGs0U1pEVkNzdlY0U2ZXbzNONWJZYmFIN0VwTzhFbDJ1aWhlNm9yejZDTElpa3VNWVJDZw?oc=5",
+    "C2": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTHJWQnFGejY3eWtnQmhrdDFZZmRMWFZZVlpHazdZendGSjRkT0lma2lBdjdES3JLdkxWWXA0c3oxcDJrNUZKRXUzSnF5bjZJc2RtRlNvWjFIQkNPSGtvOGV1TTV4RnJobmJZdUFWc056aFJVVkZiVktHR3dheE1SS1BKVENzWGFGXzF0Q2pkdHhYaVRFZ3plVjZCYVpRYVdwYWxkUw?oc=5",
+    "C3": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5",
+    "C4": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UUTg5aXpJTHJzNWpYWmFiUFVNN3ZmMzdTNkN0TDdEelJLeGtWMkV5SGpBZ1JzakJrRHVCcDk0ZE5IejNiUU0zNmRpQlNoXzFmcTNnanMyTGY4UHMtYjFvRHRNRkVIZ2Z6OUdtajhMYTdBUQ?oc=5",
+    "C5": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
+    "C6": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPTUctSjktRHQ0bEIyM2FLaHpjVXVyWWJNR3dFRlFmSG1FT3VtTUFkOGhRX1B3U09TWU93N04yQTV3OXc3bkhwbTNHc1RPd3Fxa2E0X0FXSGZENzk3b3pUeFVHNUJGUnVaVUkyNm5tRldESHoyaUd6RTc4Zi1WYnc?oc=5",
+    "C7": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTkJDRXVSTXRGbmxpVVNZc2VtMDV5ME5Fa2R3N1Z1R2ZkczVBMmxnU3R2ZTJwMnVPeFNyUk4xVkJ5SW5YbXRWNXlyVnFGbmN4MXNEMW1UUTdwd2VXQkxfMkxSLXlBSTFZQVdRczNXVjBxWm1XYUFfbTFkb0lCc3BzT0l0TkoyLW9LdzNyRElNUzJtMlhYdFA2YUVtV200TTNWQS1oVXhtajhMREJXRWdrSTZBMUpPTWc0?oc=5",
+    "C8": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWkZkTFJXb0FUczBuR0xka05rcm45alRFMkgwa3g5WVBFZ3pwSDl3TGppX01sY3p4ZGIxaU5kWkFQeEdWc1B0UmlLcHp0MU5xdm1HeWF0djBKQ1h6dzc1ZGdrVzk1V0J5MmpvRkhIRFgwWTJRVFg0bzVNVk4zNkVMTFgyaENLODZuZlpXZENEYkdRTGh6TjBwbXhUVE1rdTBWVG9Lb0g2T0xJcldlbE9IMTU5dnJ4ZHlhN2hQS1JVa0l4MElZVURodHJaM3IzUHZnaW00?oc=5",
+    "B1": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR3podVNETXhjektzVTBFVVV4alE1elJIQm1GZlhTU2Faalh2VjRJWUdnbG8tRVR2V0NvZFZFNGRhNEQzczBoUEVKT3BGdE9zQW04a19rSXJXQ2UtWEJwZ2VCOUdiRXkxb01sNUtwV21vQkN4eHpTNXdMalVfWGo3dVBHTHE1a3czTklPS09xbWJCeUY5Ul8yQW1Zc0lfSjBtX3hUY2oyX3VsSnh0?oc=5",
+    "B2": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdzBoeF90Um1aMmwzNWZiRHlnWFNzYWFjRjQ0d1lMalJCNGF1V0cwVWF5WGRab1Qyd2xMUnBjUVZsWmRfWUU4SE04d0FDRWg4YzltV2pQejNBS2RSbWJJdlpSVU5RRklqaW5qemtVdEJHTmtweU9DejJueGd3TldEOVQ1MVduOFVrMzNmcVRBalFiTFdKNE9jQ2s5dUZXNW5lMloxSTZSSzRfY2JWeVJYUWN3T01QV3VITFQ2SHdkQUs?oc=5",
+    "B3": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcHBuYVk3b3JpWjRfczF3VFZ0QnlEOHF4a0FkU2xBaE1iSjZSN05GWm5NNnc1YUJYWW9reUhjcnkwejBfT01uZ1gteDlpaEwzU2lzd0Uta0pYRkZEc1ZEZmFvbUhPdFNPbDk3V2t1WFVWN3hnYWlOOHd0SXRDX25Eakd4N2xaZw?oc=5",
+    "B4": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMDNlTWNiMzN6TWxlbUpOMmlBM3dORzFTYVNuTHUybjRhVHlxYldiczJ4VlI0T1B4bE96VS12MzQ4MmhKTlNDZGNtakg0TmVJQ0Iya0IxNk45NHdya1Q5bXZqdVNrVkRZd3c4QlZ3dkIyTEE4NkdvSjRyTUxKSks1RHQ1ck5wT3pjSWR1UlFVSEdIcHVHTXZFaHJwTkNydjZVdTQzbndESV9ITnNEQUUwYmhOdFFJeFNPSjhsVnBfM3lhWF9oeURDamNoU05tYWVkVklSdnBKX3dyeHkwemw1bQ?oc=5",
+    "B5": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZ2pheFBISS1BM1Q1em85eUpmN3M2XzgwUnFOOHlsRmx2Y0hTWkFBU2lDNXo1UXJQemlSRWtGVDJhTUhhMmJFMWs4YnFvTm9fX0RrMVgyRUdfeFQyMnFWbGVDR2NLMHZIU3FJdXZBZ3RSVUMySkVkZVo4MUdVdUxXMWUyMUQyQXVuTGUxZXZmcG03RExMTnBFWmVrS0ptek5PeGQ4WGpGbWVzMEdFWGctX2cxVkpwcVc2Nk5wazJHdU9EYlhTMWYtMDFWdmNCczJaWFdVLTJFbkc?oc=5",
+    "B6": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ21mNENoSzdpSW9PVi1kT05uOEtYcFVBLTJaUTNwS1AzNnpDc2hzY3BJaWpja2ptWWFRRGRFSERQSWFXNHo2U0Rna1RwNnBHSUlUMWtydHEyd3RJRVRRS2pDbW5YQ2xYbklaMklscW9Sd25rQWdmSk9SbjFiVE9MYkdSR19SN1hV?oc=5",
+    "B7": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUEVXUUFxQ3doWmh1MkJmOF9JUUppTzdfc1kxQXRqbXhaMWZOcFN3ZDlabE8xUnJtY0NTR2M3YlJTSEU0TG03ZG40aWtrUDJmbGFyT1poUFhoRWZ1NHFnY3FVa1dOMXc4VWRhTklSWENSaWVPanVNT21FUUEtUkpYa2tFbFB6MjVZeUZtczVYaElNWGZjYW9xTl83eDhmcXFSWkxiaWhwVjV2ZnBuSVRUZzdOcHllYnQ2UGQ2LQ?oc=5",
+    "B8": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWpNYkZlUHQ4cDladmFjUVVDR3lTVmJva3hnamozSjFBNGRYZWRYVVRKVms2S2l1THhQNkdMQXhlQ3BxdDNmdF9udHdrdmdWMXBDNDFTdndBZnVOaFZGQnA0QnJ1U3ZGc1BXbW50Y1E2Q3hZSjBzSlUwVDNMYUxac2dMcXhwdjhqTVlYclo4TzN1NEhlY2FN?oc=5",
+    "N1": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU1liS3R3a0RoajhNY0lnTjJGZHZMZ25aVk5mRHRZekVGbmlxc1phaUxxZ1RPcjROMkpBUFFIblo2X2V5MTNIM2xGbHZRQkI3SzRySlBscWlVQW9oaEhNZ0Y2RzJoMFRldGNxUXBicnFtOWJqM2VlZzdlSVEtQmtWM1dmLWlHandwQkFZ?oc=5",
+    "N2": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ycHdJRVJpRzdrdGUxM2toeUplR1RyM3hrQUdFUTdwVG5YdFZqQmRZRnhlc2taTmUyVWV1eFVFVUlNdnhNUWdYc0hMNzFIM0tBdHhrMGlPazVWSXc?oc=5",
+    "N3": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFlQems2VnkwY3RQcDBkWlZIMlc5WDhtbWV2cEZ5dWFSZVhoaXYwZVFBel9ZVm9sMy1tdGlZUW5NT2liODN2aWFnVTRtNmRWcmpPQWVzWVJHUG5Ldk9SdGYxVTNRVFNLSko1ZzJUaThhaC03dVVDdmdDWlF4bEtraGdHdmRpdGRrbEZmZWlaczZxeGYtVE9aeHJPbXk?oc=5",
+    "N4": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JZDl3N0g1OVNMb3JWRHNyam9Wck85NFIzV2hoNWRKMjFSYUl2YVZ2a0FidThvWnpNWUphZzBMTnhZcnBzdlRHdlJNdVVibzJkUTJORnNLWlR1djBjbFJOc25xUU9zU0lQME1RdXZRTHNuNG1aTHBmQUpOSThPOG8?oc=5",
+    "N5": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM21tMldjeHpibnJBUm5qOXFTZlp0clFPT2w2MzY1S0UyZXhQRkR4MU9ISnhZeDdySldzSS1wckxjZ3V2NHFqR19KNGp3bWxDTHJEX3ozWmIyOEdrQnBNampVYnhuS1p4WV9sY3NidmloM1BTaGhwYjQyamhZWlpDLWRCYw?oc=5",
+    "N6": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkdTS18xcUZsUTR1dEk3MVZvVXJWYjFicGhEMHZGYld3dUswQnhmREZGOXZ0eFFHbkNFT3FXSGMxVGM3U0VkYnA2dUhnaFJzQXJvck5mRC1jX2o3V3V6MUJZYWgxOTNOcldsWFppZGR5M3BkZ3M1eFluMG5hcTJ3LXdpenl1QlJSamFB?oc=5",
+    "N7": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzhsSTd0NUpEWjJtNVBvTFMtNmFVZUJqT0trVFlVN0JWMVFxMFlvdTdqM05GcFJEQ1BrcE1YdThaVkQ4TVF3OWJTSkxtdVJJTHpWX3NBcC1tRUJ3Y3k2VVhBSUNRMldPRmR6a2x4bDRkaW1tSnh2VkVpMmx1dWhheElFRHoxeFlrSmlUQmc5OA?oc=5",
+    "N8": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9haUxoUkpYMzh3RHF0bU5MWnpfdzRrWldLdzdMMy1HcnNPYTdrc0prc3ExMmpZcDYxNTdxOWZaeWEtTGlXUUpCOXZrTkh5djExYUlPaTR0SWdtZ1FBSms5T2QxY1cxRXd2MWVCb2tzNExUbTJLVFJCcXhLWkVJeW8?oc=5",
+    "F1": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd3pHMkZTYkdhTlNMQzZxUVVfU3pZM3Z2TjRPYk53WDBhdXozS0Fqc3hRRVctNXFSbkxzVzAwNkNBdjliQjg2MnhhRDNtb1gxVWFrcGdieXV4d3dBWnFxcTg4U2twS01GWVVzbkV1czRGZktQZWJEaEdqY1dJU0RtZW00YnRVQlhFcTNSZjh1aFdWN1QzLVhoRkRYM3dxaGV3ckFPQmJVMA?oc=5",
+    "F2": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc0ZFNkRobm8zUnhBV3hEMFlpV3ZWTFZoLWtlTHlFa2xhZFh1SEhzYUltN2JfRnhMY183ZUJMMmxHa0FTNXhUVGhLdGFNNGZmdU9nR0tkcmVId2tUcDlQZ3BDcVhzODVhdGVBTmhKNl96LUl3ZUJkZ3BUdVVsNlg1X2tZd1FTdW9WdWxUWUtNOVVsQTMyQnp3?oc=5",
+    "F3": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMkg3Zkhrd2pFc2VkUjgxWXZWNVNwWEY2aUstWTFIaFVpVUtfTUV2RUhmUTl4cW5DUFFqY1doeWxCek03TEJaLU5JNkpscGVYSWZET3dvaEE5d3NfWGUxWnJHMllYR3lZQzVUWjJscndCaDVSMXN2dmV6T3pCQkhwUjNRNG1SM0JtdnVvbnhheWc0VEZK?oc=5",
+    "F4": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRzF5UU04V2F0MEd4a2FhSzJfY25IRlBfOW1DTzBnTFJDOHA2NVBDSTQtRVBwTzhNVXoyS0Eyc1ZKN1hnMmJWSUd3TkdZVFRDTkVxZ0lockdFZlN3dHNLSHJGMTNqelU4cXJwTFVOUzNzSDcxeG5Jb3hXWWFySmRVSWg4eFpKSXNqSlVwQ3JKVUJwS1VSOEMzaQ?oc=5",
+    "F5": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb293dDNVR2pPUVVlM1dTb0JlaEFEMElMdlZlRlJxcm9KcXA0eGpQS0d0S01NTVNDZlI1aThYNGd0QjZKeG16T29BdnRnVk5XbDQxcGdfbWt6RXZabGtDc1h3YkhkdXVQS01OZmdZVzl0UlNLYnQwdDRkSHV5OFg4bXpCUVpkMTZNOG5fWDE4bkphWC1jSFJJQ2h4YzMtbVlqdnFUU01wZWM?oc=5",
+    "F6": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hRmdYcG50b3daYWc0N19xb0tza05aTTFlQmt1ekZRc25samJuU0RFdDU5enlvTk9OWUNDUklrSGJ1bmhHT093ck1lZGR3djhkb0d5Q3lNNm54bGplSUJRTjUzWVU0S3JjV0E?oc=5",
+    "F7": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTXZkbGdzT1RTcHI5SC1xcjYxSEdQSDRNR0JMYTNiVHE3T2owNUpFR2FDV3YzSFUzRmdqWk85ZkxxcjZBRXBNWmt0eDhFTW1DM0ZQTDZKR3ZVLW1yWW9sMWF6Q3JEUkNyY1kwRzZpVnBsTGZfR1g2SzdxSkhWazVEcS04dXE5cUU?oc=5",
+    "F8": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUTA4Smc2dUVqLUtRb1I2NmdiRi1lTkRMQmEzcnhiZVg2c0hWZ3VCY29ySTRySzlMTWFBaVdhSDhSQXJ3a3I0RXQwRnVfTXJGdGV6cm9vZFpGRG95R3p6R3B2RU96T25Ic25nMmI1a3laaTVQUm4wREZPelhUX013cVVDMzlFLWRDUU1lUEViSHdKdnVRd3FldQ?oc=5",
     "T1": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeXNKWHptRmwzVDBreGd3c3ZSNnJoU3RkLUpOMGtsdXlSTVR5d01KUFppX3ZHa25FYUVuZkhjX3VIVkxsRmJLYWk2VHN2ZW5MRThCZjBqcHNaSjdBT0VWejFXOVFCVlMwSmNTZndabi03UzRkSEV2Y05WS0lIclU2bVAzT0FWOUtWMXdGVFdKQi1qdk1jSVRoSXNtLVM1bTR1Y1lBWG95QmFnQdIBrwFBVV95cUxNcWlCOERqcjJEc2k4Tk5hMGFDR29ZcDBpR2MzWFA1R3EtenV6akk1UG1UNUFlanA1UkQyNFFBYUc0YnU4XzBZYVBXaHc4ck9JTEJYcTFjQUNJbE5CS2tua3l6NFgxYm04Q1lINnF0ZTk1bzhqZzQydXVJZ1FIWUpWTWIwYlBmUmpIbmJlZ0JfNG5NS1lGMC1Pbk9kWjIwckhLUmlZRWw1SjB0elZEbG93?oc=5",
-    "T2": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaVBjZ0ZuUlBSckVqaW1TRTBod2M4Y1JLOV9qZl9XdGZUM3VRYTA4aF9kY1hnWmN2NjVhMHljMUM3RjN2MVZhcGl0TzgzM25jNFlTRktpUFFKaDk3Z0FhdUg4b0NrSTUycnp2YnpPa2dCOWk2UUUyN3NVTXBneHl4UGFXa3ZaTFVH0gGOAUFVX3lxTE1oZ3poWS1Nek8ybDN6MU9URFNuRWEyb0hpdHRjM3h6bWIxT3QtXzFwQjFadExpUWxBVUhtRi13TjJqZmVTdFpHVFlIblM1azBLS0VkQUZMRHhoS3JWb2ExaXBmZVVYUXMyb2JSajFGUVFNZ19jX2FuYkxsOWprQzhtbVNJSlVtWE1oT1NnZEE?oc=5",
-    "T3": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
-    "T4": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
-    "T5": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUzFhUFNkZlE3clRWVDBFNEs1NFRLaXJlTWhLY0xNYmZybGZFZGFNdzFwVDJOVHp0bVh6Q19lWFAyZmRkdlJ0blFrNzFaRUozX2p3SnRWMkZZMkFLV2hOb0RqNml1VFc3NXVsd2RoWV96cGM3VGpKMS01dHU0d0NuUVd0UWZuUWg5QlNGUzREbWNZdGp6ZDRmTTNkOVdxdGoxejZUc29JcmsxdjlOaXVFUTRmTnc0M0xVaVk2R0VZbw?oc=5",
-    "T6": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ueG1KcDg2THdLUFB5Z2RxanNYdGhZR2U3Z0NUcmM1cVVPMUhPZGVKVDFoRGIwYktWXzVlbVBVZVlLcjB4eERqeVpYOGFtak42dHNReVB4WUZUMW5ya1VTVEYybUlJX2JyYTN4YWptMlE?oc=5",
-    "T7": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2U1LWpFdjhNc21ZaHdIeldwbGxpc3RHcF9qY2Q1aHc5NjN5RENDUmlBZzdVZ3NnTUFHeldobXJWaVcwaUFPaXY5NzlnRDhPSkt5bjZyY1l5MUtOMzF2QWI4bXpwdEFMN1l0eXlsTmJ0X3V2aTYxampyWllmZGtFOWQ1cTl0V1V6Z255Zy1qUlpkSXdXN0dXdFBNMGZFZklTcGNCQjBxQVBXcDQ?oc=5",
-    "T8": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
-    "H1": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdWduaENOU294RUhYZUpFMjFDcURsTExYaWpxMnV5RFdKMmlfREdrWFVkbUI2Z2tZX05OdGd6XzlWZmlqM0hNdGh1aWJ3MDAxeHcxZ0tIejEzTGdabkUtaVNCeXZQWVYxZWtaMGJDbW1wbEFGT0hoUEZSWXUzSjNiY3NOOWZ0VFZqVU5CMVZzZG5zb3JFeGMzckxFaldwRTZORW4tZ1hDczFHUldFZ2NzRVNKSU9rZTg?oc=5",
-    "M1": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
-    "M2": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB5bHJXZFVxOUc2bWNNdEprM1A3WG5xYUlmVmIyQlhHa2QwSWt0QlJvTXdfcXlYY1pXT0U0UmVxNWxtbk14TXBLaF9GSjJHcnVFY1YyZkNuYm04RU5PNy1MMUViR3NZS1E?oc=5",
-    "M3": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXeU1PSEtFSEJUakN4VlRVZlREd0FXU3YzbzRZVTZTYjc1WDIzb1VEZnczQVM3X3BOWXVFVkUybEVtRHNOeGo0YTBjSWFsck5BRHd6Unl4SldWMk1CWGhwSXRSTXJmeUk?oc=5",
-    "M4": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-    "M5": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
-    "M6": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
-    "G1": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRHpGLUg3MUdlUFVuNFBraWhJZ2dJTWpOYWhab0dVa2lRWVNHcGtMNXBLWUNXZEJtUHEzcFk5bWhZaXZPblRnUWF4ZWppdDNUUlJhYmVmc1lOaVA4Tm5lRUdBMTl1aXJjZ0x5b2VTZVRQRTFMdGJ0ZGdjd2FuemlLVjlab0cxRXVqT1lMeXVvdEYtdXFIdkNaSFVWRjNtRFUzakYtQzRQdFY?oc=5",
-    "G2": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeG9yaGc0NklfUnpScHFpUTItQjdqdW0tZGJGS2p6Sm4zWXozaGx0X0hfaVdaem05Vm5CRTBpN3JXckJfcjdYWWJzSlJyeVFrQWZ2MWJIT1c4Ml9FZ3l0MTE4bUl1NERGTjJGQUVESnluaVFHMjRQMTNSdXNGTzlIVUNhNHhuM2pkYzVHVHlfVkpOUQ?oc=5",
-    "G3": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Nd0UzTWNuNnc3MHNRNFkxQ1owU3ZLVUFmR2N3ZWZqNldlN2ZuQXpyLWV1ZXN6UUpiLUFmY3pFaHZwR2NXSEQxcjU3YUVCOEpUXzNuUmgzNXZwQlhrQkhuQ1FIYTg1SXFCRVE?oc=5",
-    "G4": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PSUNlbnpaN2lIdVJCc0wzTm5kRHlVbkdOMlVENG1lOU85N0hydmNKWE5aaHI2SzdGMFluNWhLSFc0cjN5NmNKTFA2NUxGeUx1RWU5YmhyMDZMUHdPZXNJZVpR?oc=5",
-    "G5": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9qVDhEbDJOOURRc2NLR1J6Y09yM2U4T3lrNWZDYmdkNHAtRTVPTDNIYzkzbVVNUTl0WVJQSFZDVHBlcGkxVExEcV9wdGNYVXJMbWRUcjBBeEUwanhTZllpNlFLR2ZmZEtBem5j?oc=5"
+    "T2": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+    "T3": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTZMeDJQWms3SmVnN1BvVVN0b29YMlZPOVZYWlFhemlTMHRsVW9DdTBLb0ZWSzEyN05Oa0JKa2NUdFdWYnZkWjBQMmFuUEI5d2lYZlVkODlTQTQ0RGp0SFZxQWVhR2NIeV9OUXE5Qml0TmpkR1Z3WWpObHp1V0ZuN1JEVloxc2U0cmNfbQ?oc=5",
+    "T4": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdllwWE1mNWhtU2V0R0VvRVIxc25zRDM1dnpFMjBHc0lCTVpkaG9VVHlYdTZITzB5MFBJXzllYm1faE8zWWs3ZXNuMzlPQTdlamFUa0Y0YnpMakRjMDJnVkRGVEhVR0ZYZ2p5Sk42TXRCSHhQWTlWNmNxbmVNbUkxUUZWeXBGQXUt?oc=5",
+    "T5": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnc5SEFuTGxvRHZYVlNPMHdicVp0VDAyN0Fnek5fR1ZSeGZ6RVd6ZjJTSkRBWEpGN3pzN1I2cHVPTGxkVHJTR2hkcVNoZnVlay0zZC1aVjZjclNyb1dndW5tRTh4RFRBU0JqVlY4STFRZnpSNmVGRkxpei1tYmRNNlNRbnJGeGlPWW5fOTc2ODh3RUEtQlJrWkhRaHV0WDNvYkt2Wm9aQS05c1RuLWFPWGZ0dw?oc=5",
+    "T6": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
+    "T7": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOekxraXduQVB3WGJ4LUZ5LXg5dUhYbG9aWEotUTBIZ0pKODQyMUtJWk1SSUc2NTJ0a3VYcW1xaTVYSGwzRXdHemFUd1BxTnJMV24yc1o2SlBPY0tlTnRwUlQtZ0t1cU9LZkNadUV2QzRJUkJLRVZpSTZPYWwwMXMtZUJsSVNnQnJ6bjM2TEVGd1V1a3dGZjEtc2hJS0VmMjRxV2c?oc=5",
+    "T8": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQW1Jekd0cVJPamd1QUlNLUcxdnN0Q1hCc2FvaXFVUmZWZzVyQXMxVFc2c0NCNmluZ1NHRjFfZWVzUlJQemlFR05VOENsN0lXLVFiRDROdzhoTFMtRHg1aFI1Ny1Hd0JQS3dKSzl0YzBvdFFIVlpLbnRHTmstVmJaWmdlRV80Zldoc2laU0xvUXFJUEpGMTA4X0RYLTBVaHBpeTBJV01JU3NWcXhPSERUMFdrMVh3QQ?oc=5",
+    "G1": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWm5FMHlXeG5qVjh5aHhJSWFqNG9jaEJoeU8zVVlvLVh2X0hfWGRoSGNRdGs5TEM2S1pubXhpOTI5NFR2RUxPVEZ4a2xqWkxoOVlpZ09qWlNUTEJCZGYtOWF5NjVHWTg3VmpsMmZvYi1qVDB2bWJrdUJNZUJHSlRqYUdWWjNKY1d2NUhMRnJoU1pSbkVoV3U0?oc=5",
+    "G2": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EN2RDTlMyXzMyRWZDWWx3QjFvNGJoMXd2QUh2UWFNOWpyMlhMNVZVWnlhZTltT3FaWUlrZHFENFBHVlFCNV9jNFkxcDc0Ykh5MXlvM2FwRVUwTGk0a3JMX2NXSEdPZ3VVQVE?oc=5",
+    "G3": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLWtBOE5OVW9oZGlZTnpQRWtpSEN4aV84eVEzaW0wR0tNcFhjRVZNOTJ1dm96LU5CcUFnTjlUUVN6T3dZUXlUR3loS0UyREJGcG41cVpaRHRweTZhRkVBbHJBWG83bTRnYnc1YVdUaFdMWFNEcXNleGstUWlMbE5zaWhn?oc=5",
+    "G4": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hR2JDaGRtV0ZRVjRuNGw5Vlg0RFpsRmpvVk9CRUg4NmtRR0pEaWg2aWNKcnRhNWNLR3owZVVuaExVeURDZ2lJZGJKZXd5RzVEVXJTRDZLQk1aTGVxTmw3TzhGYm43SV9TUTdJR3Zn?oc=5",
+    "G5": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LMGdaUE0zQkp2R3Z3UnJ1NkgzWG1xRmNud3pMQ1l0T0RPR3liVlNLNDNZLXdPOWJFQnlLUnpvc0VleVhGX21ISFFra2s1RlZ2aFNTaHVMTHFTZzdWS2ZnTXlMVjZJM016Y0E?oc=5",
+    "G6": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWldxd1kxcWh2MkxxaWZNaEVhU1dUWHFHMWt0R1BEUE5RWWwyN1czMFA2eWw1ZmVoR09CRjFwZXE0UUdCbTVEX0NfYmprWHJ4eDY5SE1wWkUwVVlIbV95UGlObTVWbVZJUTFlcTRTazhJclZhTGotRXNzc3Rxd1RtRWZR?oc=5",
+    "G7": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Kdzg5SDBaTzg5MDJCOUNfcExRSGxBVmE1T3Y4NmFPbEhybjQ5YXhUbHRpZGNnandkOEZCQWw0a0dVUGpROWtYQXpKOFQ0X2E2X1pxN242d3VOcHNlel9xNFpoOE9qQ09DdWtXUzNqT1IzRVczaDB6RQ?oc=5",
+    "G8": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRVc2RVRWR21ENFJQbU1DSUlENENxaW9majFJN2hHbWJ2Yy1BRVYwWjRPTG45VlZDY1ZtZDRKYTBhR0lnSEg4REtrTU84UTdUTTVwNmc4ZjB5bGJFQWFUMHhTWFByalpMTW1GOXNSZ3lsXzZhNlFvSGZKY0hzOENxVw?oc=5"
   }
 }
